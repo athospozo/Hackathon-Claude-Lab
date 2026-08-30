@@ -24,10 +24,18 @@ export default [
     },
   },
   {
-    // etl/ é um CLI de dados, e packages/fixtures/src/gerar.ts é o script
-    // de geração — console.log é a própria saída do programa, não um
-    // resíduo de debug.
-    files: ["etl/**/*.ts", "packages/fixtures/src/gerar.ts"],
+    // etl/ é um CLI de dados, packages/fixtures/src/gerar.ts é o script de
+    // geração e packages/core-probabilidade/src/medir.ts é a verificação
+    // manual de B-02 contra dados reais (mesmo padrão do etl verify) —
+    // console.log é a própria saída do programa, não um resíduo de debug.
+    files: [
+      "etl/**/*.ts",
+      "packages/fixtures/src/gerar.ts",
+      "packages/core-probabilidade/src/medir.ts",
+      "packages/core-probabilidade/src/avaliar.ts",
+      "packages/core-probabilidade/src/escolherK.ts",
+      "packages/core-probabilidade/src/medirTerritorio.ts",
+    ],
     rules: {
       "no-console": "off",
     },

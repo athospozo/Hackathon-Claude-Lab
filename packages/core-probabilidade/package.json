@@ -7,6 +7,18 @@
   "types": "./src/index.ts",
   "scripts": {
     "test": "vitest run",
-    "typecheck": "tsc -b"
+    "typecheck": "tsc -b",
+    "medir": "tsx src/medir.ts",
+    "avaliar": "tsx src/avaliar.ts",
+    "escolher-k": "tsx src/escolherK.ts",
+    "medir-territorio": "tsx src/medirTerritorio.ts"
+  },
+  "dependencies": {
+    "@creche/contracts": "workspace:*",
+    "@creche/etl": "workspace:*",
+    "@creche/geo": "workspace:*"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2"
   }
 }
