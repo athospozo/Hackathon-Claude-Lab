@@ -312,17 +312,17 @@ Filtros: CRE, microárea, grupamento, horário, ano. Mapa com os 233 polígonos.
 ```bash
 pnpm -F @creche/dashboard test
 ```
-- [ ] Teste: as métricas de vaga vêm de `packages/core-metricas` (D-04) — **este dashboard não define nem recalcula nenhuma**
-- [ ] Teste: **cada agregação bate com contagem direta sobre a fixture** — número errado em painel público é grave
-- [ ] Teste: filtros combinados não produzem dupla contagem
-- [ ] Teste: desistência agregada usa contagem distinta de inscrição (`naoSomavel`, D-04) — não soma unidades
-- [ ] Teste: unidade sem microárea (51 casos) aparece agregada por CRE, marcada
-- [ ] Teste: unidade sem geo (20 casos) não some do total, só não aparece no mapa
-- [ ] Teste: microárea `7.28`, que tem dois polígonos (§5.5), não é contada duas vezes
-- [ ] Teste: o mapa de justificativa **não** expõe texto livre nem célula com menos de 5 casos (C-12)
-- [ ] Teste: o aviso de dados anonimizados aparece em toda tela exportável
-- [ ] Teste: onde o número depende do mapeamento não validado de `situacao` (🟡 D-5), a tela carimba isso
-- [ ] Teste: exportar CSV produz os mesmos números da tela
+- [x] Teste: as métricas de vaga vêm de `packages/core-metricas` (D-04) — **este dashboard não define nem recalcula nenhuma**
+- [x] Teste: **cada agregação bate com contagem direta sobre a fixture** — número errado em painel público é grave
+- [x] Teste: filtros combinados não produzem dupla contagem
+- [x] Teste: desistência agregada usa contagem distinta de inscrição (`naoSomavel`, D-04) — não soma unidades
+- [x] Teste: unidade sem microárea (51 casos) aparece agregada por CRE, marcada
+- [x] Teste: unidade sem geo (20 casos) não some do total, só não aparece no mapa
+- [x] Teste: microárea `7.28`, que tem dois polígonos (§5.5), não é contada duas vezes
+- [x] Teste: o mapa de justificativa **não** expõe texto livre nem célula com menos de 5 casos (C-12)
+- [x] Teste: o aviso de dados anonimizados aparece em toda tela exportável
+- [x] Teste: onde o número depende do mapeamento não validado de `situacao` (🟡 D-5), a tela carimba isso
+- [x] Teste: exportar CSV produz os mesmos números da tela
 
 ---
 

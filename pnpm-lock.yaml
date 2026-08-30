@@ -33,7 +33,15 @@ importers:
         specifier: workspace:*
         version: link:../../packages/contracts
 
-  apps/dashboard: {}
+  apps/dashboard:
+    dependencies:
+      '@creche/contracts':
+        specifier: workspace:*
+        version: link:../../packages/contracts
+    devDependencies:
+      '@creche/fixtures':
+        specifier: workspace:*
+        version: link:../../packages/fixtures
 
   apps/painel: {}
 
