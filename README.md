@@ -12,6 +12,16 @@
 
 ---
 
+## 👥 Grupo 13
+
+| Participante |
+| --- |
+| Athos |
+| Anna Damasceno |
+| Yago |
+
+---
+
 ## 📊 Acesso Rápido aos Dados
 
 Todas as bases estão neste repositório. Basta clonar.
