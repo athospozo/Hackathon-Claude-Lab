@@ -118,4 +118,5 @@ linhas.push("");
 const dirDocs = fileURLToPath(new URL("../../../docs/", import.meta.url));
 await mkdir(dirDocs, { recursive: true });
 await writeFile(`${dirDocs}conteudo-responsavel.md`, linhas.join("\n"), "utf-8");
-console.log(`gerado: ${dirDocs}conteudo-responsavel.md`);
+process.stdout.write(`gerado: ${dirDocs}conteudo-responsavel.md
+`);

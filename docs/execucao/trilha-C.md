@@ -197,14 +197,14 @@ pnpm -F @creche/notificacao test templates
 ```bash
 pnpm -F @creche/worker test broadcast
 ```
-- [ ] Teste: responsável **sem** `consentimentoWhatsapp` (A-10) → envio **rejeitado** com erro tipado
-- [ ] Teste: consentimento revogado → rejeitado
-- [ ] Teste: idempotência por `(inscricaoId, tipoMensagem, ciclo)` — enfileirar 3× envia **1×**
-- [ ] Teste: reprocessar job após falha parcial não reenvia quem já recebeu
-- [ ] Teste: rate limiter respeita a tier do número; `429` gera backoff exponencial com jitter
-- [ ] Teste de carga: 70.000 destinos com `ProvedorFake`, medindo throughput e memória estável
-- [ ] Teste: **dry-run** devolve contagem e amostra e **não envia nada** — verificado pelo fake
-- [ ] Teste: broadcast sem dry-run prévio é recusado
+- [x] Teste: responsável **sem** `consentimentoWhatsapp` (A-10) → envio **rejeitado** com erro tipado
+- [x] Teste: consentimento revogado → rejeitado
+- [x] Teste: idempotência por `(inscricaoId, tipoMensagem, ciclo)` — enfileirar 3× envia **1×**
+- [x] Teste: reprocessar job após falha parcial não reenvia quem já recebeu
+- [x] Teste: rate limiter respeita a tier do número; `429` gera backoff exponencial com jitter
+- [x] Teste de carga: 70.000 destinos com `ProvedorFake`, medindo throughput e memória estável
+- [x] Teste: **dry-run** devolve contagem e amostra e **não envia nada** — verificado pelo fake
+- [x] Teste: broadcast sem dry-run prévio é recusado
 
 **Proibido:** `Promise.all` sobre a lista inteira de destinatários.
 

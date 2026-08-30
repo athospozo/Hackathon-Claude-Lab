@@ -59,4 +59,5 @@ const dirSaida = fileURLToPath(new URL("../dist/", import.meta.url));
 await mkdir(dirSaida, { recursive: true });
 const caminho = `${dirSaida}preview.html`;
 await writeFile(caminho, html, "utf-8");
-console.log(`prévia gerada (inscrição ${entrada.inscricaoId}): ${caminho}`);
+process.stdout.write(`prévia gerada (inscrição ${entrada.inscricaoId}): ${caminho}
+`);
