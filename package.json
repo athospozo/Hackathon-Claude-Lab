@@ -11,7 +11,10 @@
     "typecheck": "tsc -b tsconfig.json",
     "test": "vitest run",
     "test:watch": "vitest",
-    "e2e": "echo \"sem testes e2e ainda\" && exit 0"
+    "e2e": "echo \"sem testes e2e ainda\" && exit 0",
+    "demo:portal": "pnpm -F @creche/fixtures exec tsx ../../apps/portal/scripts/preview.ts",
+    "demo:dashboard": "pnpm -F @creche/fixtures exec tsx ../../apps/dashboard/scripts/preview.ts",
+    "demo": "pnpm demo:portal && pnpm demo:dashboard && start \"\" \"apps/portal/dist/preview.html\" && start \"\" \"apps/dashboard/dist/preview.html\""
   },
   "devDependencies": {
     "@typescript-eslint/eslint-plugin": "^8.15.0",
