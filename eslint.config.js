@@ -23,4 +23,12 @@ export default [
       "no-console": ["error", { allow: ["warn", "error"] }],
     },
   },
+  {
+    // etl/ é um CLI de dados — console.log é a própria saída do programa,
+    // não um resíduo de debug.
+    files: ["etl/**/*.ts"],
+    rules: {
+      "no-console": "off",
+    },
+  },
 ];

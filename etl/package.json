@@ -7,6 +7,18 @@
   "types": "./src/index.ts",
   "scripts": {
     "test": "vitest run",
-    "typecheck": "tsc -b"
+    "typecheck": "tsc -b",
+    "load": "tsx src/cli.ts load",
+    "verify": "tsx src/cli.ts verify"
+  },
+  "dependencies": {
+    "@creche/contracts": "workspace:*",
+    "@creche/geo": "workspace:*",
+    "csv-parse": "^5.6.0",
+    "exceljs": "^4.4.0",
+    "shapefile": "^0.6.6"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2"
   }
 }
