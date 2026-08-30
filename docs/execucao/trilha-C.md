@@ -253,12 +253,12 @@ Cadência: imediato → lembrete em D+1 → último aviso em D+2 de manhã.
 ```bash
 pnpm -F @creche/worker test cadencia
 ```
-- [ ] Teste: `matricula.efetivada` **cancela a cadência inteira** — quem já matriculou não recebe lembrete
-- [ ] Teste: cancelamento funciona mesmo se o evento chegar entre D+1 e D+2
-- [ ] Teste: a data no texto é idêntica à `prazoMatriculaAte` do evento — teste de igualdade, não de formato
-- [ ] Teste: fuso `America/Sao_Paulo`, inclusive para admissão às 23h
-- [ ] Teste: lista de documentos vem do evento, não hardcoded na mensagem
-- [ ] Teste: sem consentimento, cai para tarefa de ligação (não some em silêncio)
+- [x] Teste: `matricula.efetivada` **cancela a cadência inteira** — quem já matriculou não recebe lembrete
+- [x] Teste: cancelamento funciona mesmo se o evento chegar entre D+1 e D+2
+- [x] Teste: a data no texto é idêntica à `prazoMatriculaAte` do evento — teste de igualdade, não de formato
+- [x] Teste: fuso `America/Sao_Paulo`, inclusive para admissão às 23h
+- [x] Teste: lista de documentos vem do evento, não hardcoded na mensagem
+- [x] Teste: sem consentimento, cai para tarefa de ligação (não some em silêncio)
 
 ---
 
