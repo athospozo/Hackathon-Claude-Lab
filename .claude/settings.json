@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "deny": [
+      "Read(docs/execucao/trilha-A.md)",
+      "Read(docs/execucao/trilha-B.md)",
+      "Read(docs/execucao/trilha-D.md)",
+      "Read(docs/execucao/INT-integracao.md)",
+      "Edit(docs/execucao/trilha-A.md)",
+      "Edit(docs/execucao/trilha-B.md)",
+      "Edit(docs/execucao/trilha-D.md)",
+      "Edit(docs/execucao/INT-integracao.md)",
+      "Edit(docs/execucao/README.md)",
+      "Edit(docs/execucao/FATOS-DOS-DADOS.md)",
+      "Edit(docs/execucao/S0-contratos.md)",
+      "Edit(packages/core-inscricao/**)",
+      "Edit(packages/core-probabilidade/**)",
+      "Edit(packages/geo/**)",
+      "Edit(packages/core-alocacao/**)",
+      "Edit(packages/core-metricas/**)",
+      "Edit(packages/autorizacao/**)",
+      "Edit(packages/fixtures/**)",
+      "Edit(apps/painel/**)",
+      "Edit(apps/api/src/inscricao/**)",
+      "Edit(apps/api/src/fila/**)",
+      "Edit(apps/api/src/probabilidade/**)",
+      "Edit(apps/api/src/selecao/**)",
+      "Edit(apps/api/src/matricula/**)",
+      "Edit(apps/api/src/painel/**)",
+      "Edit(apps/worker/src/recalculo/**)",
+      "Edit(apps/worker/src/alocacao/**)",
+      "Edit(etl/**)",
+      "Edit(docs/regua-pontuacao/**)",
+      "Edit(docs/model-card.md)",
+      "Edit(docs/score-alocacao.md)",
+      "Edit(docs/papeis-e-acessos.md)",
+      "Edit(ESBOCO_PROJETO.md)",
+      "Bash(git merge trilha-A:*)",
+      "Bash(git merge trilha-B:*)",
+      "Bash(git merge trilha-D:*)"
+    ]
+  }
+}
