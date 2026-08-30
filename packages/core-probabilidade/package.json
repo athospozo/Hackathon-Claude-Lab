@@ -7,6 +7,14 @@
   "types": "./src/index.ts",
   "scripts": {
     "test": "vitest run",
-    "typecheck": "tsc -b"
+    "typecheck": "tsc -b",
+    "medir": "tsx src/medir.ts"
+  },
+  "dependencies": {
+    "@creche/contracts": "workspace:*",
+    "@creche/etl": "workspace:*"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2"
   }
 }
