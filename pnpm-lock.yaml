@@ -32,9 +32,18 @@ importers:
       '@creche/contracts':
         specifier: workspace:*
         version: link:../../packages/contracts
+      '@creche/core-probabilidade':
+        specifier: workspace:*
+        version: link:../../packages/core-probabilidade
+      '@creche/fixtures':
+        specifier: workspace:*
+        version: link:../../packages/fixtures
       fastify:
         specifier: ^5.1.0
         version: 5.12.1
+      zod:
+        specifier: ^3.24.1
+        version: 3.25.76
     devDependencies:
       tsx:
         specifier: ^4.19.2
