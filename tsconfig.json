@@ -13,6 +13,7 @@
     { "path": "apps/worker" },
     { "path": "apps/portal" },
     { "path": "apps/dashboard" },
+    { "path": "apps/painel" },
     { "path": "etl" }
   ]
 }

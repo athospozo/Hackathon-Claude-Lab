@@ -1,10 +1,11 @@
-# Parecer de conformidade — painel de inscrição × direção S0
+# Parecer de conformidade — formulário de inscrição × direção S0
 
-> Avaliação do protótipo `apps/painel` contra os entregáveis da Semana 0
-> (S0-02 contratos, S0-03 ETL, S0-04 fixtures, S0-05 ADRs) e
-> `docs/execucao/trilha-A.md`. Primeira versão: 30/08/2026. Atualizada após
-> o alinhamento de 30/08/2026 (mesma sessão) — itens 1-3 do plano abaixo
-> foram executados.
+> Avaliação do protótipo `apps/inscricao` (antes `apps/painel`) contra os
+> entregáveis da Semana 0 (S0-02 contratos, S0-03 ETL, S0-04 fixtures, S0-05
+> ADRs) e `docs/execucao/trilha-A.md`. Primeira versão: 30/08/2026. Atualizada
+> após o alinhamento de 30/08/2026 (itens 1-3 executados) e após a leitura de
+> `trilha-C.md`/`trilha-D.md`, que revelou a colisão de diretório do item 4
+> (movido de `apps/painel` para `apps/inscricao` antes de a Trilha D começar).
 
 ## ✅ Conforme
 
@@ -46,13 +47,14 @@
    centroide de bairro, extraído de CEPs reais de
    `04_UnidadesEscolaresComEndereco.csv` (não inventado, mas também não
    geocodificação de verdade).
-4. **Destinação do diretório.** S0-01 define `apps/painel` como o painel do
-   *gestor* (perfis SRE/CRE e unidade); o formulário de inscrição da família,
-   no plano original, seria `apps/portal` ou um app próprio. Está em
-   `apps/painel` por decisão de rota desta sessão — ao iniciar D-09 (matriz de
-   perfis) ou quando o painel do gestor for de fato construído, resolver o
-   nome do diretório (renomear este para `apps/inscricao` ou mover o painel
-   do gestor para outro lugar) e registrar em ADR.
+4. ~~**Destinação do diretório.**~~ **Resolvido.** `trilha-D.md` confirma:
+   `apps/painel/**` é território exclusivo do agente D (raio-X do candidato
+   D-10, painel da unidade D-12, painel do SRE/CRE D-13). `trilha-C.md`
+   confirma que `apps/portal/**` e `apps/dashboard/**` são de C. Nenhum plano
+   reserva um app para o formulário de inscrição da família — por isso o
+   app foi renomeado de `apps/painel` para **`apps/inscricao`** (nome neutro,
+   git history preservado via `git mv`), liberando `apps/painel` para a
+   Trilha D começar com o placeholder original da S0-01.
 5. **Regras de negócio ainda vivem no protótipo, não em `packages/core-inscricao`.**
    Régua, pontuação e validação (`regua2026.ts`, `validarInscricao.ts`) são
    standalone no painel. Quando A-01…A-04 forem implementadas, extrair para o
@@ -60,7 +62,7 @@
 
 ## O que foi feito nesta rodada de alinhamento
 
-1. `apps/painel/package.json` ganhou `@creche/contracts`, `@creche/geo` e
+1. `apps/inscricao/package.json` ganhou `@creche/contracts`, `@creche/geo` e
    `@creche/fixtures` como dependências de workspace; `next.config.mjs` ganhou
    `transpilePackages` e um `extensionAlias` de webpack (esses pacotes
    publicam `.ts` fonte direto, com imports `NodeNext` de extensão `.js` —
@@ -84,3 +86,6 @@
 5. `exemplo.ts`, `README.md`, páginas e componentes atualizados para os novos
    CEPs/unidades reais. Suíte inteira: **157 testes passando** (era 136 antes
    desta rodada); `pnpm lint`, `pnpm typecheck` e `next build` verdes.
+6. `apps/painel` → `apps/inscricao` (git mv, história preservada); pacote
+   renomeado para `@creche/inscricao`; `apps/painel` recriado como o
+   placeholder original da S0-01 (`export {}`), livre para a Trilha D.

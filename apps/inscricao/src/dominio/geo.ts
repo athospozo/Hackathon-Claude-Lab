@@ -57,7 +57,7 @@ const BAIRROS: Record<string, InfoBairro> = {
 
 // Prefixos de CEP (5 primeiros dígitos) → bairro. Cruzados contra os CEPs
 // reais de `04_UnidadesEscolaresComEndereco.csv` filtrando por bairro (não
-// digitados à mão) — ver apps/painel/CONFORMIDADE-S0.md para o método.
+// digitados à mão) — ver apps/inscricao/CONFORMIDADE-S0.md para o método.
 const PREFIXO_CEP_BAIRRO: Record<string, string> = {
   "20251": "Tijuca",
   "20260": "Tijuca",

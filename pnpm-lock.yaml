@@ -31,7 +31,7 @@ importers:
 
   apps/dashboard: {}
 
-  apps/painel:
+  apps/inscricao:
     dependencies:
       '@creche/contracts':
         specifier: workspace:*
@@ -61,6 +61,8 @@ importers:
       '@types/react-dom':
         specifier: ^19.0.0
         version: 19.2.5(@types/react@19.2.18)
+
+  apps/painel: {}
 
   apps/portal: {}
 
