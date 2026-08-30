@@ -1,16 +1,18 @@
 # Guia de demonstração — Trilha C num único PC
 
 > Branch `trilha-C` · 14/14 tarefas · 332 testes verdes · tudo roda offline, sem banco, sem conta externa.
+> **Requisitos:** Node.js 22+ e pnpm instalados. Nada mais.
 
 ## Preparação (1 minuto, uma vez)
 
-Abra um **terminal novo** (PowerShell ou cmd — precisa ser novo para enxergar o Node instalado) na pasta do projeto:
-
 ```powershell
-cd C:\Users\anna.damasceno\Desktop\claudelab\Hackathon-Claude-Lab
+git clone https://github.com/athospozo/Hackathon-Claude-Lab.git
+cd Hackathon-Claude-Lab
 git checkout trilha-C
 pnpm install        # só na primeira vez ou após trocar de branch
 ```
+
+(Se o repositório já estiver clonado, basta `git checkout trilha-C` + `pnpm install`.)
 
 ## A demo em um comando
 
@@ -111,6 +113,9 @@ schema na emissão. Conectar a trilha D = plugar produtor/consumidor; nenhuma re
 
 ## Problemas comuns
 
-- `node não é reconhecido` → o terminal é antigo; abra um novo (o PATH foi persistido no perfil do usuário).
 - Prévia desatualizada → rode `pnpm demo` de novo; os HTML são gerados, não editados.
-- Aviso amarelo `Unsupported engine` no pnpm → inofensivo (repo fixa Node 22, instalado 24); o CI usa 22.
+- Aviso amarelo `Unsupported engine` no pnpm → inofensivo se o Node local não for exatamente 22
+  (o repositório fixa `>=22 <23`; o CI usa 22). Tudo funciona em 22 ou 24.
+- `pnpm demo` não abre o navegador → o `start` do script é do Windows. Em macOS/Linux, gere com
+  `pnpm demo:portal && pnpm demo:dashboard` e abra `apps/portal/dist/preview.html` e
+  `apps/dashboard/dist/preview.html` manualmente (ou `open`/`xdg-open`).
