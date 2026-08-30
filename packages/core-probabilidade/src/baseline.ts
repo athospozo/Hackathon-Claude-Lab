@@ -32,7 +32,7 @@ const LIMIAR_ALTA = 0.49;
 // z da normal padrão para intervalo de 80% bicaudal (10 % em cada cauda).
 const Z_80 = 1.2816;
 
-function calcularFaixa(p: number, amostra: number): Faixa {
+export function calcularFaixa(p: number, amostra: number): Faixa {
   if (amostra === 0) return "INSUFICIENTE";
   if (p < LIMIAR_BAIXA) return "BAIXA";
   if (p >= LIMIAR_ALTA) return "ALTA";
