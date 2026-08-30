@@ -1,0 +1,50 @@
+[
+  {
+    "situacaoHistorica": "Confirmado",
+    "estadoOpcaoProposto": "MATRICULADA",
+    "confianca": "alta",
+    "nota": "Correspondência direta: a família confirmou a matrícula."
+  },
+  {
+    "situacaoHistorica": "Selecionado",
+    "estadoOpcaoProposto": "ALOCADA_AGUARDANDO_RESPONSAVEL",
+    "confianca": "alta",
+    "nota": "A vaga foi oferecida; aguardando resposta da família."
+  },
+  {
+    "situacaoHistorica": "Selecionado da lista",
+    "estadoOpcaoProposto": "ALOCADA_AGUARDANDO_RESPONSAVEL",
+    "confianca": "alta",
+    "nota": "Mesmo estado de 'Selecionado', alcançado pela lista de espera em vez de seleção direta."
+  },
+  {
+    "situacaoHistorica": "Lista de espera",
+    "estadoOpcaoProposto": "CLASSIFICADA",
+    "confianca": "alta",
+    "nota": "Ainda na fila, sem oferta de vaga."
+  },
+  {
+    "situacaoHistorica": "Ativo",
+    "estadoOpcaoProposto": "CLASSIFICADA",
+    "confianca": "alta",
+    "nota": "Volume residual (0,1%); tratado como sinônimo de 'Lista de espera' nos dados históricos."
+  },
+  {
+    "situacaoHistorica": "Cancelado na confirmacao",
+    "estadoOpcaoProposto": "RECUSADA_PELO_RESPONSAVEL",
+    "confianca": "baixa",
+    "nota": "🟡 D-5 — proxy não validado. Conflaciona recusa explícita com não comparecimento/não localização; a coluna 'situacao' não distingue os dois casos. ESBOCO_PROJETO.md §3 trata este bucket como 'a vaga voltou vazia' — é o número que justifica a Trilha D (38,2% das vagas ofertadas)."
+  },
+  {
+    "situacaoHistorica": "Cancelado pelo sistema",
+    "estadoOpcaoProposto": "ENCERRADA_SEM_VAGA",
+    "confianca": "baixa",
+    "nota": "🟡 D-5 — proxy não validado. Maior bucket (39% de todas as linhas); provavelmente conflacia opções PRETERIDAS (a família matriculou em outra opção) com opções que nunca chegaram a receber oferta até o fim do ciclo. A coluna não permite separar os dois casos."
+  },
+  {
+    "situacaoHistorica": "Cancelado",
+    "estadoOpcaoProposto": "ENCERRADA_SEM_VAGA",
+    "confianca": "baixa",
+    "nota": "🟡 D-5 — proxy não validado. Sem detalhe adicional na base para diferenciar de 'Cancelado pelo sistema'."
+  }
+]
