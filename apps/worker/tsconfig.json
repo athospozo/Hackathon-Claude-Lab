@@ -5,5 +5,9 @@
     "outDir": "dist"
   },
   "include": ["src"],
-  "references": [{ "path": "../../packages/core-probabilidade" }]
+  "references": [
+    { "path": "../../packages/contracts" },
+    { "path": "../../packages/core-probabilidade" },
+    { "path": "../../packages/notificacao" }
+  ]
 }

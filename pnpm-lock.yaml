@@ -49,7 +49,15 @@ importers:
         specifier: ^4.19.2
         version: 4.23.12
 
-  apps/dashboard: {}
+  apps/dashboard:
+    dependencies:
+      '@creche/contracts':
+        specifier: workspace:*
+        version: link:../../packages/contracts
+    devDependencies:
+      '@creche/fixtures':
+        specifier: workspace:*
+        version: link:../../packages/fixtures
 
   apps/inscricao:
     dependencies:
@@ -122,13 +130,34 @@ importers:
         specifier: ^19.0.0
         version: 19.2.5(@types/react@19.2.18)
 
-  apps/portal: {}
+  apps/portal:
+    dependencies:
+      '@creche/contracts':
+        specifier: workspace:*
+        version: link:../../packages/contracts
+      '@creche/notificacao':
+        specifier: workspace:*
+        version: link:../../packages/notificacao
+    devDependencies:
+      '@creche/fixtures':
+        specifier: workspace:*
+        version: link:../../packages/fixtures
 
   apps/worker:
     dependencies:
+      '@creche/contracts':
+        specifier: workspace:*
+        version: link:../../packages/contracts
       '@creche/core-probabilidade':
         specifier: workspace:*
         version: link:../../packages/core-probabilidade
+      '@creche/notificacao':
+        specifier: workspace:*
+        version: link:../../packages/notificacao
+    devDependencies:
+      tsx:
+        specifier: ^4.19.2
+        version: 4.23.12
 
   etl:
     dependencies:
@@ -215,6 +244,12 @@ importers:
         version: 4.23.12
 
   packages/geo:
+    dependencies:
+      '@creche/contracts':
+        specifier: workspace:*
+        version: link:../contracts
+
+  packages/notificacao:
     dependencies:
       '@creche/contracts':
         specifier: workspace:*
