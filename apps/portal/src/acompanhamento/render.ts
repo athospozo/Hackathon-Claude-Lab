@@ -11,6 +11,7 @@
 // `lang="pt-BR"`, viewport responsiva, nenhuma largura fixa em px, marcação
 // semântica (landmarks e listas de definição), zero controle não-focável.
 
+import type { FormularioAutoatendimento } from "./autoatendimento.js";
 import { CORES } from "./cores.js";
 import type { PainelAcompanhamento } from "./modelo.js";
 import { TEXTOS } from "./textos.js";
@@ -62,6 +63,26 @@ const ESTILO = `
   dt { font-weight: 600; margin-top: 0.5rem; }
   dd { margin: 0.25rem 0 0 0; }
   ul { padding-left: 1.5rem; }
+  .campo { margin-bottom: 1rem; border: none; padding: 0; }
+  .campo legend { font-weight: 600; margin-bottom: 0.25rem; padding: 0; }
+  .campo label { display: block; margin-top: 0.5rem; }
+  .campo input {
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 1rem;
+    padding: 0.5rem;
+    border: 1px solid ${CORES.bordaSuave};
+    border-radius: 0.25rem;
+  }
+  .campo .ajuda { font-size: 1rem; margin: 0.25rem 0 0 0; color: ${CORES.texto}; }
+  button[type="submit"] {
+    font-size: 1rem;
+    padding: 0.6rem 1.25rem;
+    background: ${CORES.destaqueFundo};
+    color: ${CORES.destaqueFrente};
+    border: none;
+    border-radius: 0.25rem;
+  }
 `;
 
 function renderOpcoes(painel: PainelAcompanhamento): string {
@@ -109,7 +130,57 @@ function renderPrazo(painel: PainelAcompanhamento): string {
     </section>`;
 }
 
-export function renderizarPagina(painel: PainelAcompanhamento): string {
+function tipoInput(nomeCampoHtml: string): string {
+  return nomeCampoHtml === "emailPrincipal" ? "email" : "text";
+}
+
+function renderSubcampo(sub: FormularioAutoatendimento["campos"][number]["subcampos"][number]): string {
+  const id = `campo-${sub.nomeCampoHtml}`;
+  return `
+      <label for="${id}">${escaparHtml(sub.rotulo)}</label>
+      <input type="${tipoInput(sub.nomeCampoHtml)}" id="${id}" name="${sub.nomeCampoHtml}" value="${escaparHtml(sub.valorAtual)}">`;
+}
+
+function renderCampoFormulario(campo: FormularioAutoatendimento["campos"][number]): string {
+  const idAjuda = `ajuda-${campo.nome}`;
+  const subcampos = campo.subcampos.map(renderSubcampo).join("");
+  return `
+    <fieldset class="campo" aria-describedby="${idAjuda}">
+      <legend>${escaparHtml(campo.rotulo)}</legend>
+      ${subcampos}
+      <p id="${idAjuda}" class="ajuda">${escaparHtml(campo.ajuda)}</p>
+    </fieldset>`;
+}
+
+/**
+ * Formulário de autoatendimento (C-14). Casca provisória, mesmo motivo do
+ * restante do arquivo: sem submissão via JS, é um `<form>` HTML puro, method
+ * POST — funciona sem framework e continua funcionando quando o framework
+ * chegar, porque `montarFormulario` já separa o dado da marcação.
+ */
+export function renderizarFormularioAutoatendimento(form: FormularioAutoatendimento): string {
+  const campos = form.campos.map(renderCampoFormulario).join("");
+  return `
+    <section aria-labelledby="autoatendimento-titulo">
+      <h2 id="autoatendimento-titulo">${escaparHtml(form.titulo)}</h2>
+      <p class="aviso" role="note">${escaparHtml(form.aviso)}</p>
+      <form method="post" action="atualizar-contato">
+        ${campos}
+        <button type="submit">Salvar</button>
+      </form>
+    </section>`;
+}
+
+/**
+ * `formulario` é opcional porque C-02 já testava a página sem C-14 existir.
+ * Quando presente, o autoatendimento aparece **no mesmo link de
+ * acompanhamento** — a família não vai à CRE nem faz login para atualizar o
+ * próprio contato, é o requisito central de C-14.
+ */
+export function renderizarPagina(
+  painel: PainelAcompanhamento,
+  formulario?: FormularioAutoatendimento,
+): string {
   return `<!doctype html>
 <html lang="pt-BR">
 <head>
@@ -127,6 +198,7 @@ export function renderizarPagina(painel: PainelAcompanhamento): string {
     ${renderOpcoes(painel)}
     <h2>${escaparHtml(TEXTOS.rotulos.proximosPassos)}</h2>
     <ul>${painel.proximosPassos.map((p) => `<li>${escaparHtml(p)}</li>`).join("")}</ul>
+    ${formulario ? renderizarFormularioAutoatendimento(formulario) : ""}
   </main>
 </body>
 </html>`;

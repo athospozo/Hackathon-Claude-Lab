@@ -119,7 +119,10 @@ describe("conteúdo obrigatório na tela", () => {
     expect(HTML).toContain("Chance alta");
     expect(HTML).toContain("entre 60 e 80 de cada 100");
     expect(HTML).toContain("Estimativa baseada nos anos anteriores");
-    expect(HTML).not.toContain("%");
+    // "%" pode existir no CSS (largura de input, por exemplo) — a regra é sobre
+    // o que a família lê, então a checagem é só no <body>, não no documento inteiro.
+    const corpo = HTML.slice(HTML.indexOf("<body>"));
+    expect(corpo).not.toContain("%");
   });
 
   it("o prazo e os documentos aparecem quando há convocação", () => {

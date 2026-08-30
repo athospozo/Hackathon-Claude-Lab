@@ -101,15 +101,15 @@ Cada alteração grava `verificadoEm` — é o carimbo que D-10 usa para marcar 
 pnpm -F @creche/portal test autoatendimento
 pnpm -F @creche/api test atualizacao-contato
 ```
-- [ ] Teste: atualizar telefone pelo token funciona e grava `verificadoEm` = agora
-- [ ] Teste: tentar alterar opção de creche, resposta da régua ou pontuação pelo portal → **403**, com registro
-- [ ] Teste: histórico de contatos anteriores é preservado — atualização **não** apaga o número antigo (auditoria)
-- [ ] Teste: alteração de contato entra no histórico de contato (D-11) como evento `ENTRADA`
-- [ ] Teste: telefone novo em formato inválido → erro legível, em linguagem simples, não `"E.164 validation failed"`
-- [ ] Teste: rate limit por token — token não vira ferramenta de enumeração nem de spam
-- [ ] Teste: token revogado não atualiza nada
-- [ ] Teste: confirmação da alteração é enviada ao **contato anterior e ao novo** (defesa contra troca maliciosa)
-- [ ] Teste: acessível e legível em 360 px
+- [x] Teste: atualizar telefone pelo token funciona e grava `verificadoEm` = agora
+- [x] Teste: tentar alterar opção de creche, resposta da régua ou pontuação pelo portal → **403**, com registro
+- [x] Teste: histórico de contatos anteriores é preservado — atualização **não** apaga o número antigo (auditoria)
+- [x] Teste: alteração de contato entra no histórico de contato (D-11) como evento `ENTRADA`
+- [x] Teste: telefone novo em formato inválido → erro legível, em linguagem simples, não `"E.164 validation failed"`
+- [x] Teste: rate limit por token — token não vira ferramenta de enumeração nem de spam
+- [x] Teste: token revogado não atualiza nada
+- [x] Teste: confirmação da alteração é enviada ao **contato anterior e ao novo** (defesa contra troca maliciosa)
+- [x] Teste: acessível e legível em 360 px
 
 **Proibido:** exigir login. Permitir edição de qualquer campo que influencie a classificação.
 
