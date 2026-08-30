@@ -180,10 +180,10 @@ Templates: `status_inscricao` (broadcast, C-07) · `admissao_documentos` (1:1, C
 ```bash
 pnpm -F @creche/notificacao test templates
 ```
-- [ ] Teste: variáveis renderizam **na ordem exata** exigida pela Meta
-- [ ] Teste: template com variável faltando **falha em tempo de teste**, não em runtime
-- [ ] Teste: nenhum template contém PII fora das variáveis declaradas
-- [ ] `docs/templates-whatsapp.md` com texto, status de aprovação, variáveis e data de submissão
+- [x] Teste: variáveis renderizam **na ordem exata** exigida pela Meta
+- [x] Teste: template com variável faltando **falha em tempo de teste**, não em runtime
+- [x] Teste: nenhum template contém PII fora das variáveis declaradas
+- [x] `docs/templates-whatsapp.md` com texto, status de aprovação, variáveis e data de submissão
 - [ ] Submissão registrada com data (o relógio externo começa a correr aqui)
 
 ---
