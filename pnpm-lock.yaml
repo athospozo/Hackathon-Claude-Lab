@@ -105,6 +105,9 @@ importers:
       '@creche/etl':
         specifier: workspace:*
         version: link:../../etl
+      '@creche/geo':
+        specifier: workspace:*
+        version: link:../geo
     devDependencies:
       tsx:
         specifier: ^4.19.2

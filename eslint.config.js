@@ -34,6 +34,7 @@ export default [
       "packages/core-probabilidade/src/medir.ts",
       "packages/core-probabilidade/src/avaliar.ts",
       "packages/core-probabilidade/src/escolherK.ts",
+      "packages/core-probabilidade/src/medirTerritorio.ts",
     ],
     rules: {
       "no-console": "off",

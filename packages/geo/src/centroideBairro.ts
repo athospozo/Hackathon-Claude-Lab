@@ -1,6 +1,6 @@
 import type { Coordenada } from "./coordenada.js";
 
-function normalizarNomeBairro(bairro: string): string {
+export function normalizarNomeBairro(bairro: string): string {
   return bairro.trim().toUpperCase();
 }
 

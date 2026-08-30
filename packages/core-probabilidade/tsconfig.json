@@ -5,5 +5,5 @@
     "outDir": "dist"
   },
   "include": ["src"],
-  "references": [{ "path": "../contracts" }, { "path": "../../etl" }]
+  "references": [{ "path": "../contracts" }, { "path": "../../etl" }, { "path": "../geo" }]
 }
