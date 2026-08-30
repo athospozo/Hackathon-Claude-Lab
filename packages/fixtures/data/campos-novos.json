@@ -1,0 +1,3083 @@
+[
+  {
+    "inscricaoId": "195|10|10503",
+    "enderecos": [
+      {
+        "id": "195|10|10503:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23930012",
+        "bairro": "Realengo",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|10503:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23656191",
+        "bairro": "Guaratiba",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": false,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|10503:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521150628028",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 3,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|1144",
+    "enderecos": [
+      {
+        "id": "195|10|1144:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23258553",
+        "bairro": "Campo Grande",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|1144:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521448745577",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 4,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|1147",
+    "enderecos": [
+      {
+        "id": "195|10|1147:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23845085",
+        "bairro": "Guaratiba",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|1147:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23909465",
+        "bairro": "Bangu",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|1147:end-3",
+        "tipo": "OUTRO",
+        "cep": "23456573",
+        "bairro": "Campo Grande",
+        "rotulo": "outro ponto de referência",
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|1147:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521977983432",
+      "email": null,
+      "aceitaWhatsapp": true,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 4,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|1176",
+    "enderecos": [
+      {
+        "id": "195|10|1176:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23836243",
+        "bairro": "Santa Cruz",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|1176:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23997417",
+        "bairro": "Realengo",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|1176:end-3",
+        "tipo": "OUTRO",
+        "cep": "23824488",
+        "bairro": "Campo Grande",
+        "rotulo": "outro ponto de referência",
+        "usarNoRanking": false,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|1176:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521524989308",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 4,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|1177",
+    "enderecos": [
+      {
+        "id": "195|10|1177:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23682811",
+        "bairro": "Bangu",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|1177:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23112121",
+        "bairro": "Bangu",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|1177:end-3",
+        "tipo": "OUTRO",
+        "cep": "23184735",
+        "bairro": "Campo Grande",
+        "rotulo": "outro ponto de referência",
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|1177:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521367153896",
+      "email": null,
+      "aceitaWhatsapp": true,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 3,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|1202",
+    "enderecos": [
+      {
+        "id": "195|10|1202:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23190343",
+        "bairro": "Bangu",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|1202:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23236390",
+        "bairro": "Realengo",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": false,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|1202:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521370222697",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 3,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|1203",
+    "enderecos": [
+      {
+        "id": "195|10|1203:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23414215",
+        "bairro": "Campo Grande",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|1203:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23313407",
+        "bairro": "Bangu",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": false,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|1203:end-3",
+        "tipo": "OUTRO",
+        "cep": "23502111",
+        "bairro": "Campo Grande",
+        "rotulo": "outro ponto de referência",
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|1203:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|1203:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 3,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|1203:end-3",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521998358184",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 3,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|1274",
+    "enderecos": [
+      {
+        "id": "195|10|1274:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23229079",
+        "bairro": "Campo Grande",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|1274:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23309343",
+        "bairro": "Realengo",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": false,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|1274:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521302170919",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 3,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|2070",
+    "enderecos": [
+      {
+        "id": "195|10|2070:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23612043",
+        "bairro": "Realengo",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|2070:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23142169",
+        "bairro": "Bangu",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": false,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|2070:end-3",
+        "tipo": "OUTRO",
+        "cep": "23956933",
+        "bairro": "Bangu",
+        "rotulo": "outro ponto de referência",
+        "usarNoRanking": false,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|2070:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|2070:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 3,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|2070:end-3",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521679946349",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 1,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|2071",
+    "enderecos": [
+      {
+        "id": "195|10|2071:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23917033",
+        "bairro": "Realengo",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|2071:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|2071:end-1",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 3,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|2071:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521657625363",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 1,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|2622",
+    "enderecos": [
+      {
+        "id": "195|10|2622:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23766947",
+        "bairro": "Realengo",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|2622:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521893199653",
+      "email": null,
+      "aceitaWhatsapp": true,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 3,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|2625",
+    "enderecos": [
+      {
+        "id": "195|10|2625:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23355667",
+        "bairro": "Santa Cruz",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|2625:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521160028780",
+      "email": null,
+      "aceitaWhatsapp": true,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 3,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|2934",
+    "enderecos": [
+      {
+        "id": "195|10|2934:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23971325",
+        "bairro": "Campo Grande",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|2934:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23633174",
+        "bairro": "Guaratiba",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|2934:end-3",
+        "tipo": "OUTRO",
+        "cep": "23471124",
+        "bairro": "Bangu",
+        "rotulo": "outro ponto de referência",
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|2934:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|2934:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 3,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|2934:end-3",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 4,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|2934:end-1",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521730485125",
+      "email": null,
+      "aceitaWhatsapp": true,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 2,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|2937",
+    "enderecos": [
+      {
+        "id": "195|10|2937:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23690827",
+        "bairro": "Bangu",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|2937:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521383645483",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 4,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|2986",
+    "enderecos": [
+      {
+        "id": "195|10|2986:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23117821",
+        "bairro": "Santa Cruz",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|2986:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|2986:end-1",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521972759017",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 3,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|2987",
+    "enderecos": [
+      {
+        "id": "195|10|2987:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23343984",
+        "bairro": "Guaratiba",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|2987:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|2987:end-1",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521918138258",
+      "email": null,
+      "aceitaWhatsapp": true,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 2,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|2990",
+    "enderecos": [
+      {
+        "id": "195|10|2990:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23748185",
+        "bairro": "Santa Cruz",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|2990:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23835701",
+        "bairro": "Guaratiba",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|2990:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|2990:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 3,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|2990:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 4,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|2990:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 5,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|2990:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521643284956",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 3,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|2997",
+    "enderecos": [
+      {
+        "id": "195|10|2997:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23838552",
+        "bairro": "Bangu",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|2997:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23427253",
+        "bairro": "Realengo",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": false,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|2997:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521860026782",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 5,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|3064",
+    "enderecos": [
+      {
+        "id": "195|10|3064:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23305079",
+        "bairro": "Campo Grande",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|3064:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23224590",
+        "bairro": "Guaratiba",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|3064:end-3",
+        "tipo": "OUTRO",
+        "cep": "23752208",
+        "bairro": "Santa Cruz",
+        "rotulo": "outro ponto de referência",
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3064:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|3064:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 3,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3064:end-3",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 4,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|3064:end-1",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521866391238",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 3,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|3065",
+    "enderecos": [
+      {
+        "id": "195|10|3065:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23708101",
+        "bairro": "Guaratiba",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3065:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|3065:end-1",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 3,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3065:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521313072697",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 1,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|3105",
+    "enderecos": [
+      {
+        "id": "195|10|3105:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23365294",
+        "bairro": "Santa Cruz",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|3105:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23639439",
+        "bairro": "Guaratiba",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": false,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|3105:end-3",
+        "tipo": "OUTRO",
+        "cep": "23204894",
+        "bairro": "Guaratiba",
+        "rotulo": "outro ponto de referência",
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3105:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|3105:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 3,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3105:end-3",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 4,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|3105:end-1",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 5,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3105:end-2",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521398264574",
+      "email": null,
+      "aceitaWhatsapp": true,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 4,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|3106",
+    "enderecos": [
+      {
+        "id": "195|10|3106:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23709347",
+        "bairro": "Santa Cruz",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|3106:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23240478",
+        "bairro": "Guaratiba",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3106:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|3106:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 3,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3106:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 4,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|3106:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 5,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3106:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521936920286",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 3,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|3110",
+    "enderecos": [
+      {
+        "id": "195|10|3110:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23652262",
+        "bairro": "Guaratiba",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3110:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|3110:end-1",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 3,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3110:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 4,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|3110:end-1",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521270385165",
+      "email": null,
+      "aceitaWhatsapp": true,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 3,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|3111",
+    "enderecos": [
+      {
+        "id": "195|10|3111:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23959533",
+        "bairro": "Realengo",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|3111:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23434685",
+        "bairro": "Campo Grande",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3111:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|3111:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 3,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3111:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 4,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|3111:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 5,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3111:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521470489877",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 5,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|3161",
+    "enderecos": [
+      {
+        "id": "195|10|3161:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23976500",
+        "bairro": "Realengo",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3161:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|3161:end-1",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 3,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3161:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 4,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|3161:end-1",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 5,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3161:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521592279109",
+      "email": null,
+      "aceitaWhatsapp": true,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 5,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|3166",
+    "enderecos": [
+      {
+        "id": "195|10|3166:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23981274",
+        "bairro": "Campo Grande",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|3166:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23420078",
+        "bairro": "Santa Cruz",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3166:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|3166:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 3,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3166:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 4,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|3166:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 5,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3166:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521187837129",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 2,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|3174",
+    "enderecos": [
+      {
+        "id": "195|10|3174:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23579644",
+        "bairro": "Realengo",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|3174:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23579012",
+        "bairro": "Realengo",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3174:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|3174:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521993827286",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 1,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|3175",
+    "enderecos": [
+      {
+        "id": "195|10|3175:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23589929",
+        "bairro": "Bangu",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|3175:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23532681",
+        "bairro": "Bangu",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3175:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|3175:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 3,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3175:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 4,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|3175:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 5,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3175:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521525411011",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 5,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|3622",
+    "enderecos": [
+      {
+        "id": "195|10|3622:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23912390",
+        "bairro": "Campo Grande",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|3622:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23699018",
+        "bairro": "Bangu",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": false,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|3622:end-3",
+        "tipo": "OUTRO",
+        "cep": "23322450",
+        "bairro": "Campo Grande",
+        "rotulo": "outro ponto de referência",
+        "usarNoRanking": false,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3622:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|3622:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 3,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3622:end-3",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521316679952",
+      "email": null,
+      "aceitaWhatsapp": true,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 3,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|3623",
+    "enderecos": [
+      {
+        "id": "195|10|3623:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23414148",
+        "bairro": "Campo Grande",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3623:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521354379239",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 1,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|3638",
+    "enderecos": [
+      {
+        "id": "195|10|3638:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23728705",
+        "bairro": "Guaratiba",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|3638:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23806809",
+        "bairro": "Campo Grande",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": false,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|3638:end-3",
+        "tipo": "OUTRO",
+        "cep": "23868977",
+        "bairro": "Santa Cruz",
+        "rotulo": "outro ponto de referência",
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3638:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|3638:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 3,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3638:end-3",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521111047884",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 3,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|3682",
+    "enderecos": [
+      {
+        "id": "195|10|3682:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23478447",
+        "bairro": "Realengo",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|3682:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23184950",
+        "bairro": "Campo Grande",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3682:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|3682:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 3,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3682:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521102287528",
+      "email": null,
+      "aceitaWhatsapp": true,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 2,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|3683",
+    "enderecos": [
+      {
+        "id": "195|10|3683:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23346536",
+        "bairro": "Santa Cruz",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|3683:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23498680",
+        "bairro": "Santa Cruz",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": false,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|3683:end-3",
+        "tipo": "OUTRO",
+        "cep": "23315258",
+        "bairro": "Realengo",
+        "rotulo": "outro ponto de referência",
+        "usarNoRanking": false,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3683:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|3683:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 3,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3683:end-3",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 4,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|3683:end-1",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 5,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3683:end-2",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521540560503",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 3,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|3693",
+    "enderecos": [
+      {
+        "id": "195|10|3693:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23415858",
+        "bairro": "Guaratiba",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|3693:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23812861",
+        "bairro": "Bangu",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|3693:end-3",
+        "tipo": "OUTRO",
+        "cep": "23668259",
+        "bairro": "Campo Grande",
+        "rotulo": "outro ponto de referência",
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|3693:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|3693:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521365695284",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 3,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|4138",
+    "enderecos": [
+      {
+        "id": "195|10|4138:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23522403",
+        "bairro": "Santa Cruz",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|4138:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23584395",
+        "bairro": "Guaratiba",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|4138:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|4138:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 3,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|4138:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 4,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|4138:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 5,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|4138:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521792180784",
+      "email": null,
+      "aceitaWhatsapp": true,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 2,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|4868",
+    "enderecos": [
+      {
+        "id": "195|10|4868:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23302955",
+        "bairro": "Santa Cruz",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|4868:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23790343",
+        "bairro": "Campo Grande",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": false,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|4868:end-3",
+        "tipo": "OUTRO",
+        "cep": "23232680",
+        "bairro": "Guaratiba",
+        "rotulo": "outro ponto de referência",
+        "usarNoRanking": false,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|4868:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|4868:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 3,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|4868:end-3",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 4,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|4868:end-1",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521588181597",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 2,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|4869",
+    "enderecos": [
+      {
+        "id": "195|10|4869:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23730781",
+        "bairro": "Realengo",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|4869:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521147368593",
+      "email": null,
+      "aceitaWhatsapp": true,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 2,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|5472",
+    "enderecos": [
+      {
+        "id": "195|10|5472:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23142137",
+        "bairro": "Bangu",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|5472:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23524637",
+        "bairro": "Santa Cruz",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|5472:end-3",
+        "tipo": "OUTRO",
+        "cep": "23882348",
+        "bairro": "Bangu",
+        "rotulo": "outro ponto de referência",
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|5472:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|5472:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 3,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|5472:end-3",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 4,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|5472:end-1",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521306701066",
+      "email": null,
+      "aceitaWhatsapp": true,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 2,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|5473",
+    "enderecos": [
+      {
+        "id": "195|10|5473:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23280869",
+        "bairro": "Campo Grande",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|5473:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23480527",
+        "bairro": "Bangu",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": false,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|5473:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521759386154",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 3,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|570",
+    "enderecos": [
+      {
+        "id": "195|10|570:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23480979",
+        "bairro": "Campo Grande",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|570:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23692608",
+        "bairro": "Guaratiba",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": false,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|570:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|570:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521298419675",
+      "email": null,
+      "aceitaWhatsapp": true,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 4,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|571",
+    "enderecos": [
+      {
+        "id": "195|10|571:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23200627",
+        "bairro": "Campo Grande",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|571:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23822733",
+        "bairro": "Santa Cruz",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|571:end-3",
+        "tipo": "OUTRO",
+        "cep": "23423672",
+        "bairro": "Santa Cruz",
+        "rotulo": "outro ponto de referência",
+        "usarNoRanking": false,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|571:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|571:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 3,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|571:end-3",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521341777536",
+      "email": null,
+      "aceitaWhatsapp": true,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 5,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|6270",
+    "enderecos": [
+      {
+        "id": "195|10|6270:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23383257",
+        "bairro": "Campo Grande",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|6270:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23227699",
+        "bairro": "Realengo",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": false,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|6270:end-3",
+        "tipo": "OUTRO",
+        "cep": "23187027",
+        "bairro": "Campo Grande",
+        "rotulo": "outro ponto de referência",
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|6270:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521925736497",
+      "email": null,
+      "aceitaWhatsapp": true,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 4,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|6273",
+    "enderecos": [
+      {
+        "id": "195|10|6273:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23800657",
+        "bairro": "Bangu",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|6273:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23442098",
+        "bairro": "Campo Grande",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|6273:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|6273:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521590481106",
+      "email": null,
+      "aceitaWhatsapp": true,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 5,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|6438",
+    "enderecos": [
+      {
+        "id": "195|10|6438:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23825022",
+        "bairro": "Santa Cruz",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|6438:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23123880",
+        "bairro": "Realengo",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|6438:end-3",
+        "tipo": "OUTRO",
+        "cep": "23620684",
+        "bairro": "Guaratiba",
+        "rotulo": "outro ponto de referência",
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|6438:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521484164120",
+      "email": null,
+      "aceitaWhatsapp": true,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 2,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|6439",
+    "enderecos": [
+      {
+        "id": "195|10|6439:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23887043",
+        "bairro": "Campo Grande",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|6439:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23608725",
+        "bairro": "Guaratiba",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|6439:end-3",
+        "tipo": "OUTRO",
+        "cep": "23726560",
+        "bairro": "Santa Cruz",
+        "rotulo": "outro ponto de referência",
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|6439:end-1",
+        "texto": null,
+        "sintetico": true
+      },
+      {
+        "ordemOpcao": 2,
+        "motivo": "OUTRO",
+        "enderecoReferenciaId": "195|10|6439:end-2",
+        "texto": "justificativa sintética para outro",
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521341544334",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 1,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|6449",
+    "enderecos": [
+      {
+        "id": "195|10|6449:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23739153",
+        "bairro": "Bangu",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|6449:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521291638165",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 2,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|6471",
+    "enderecos": [
+      {
+        "id": "195|10|6471:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23131843",
+        "bairro": "Bangu",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|6471:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521868217170",
+      "email": null,
+      "aceitaWhatsapp": true,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 1,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|6481",
+    "enderecos": [
+      {
+        "id": "195|10|6481:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23664455",
+        "bairro": "Bangu",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|6481:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23583633",
+        "bairro": "Bangu",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|6481:end-3",
+        "tipo": "OUTRO",
+        "cep": "23780777",
+        "bairro": "Guaratiba",
+        "rotulo": "outro ponto de referência",
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|6481:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521324816610",
+      "email": null,
+      "aceitaWhatsapp": true,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 4,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|7110",
+    "enderecos": [
+      {
+        "id": "195|10|7110:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23160284",
+        "bairro": "Campo Grande",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|7110:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23131949",
+        "bairro": "Bangu",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|7110:end-3",
+        "tipo": "OUTRO",
+        "cep": "23794588",
+        "bairro": "Realengo",
+        "rotulo": "outro ponto de referência",
+        "usarNoRanking": false,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|7110:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521106196086",
+      "email": null,
+      "aceitaWhatsapp": true,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 3,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  },
+  {
+    "inscricaoId": "195|10|7111",
+    "enderecos": [
+      {
+        "id": "195|10|7111:end-1",
+        "tipo": "RESIDENCIA",
+        "cep": "23272467",
+        "bairro": "Realengo",
+        "rotulo": null,
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|7111:end-2",
+        "tipo": "TRABALHO",
+        "cep": "23983041",
+        "bairro": "Guaratiba",
+        "rotulo": "trabalho do responsável",
+        "usarNoRanking": true,
+        "sintetico": true
+      },
+      {
+        "id": "195|10|7111:end-3",
+        "tipo": "OUTRO",
+        "cep": "23468323",
+        "bairro": "Guaratiba",
+        "rotulo": "outro ponto de referência",
+        "usarNoRanking": true,
+        "sintetico": true
+      }
+    ],
+    "justificativas": [
+      {
+        "ordemOpcao": 1,
+        "motivo": "TRABALHO",
+        "enderecoReferenciaId": "195|10|7111:end-1",
+        "texto": null,
+        "sintetico": true
+      }
+    ],
+    "contatoEmergencia": {
+      "tipo": "EMERGENCIA",
+      "nome": "Contato Sintético",
+      "parentesco": "tia",
+      "telefone": "+5521958200063",
+      "email": null,
+      "aceitaWhatsapp": false,
+      "verificadoEm": null,
+      "sintetico": true
+    },
+    "janelasContato": [
+      {
+        "diaSemana": 5,
+        "horaInicio": "09:00",
+        "horaFim": "12:00",
+        "sintetico": true
+      }
+    ]
+  }
+]

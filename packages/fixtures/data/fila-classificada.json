@@ -1,0 +1,5102 @@
+[
+  {
+    "inscricaoId": "fixture-fila:209008:0",
+    "unidadeId": "209008",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 1,
+    "pontuacaoTotal": 100,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-21T03:00:00.000Z",
+      1313361606
+    ],
+    "dataInscricao": "2025-02-21T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209008:8",
+    "unidadeId": "209008",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 2,
+    "pontuacaoTotal": 89,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-01T03:00:00.000Z",
+      1447582558
+    ],
+    "dataInscricao": "2025-01-01T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209008:3",
+    "unidadeId": "209008",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 3,
+    "pontuacaoTotal": 69,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-21T03:00:00.000Z",
+      1296583987
+    ],
+    "dataInscricao": "2025-03-21T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209008:6",
+    "unidadeId": "209008",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 4,
+    "pontuacaoTotal": 60,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-17T03:00:00.000Z",
+      1346916844
+    ],
+    "dataInscricao": "2025-01-17T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209008:2",
+    "unidadeId": "209008",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 5,
+    "pontuacaoTotal": 56,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-15T03:00:00.000Z",
+      1279806368
+    ],
+    "dataInscricao": "2025-02-15T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209008:9",
+    "unidadeId": "209008",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 6,
+    "pontuacaoTotal": 56,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-25T03:00:00.000Z",
+      1464360177
+    ],
+    "dataInscricao": "2025-03-25T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209008:5",
+    "unidadeId": "209008",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 7,
+    "pontuacaoTotal": 51,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-29T03:00:00.000Z",
+      1397249701
+    ],
+    "dataInscricao": "2025-03-29T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209008:7",
+    "unidadeId": "209008",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 8,
+    "pontuacaoTotal": 48,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-02T03:00:00.000Z",
+      1363694463
+    ],
+    "dataInscricao": "2025-03-02T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209008:4",
+    "unidadeId": "209008",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 9,
+    "pontuacaoTotal": 47,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-17T03:00:00.000Z",
+      1380472082
+    ],
+    "dataInscricao": "2025-01-17T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209008:1",
+    "unidadeId": "209008",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 10,
+    "pontuacaoTotal": 24,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-21T03:00:00.000Z",
+      1330139225
+    ],
+    "dataInscricao": "2025-02-21T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209024:3",
+    "unidadeId": "209024",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 1,
+    "pontuacaoTotal": 88,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-10T03:00:00.000Z",
+      2506956721
+    ],
+    "dataInscricao": "2025-01-10T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209024:5",
+    "unidadeId": "209024",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 2,
+    "pontuacaoTotal": 88,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-20T03:00:00.000Z",
+      2540511959
+    ],
+    "dataInscricao": "2025-03-20T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209024:1",
+    "unidadeId": "209024",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 3,
+    "pontuacaoTotal": 85,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-21T03:00:00.000Z",
+      2473401483
+    ],
+    "dataInscricao": "2025-02-21T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209024:6",
+    "unidadeId": "209024",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 4,
+    "pontuacaoTotal": 74,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-22T03:00:00.000Z",
+      2557289578
+    ],
+    "dataInscricao": "2025-02-22T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209024:8",
+    "unidadeId": "209024",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 5,
+    "pontuacaoTotal": 57,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-05T03:00:00.000Z",
+      2322402912
+    ],
+    "dataInscricao": "2025-02-05T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209024:2",
+    "unidadeId": "209024",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 6,
+    "pontuacaoTotal": 49,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-04T03:00:00.000Z",
+      2490179102
+    ],
+    "dataInscricao": "2025-03-04T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209024:9",
+    "unidadeId": "209024",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 7,
+    "pontuacaoTotal": 16,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-08T03:00:00.000Z",
+      2339180531
+    ],
+    "dataInscricao": "2025-03-08T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209024:0",
+    "unidadeId": "209024",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 8,
+    "pontuacaoTotal": 9,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-19T03:00:00.000Z",
+      2456623864
+    ],
+    "dataInscricao": "2025-01-19T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209024:7",
+    "unidadeId": "209024",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 9,
+    "pontuacaoTotal": 7,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-14T03:00:00.000Z",
+      2574067197
+    ],
+    "dataInscricao": "2025-02-14T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209024:4",
+    "unidadeId": "209024",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 10,
+    "pontuacaoTotal": 5,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-03T03:00:00.000Z",
+      2523734340
+    ],
+    "dataInscricao": "2025-01-03T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209026:0",
+    "unidadeId": "209026",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 1,
+    "pontuacaoTotal": 71,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-26T03:00:00.000Z",
+      2909802806
+    ],
+    "dataInscricao": "2025-01-26T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209026:4",
+    "unidadeId": "209026",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 2,
+    "pontuacaoTotal": 64,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-14T03:00:00.000Z",
+      2976913282
+    ],
+    "dataInscricao": "2025-01-14T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209026:7",
+    "unidadeId": "209026",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 3,
+    "pontuacaoTotal": 60,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-24T03:00:00.000Z",
+      2960135663
+    ],
+    "dataInscricao": "2025-01-24T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209026:8",
+    "unidadeId": "209026",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 4,
+    "pontuacaoTotal": 60,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-06T03:00:00.000Z",
+      3044023758
+    ],
+    "dataInscricao": "2025-01-06T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209026:5",
+    "unidadeId": "209026",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 5,
+    "pontuacaoTotal": 42,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-16T03:00:00.000Z",
+      2993690901
+    ],
+    "dataInscricao": "2025-01-16T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209026:3",
+    "unidadeId": "209026",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 6,
+    "pontuacaoTotal": 41,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-01T03:00:00.000Z",
+      2893025187
+    ],
+    "dataInscricao": "2025-01-01T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209026:9",
+    "unidadeId": "209026",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 7,
+    "pontuacaoTotal": 40,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-28T03:00:00.000Z",
+      3060801377
+    ],
+    "dataInscricao": "2025-02-28T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209026:2",
+    "unidadeId": "209026",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 8,
+    "pontuacaoTotal": 20,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-22T03:00:00.000Z",
+      2876247568
+    ],
+    "dataInscricao": "2025-03-22T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209026:1",
+    "unidadeId": "209026",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 9,
+    "pontuacaoTotal": 14,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-24T03:00:00.000Z",
+      2926580425
+    ],
+    "dataInscricao": "2025-02-24T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:209026:6",
+    "unidadeId": "209026",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 10,
+    "pontuacaoTotal": 4,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-01T03:00:00.000Z",
+      2943358044
+    ],
+    "dataInscricao": "2025-02-01T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716030:2",
+    "unidadeId": "716030",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 1,
+    "pontuacaoTotal": 99,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-22T03:00:00.000Z",
+      1553024858
+    ],
+    "dataInscricao": "2025-02-22T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716030:1",
+    "unidadeId": "716030",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 2,
+    "pontuacaoTotal": 91,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-28T03:00:00.000Z",
+      1536247239
+    ],
+    "dataInscricao": "2025-01-28T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716030:4",
+    "unidadeId": "716030",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 3,
+    "pontuacaoTotal": 79,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-18T03:00:00.000Z",
+      1452359144
+    ],
+    "dataInscricao": "2025-01-18T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716030:9",
+    "unidadeId": "716030",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 4,
+    "pontuacaoTotal": 76,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-11T03:00:00.000Z",
+      1402026287
+    ],
+    "dataInscricao": "2025-03-11T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716030:8",
+    "unidadeId": "716030",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 5,
+    "pontuacaoTotal": 71,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-19T03:00:00.000Z",
+      1385248668
+    ],
+    "dataInscricao": "2025-01-19T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716030:6",
+    "unidadeId": "716030",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 6,
+    "pontuacaoTotal": 51,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-17T03:00:00.000Z",
+      1485914382
+    ],
+    "dataInscricao": "2025-03-17T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716030:5",
+    "unidadeId": "716030",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 7,
+    "pontuacaoTotal": 37,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-14T03:00:00.000Z",
+      1469136763
+    ],
+    "dataInscricao": "2025-01-14T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716030:7",
+    "unidadeId": "716030",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 8,
+    "pontuacaoTotal": 36,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-26T03:00:00.000Z",
+      1502692001
+    ],
+    "dataInscricao": "2025-01-26T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716030:3",
+    "unidadeId": "716030",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 9,
+    "pontuacaoTotal": 34,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-12T03:00:00.000Z",
+      1569802477
+    ],
+    "dataInscricao": "2025-01-12T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716030:0",
+    "unidadeId": "716030",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 10,
+    "pontuacaoTotal": 10,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-21T03:00:00.000Z",
+      1519469620
+    ],
+    "dataInscricao": "2025-01-21T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716031:8",
+    "unidadeId": "716031",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 1,
+    "pontuacaoTotal": 94,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-02T03:00:00.000Z",
+      3125253995
+    ],
+    "dataInscricao": "2025-03-02T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716031:1",
+    "unidadeId": "716031",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 2,
+    "pontuacaoTotal": 84,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-11T03:00:00.000Z",
+      2974255424
+    ],
+    "dataInscricao": "2025-01-11T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716031:2",
+    "unidadeId": "716031",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 3,
+    "pontuacaoTotal": 37,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-08T03:00:00.000Z",
+      3024588281
+    ],
+    "dataInscricao": "2025-01-08T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716031:6",
+    "unidadeId": "716031",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 4,
+    "pontuacaoTotal": 25,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-25T03:00:00.000Z",
+      3091698757
+    ],
+    "dataInscricao": "2025-03-25T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716031:5",
+    "unidadeId": "716031",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 5,
+    "pontuacaoTotal": 13,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-31T03:00:00.000Z",
+      3041365900
+    ],
+    "dataInscricao": "2025-01-31T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716031:3",
+    "unidadeId": "716031",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 6,
+    "pontuacaoTotal": 11,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-28T03:00:00.000Z",
+      3007810662
+    ],
+    "dataInscricao": "2025-02-28T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716031:0",
+    "unidadeId": "716031",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 7,
+    "pontuacaoTotal": 10,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-08T03:00:00.000Z",
+      2991033043
+    ],
+    "dataInscricao": "2025-03-08T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716031:7",
+    "unidadeId": "716031",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 8,
+    "pontuacaoTotal": 6,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-07T03:00:00.000Z",
+      3074921138
+    ],
+    "dataInscricao": "2025-02-07T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716031:9",
+    "unidadeId": "716031",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 9,
+    "pontuacaoTotal": 3,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-08T03:00:00.000Z",
+      3108476376
+    ],
+    "dataInscricao": "2025-01-08T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716031:4",
+    "unidadeId": "716031",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 10,
+    "pontuacaoTotal": 2,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-26T03:00:00.000Z",
+      3058143519
+    ],
+    "dataInscricao": "2025-03-26T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716033:3",
+    "unidadeId": "716033",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 1,
+    "pontuacaoTotal": 96,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-29T03:00:00.000Z",
+      3640252752
+    ],
+    "dataInscricao": "2025-03-29T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716033:7",
+    "unidadeId": "716033",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 2,
+    "pontuacaoTotal": 95,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-30T03:00:00.000Z",
+      3707363228
+    ],
+    "dataInscricao": "2025-01-30T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716033:1",
+    "unidadeId": "716033",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 3,
+    "pontuacaoTotal": 86,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-19T03:00:00.000Z",
+      3673807990
+    ],
+    "dataInscricao": "2025-02-19T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716033:0",
+    "unidadeId": "716033",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 4,
+    "pontuacaoTotal": 81,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-21T03:00:00.000Z",
+      3690585609
+    ],
+    "dataInscricao": "2025-03-21T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716033:6",
+    "unidadeId": "716033",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 5,
+    "pontuacaoTotal": 81,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-10T03:00:00.000Z",
+      3724140847
+    ],
+    "dataInscricao": "2025-02-10T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716033:2",
+    "unidadeId": "716033",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 6,
+    "pontuacaoTotal": 66,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-26T03:00:00.000Z",
+      3657030371
+    ],
+    "dataInscricao": "2025-03-26T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716033:8",
+    "unidadeId": "716033",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 7,
+    "pontuacaoTotal": 57,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-11T03:00:00.000Z",
+      3824806561
+    ],
+    "dataInscricao": "2025-01-11T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716033:9",
+    "unidadeId": "716033",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 8,
+    "pontuacaoTotal": 56,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-11T03:00:00.000Z",
+      3808028942
+    ],
+    "dataInscricao": "2025-01-11T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716033:4",
+    "unidadeId": "716033",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 9,
+    "pontuacaoTotal": 43,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-22T03:00:00.000Z",
+      3757696085
+    ],
+    "dataInscricao": "2025-03-22T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:716033:5",
+    "unidadeId": "716033",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 10,
+    "pontuacaoTotal": 26,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-08T03:00:00.000Z",
+      3740918466
+    ],
+    "dataInscricao": "2025-03-08T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:724028:1",
+    "unidadeId": "724028",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 1,
+    "pontuacaoTotal": 85,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-15T03:00:00.000Z",
+      2427143189
+    ],
+    "dataInscricao": "2025-03-15T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:724028:2",
+    "unidadeId": "724028",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 2,
+    "pontuacaoTotal": 75,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-27T03:00:00.000Z",
+      2376810332
+    ],
+    "dataInscricao": "2025-01-27T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:724028:6",
+    "unidadeId": "724028",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 3,
+    "pontuacaoTotal": 75,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-07T03:00:00.000Z",
+      2309699856
+    ],
+    "dataInscricao": "2025-01-07T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:724028:8",
+    "unidadeId": "724028",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 4,
+    "pontuacaoTotal": 67,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-05T03:00:00.000Z",
+      2544586522
+    ],
+    "dataInscricao": "2025-01-05T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:724028:3",
+    "unidadeId": "724028",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 5,
+    "pontuacaoTotal": 31,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-25T03:00:00.000Z",
+      2393587951
+    ],
+    "dataInscricao": "2025-02-25T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:724028:4",
+    "unidadeId": "724028",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 6,
+    "pontuacaoTotal": 17,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-29T03:00:00.000Z",
+      2343255094
+    ],
+    "dataInscricao": "2025-03-29T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:724028:9",
+    "unidadeId": "724028",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 7,
+    "pontuacaoTotal": 14,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-29T03:00:00.000Z",
+      2561364141
+    ],
+    "dataInscricao": "2025-01-29T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:724028:0",
+    "unidadeId": "724028",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 8,
+    "pontuacaoTotal": 13,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-19T03:00:00.000Z",
+      2410365570
+    ],
+    "dataInscricao": "2025-01-19T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:724028:5",
+    "unidadeId": "724028",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 9,
+    "pontuacaoTotal": 11,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-09T03:00:00.000Z",
+      2360032713
+    ],
+    "dataInscricao": "2025-02-09T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:724028:7",
+    "unidadeId": "724028",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 10,
+    "pontuacaoTotal": 6,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-31T03:00:00.000Z",
+      2326477475
+    ],
+    "dataInscricao": "2025-01-31T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:817132:3",
+    "unidadeId": "817132",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 1,
+    "pontuacaoTotal": 98,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-10T03:00:00.000Z",
+      1214595022
+    ],
+    "dataInscricao": "2025-01-10T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:817132:7",
+    "unidadeId": "817132",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 2,
+    "pontuacaoTotal": 94,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-15T03:00:00.000Z",
+      1281705498
+    ],
+    "dataInscricao": "2025-03-15T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:817132:5",
+    "unidadeId": "817132",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 3,
+    "pontuacaoTotal": 88,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-28T03:00:00.000Z",
+      1248150260
+    ],
+    "dataInscricao": "2025-03-28T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:817132:6",
+    "unidadeId": "817132",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 4,
+    "pontuacaoTotal": 51,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-26T03:00:00.000Z",
+      1298483117
+    ],
+    "dataInscricao": "2025-03-26T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:817132:4",
+    "unidadeId": "817132",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 5,
+    "pontuacaoTotal": 36,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-26T03:00:00.000Z",
+      1264927879
+    ],
+    "dataInscricao": "2025-02-26T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:817132:0",
+    "unidadeId": "817132",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 6,
+    "pontuacaoTotal": 27,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-05T03:00:00.000Z",
+      1197817403
+    ],
+    "dataInscricao": "2025-02-05T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:817132:8",
+    "unidadeId": "817132",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 7,
+    "pontuacaoTotal": 15,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-31T03:00:00.000Z",
+      1063596451
+    ],
+    "dataInscricao": "2025-01-31T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:817132:2",
+    "unidadeId": "817132",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 8,
+    "pontuacaoTotal": 13,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-23T03:00:00.000Z",
+      1231372641
+    ],
+    "dataInscricao": "2025-03-23T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:817132:1",
+    "unidadeId": "817132",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 9,
+    "pontuacaoTotal": 9,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-19T03:00:00.000Z",
+      1181039784
+    ],
+    "dataInscricao": "2025-01-19T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:817132:9",
+    "unidadeId": "817132",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 10,
+    "pontuacaoTotal": 5,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-04T03:00:00.000Z",
+      1046818832
+    ],
+    "dataInscricao": "2025-02-04T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3018:7",
+    "unidadeId": "3018",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 1,
+    "pontuacaoTotal": 97,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-31T03:00:00.000Z",
+      1008601742
+    ],
+    "dataInscricao": "2025-01-31T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3018:5",
+    "unidadeId": "3018",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 2,
+    "pontuacaoTotal": 92,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-16T03:00:00.000Z",
+      975046504
+    ],
+    "dataInscricao": "2025-02-16T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3018:8",
+    "unidadeId": "3018",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 3,
+    "pontuacaoTotal": 90,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-06T03:00:00.000Z",
+      924713647
+    ],
+    "dataInscricao": "2025-03-06T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3018:4",
+    "unidadeId": "3018",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 4,
+    "pontuacaoTotal": 87,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-15T03:00:00.000Z",
+      991824123
+    ],
+    "dataInscricao": "2025-03-15T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3018:3",
+    "unidadeId": "3018",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 5,
+    "pontuacaoTotal": 77,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-11T03:00:00.000Z",
+      1075712218
+    ],
+    "dataInscricao": "2025-01-11T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3018:1",
+    "unidadeId": "3018",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 6,
+    "pontuacaoTotal": 62,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-17T03:00:00.000Z",
+      1042156980
+    ],
+    "dataInscricao": "2025-02-17T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3018:2",
+    "unidadeId": "3018",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 7,
+    "pontuacaoTotal": 50,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-15T03:00:00.000Z",
+      1092489837
+    ],
+    "dataInscricao": "2025-03-15T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3018:9",
+    "unidadeId": "3018",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 8,
+    "pontuacaoTotal": 43,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-05T03:00:00.000Z",
+      907936028
+    ],
+    "dataInscricao": "2025-02-05T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3018:6",
+    "unidadeId": "3018",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 9,
+    "pontuacaoTotal": 36,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-05T03:00:00.000Z",
+      1025379361
+    ],
+    "dataInscricao": "2025-02-05T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3018:0",
+    "unidadeId": "3018",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 10,
+    "pontuacaoTotal": 11,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-13T03:00:00.000Z",
+      1058934599
+    ],
+    "dataInscricao": "2025-02-13T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3040:1",
+    "unidadeId": "3040",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 1,
+    "pontuacaoTotal": 89,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-13T03:00:00.000Z",
+      597423101
+    ],
+    "dataInscricao": "2025-03-13T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3040:8",
+    "unidadeId": "3040",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 2,
+    "pontuacaoTotal": 88,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-28T03:00:00.000Z",
+      446424530
+    ],
+    "dataInscricao": "2025-02-28T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3040:6",
+    "unidadeId": "3040",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 3,
+    "pontuacaoTotal": 75,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-26T03:00:00.000Z",
+      479979768
+    ],
+    "dataInscricao": "2025-03-26T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3040:3",
+    "unidadeId": "3040",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 4,
+    "pontuacaoTotal": 74,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-30T03:00:00.000Z",
+      563867863
+    ],
+    "dataInscricao": "2025-01-30T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3040:0",
+    "unidadeId": "3040",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 5,
+    "pontuacaoTotal": 59,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-06T03:00:00.000Z",
+      580645482
+    ],
+    "dataInscricao": "2025-01-06T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3040:4",
+    "unidadeId": "3040",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 6,
+    "pontuacaoTotal": 59,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-19T03:00:00.000Z",
+      513535006
+    ],
+    "dataInscricao": "2025-03-19T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3040:2",
+    "unidadeId": "3040",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 7,
+    "pontuacaoTotal": 53,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-13T03:00:00.000Z",
+      547090244
+    ],
+    "dataInscricao": "2025-01-13T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3040:7",
+    "unidadeId": "3040",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 8,
+    "pontuacaoTotal": 32,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-17T03:00:00.000Z",
+      496757387
+    ],
+    "dataInscricao": "2025-01-17T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3040:9",
+    "unidadeId": "3040",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 9,
+    "pontuacaoTotal": 17,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-30T03:00:00.000Z",
+      463202149
+    ],
+    "dataInscricao": "2025-01-30T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3040:5",
+    "unidadeId": "3040",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 10,
+    "pontuacaoTotal": 6,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-25T03:00:00.000Z",
+      530312625
+    ],
+    "dataInscricao": "2025-02-25T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3041:2",
+    "unidadeId": "3041",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 1,
+    "pontuacaoTotal": 73,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-10T03:00:00.000Z",
+      120155083
+    ],
+    "dataInscricao": "2025-03-10T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3041:6",
+    "unidadeId": "3041",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 2,
+    "pontuacaoTotal": 63,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-13T03:00:00.000Z",
+      187265559
+    ],
+    "dataInscricao": "2025-03-13T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3041:9",
+    "unidadeId": "3041",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 3,
+    "pontuacaoTotal": 62,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-02T03:00:00.000Z",
+      2711750
+    ],
+    "dataInscricao": "2025-03-02T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3041:1",
+    "unidadeId": "3041",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 4,
+    "pontuacaoTotal": 56,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-02T03:00:00.000Z",
+      136932702
+    ],
+    "dataInscricao": "2025-03-02T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3041:3",
+    "unidadeId": "3041",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 5,
+    "pontuacaoTotal": 53,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-01T03:00:00.000Z",
+      103377464
+    ],
+    "dataInscricao": "2025-02-01T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3041:5",
+    "unidadeId": "3041",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 6,
+    "pontuacaoTotal": 52,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-06T03:00:00.000Z",
+      204043178
+    ],
+    "dataInscricao": "2025-03-06T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3041:4",
+    "unidadeId": "3041",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 7,
+    "pontuacaoTotal": 38,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-16T03:00:00.000Z",
+      220820797
+    ],
+    "dataInscricao": "2025-03-16T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3041:0",
+    "unidadeId": "3041",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 8,
+    "pontuacaoTotal": 24,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-26T03:00:00.000Z",
+      153710321
+    ],
+    "dataInscricao": "2025-02-26T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3041:8",
+    "unidadeId": "3041",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 9,
+    "pontuacaoTotal": 23,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-12T03:00:00.000Z",
+      19489369
+    ],
+    "dataInscricao": "2025-01-12T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3041:7",
+    "unidadeId": "3041",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 10,
+    "pontuacaoTotal": 13,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-07T03:00:00.000Z",
+      170487940
+    ],
+    "dataInscricao": "2025-01-07T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3042:9",
+    "unidadeId": "3042",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 1,
+    "pontuacaoTotal": 99,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-30T03:00:00.000Z",
+      1891676391
+    ],
+    "dataInscricao": "2025-03-30T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3042:2",
+    "unidadeId": "3042",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 2,
+    "pontuacaoTotal": 94,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-15T03:00:00.000Z",
+      1774233058
+    ],
+    "dataInscricao": "2025-03-15T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3042:0",
+    "unidadeId": "3042",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 3,
+    "pontuacaoTotal": 91,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-12T03:00:00.000Z",
+      1740677820
+    ],
+    "dataInscricao": "2025-01-12T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3042:1",
+    "unidadeId": "3042",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 4,
+    "pontuacaoTotal": 84,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-12T03:00:00.000Z",
+      1757455439
+    ],
+    "dataInscricao": "2025-01-12T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3042:6",
+    "unidadeId": "3042",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 5,
+    "pontuacaoTotal": 59,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-13T03:00:00.000Z",
+      1707122582
+    ],
+    "dataInscricao": "2025-02-13T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3042:3",
+    "unidadeId": "3042",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 6,
+    "pontuacaoTotal": 42,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-27T03:00:00.000Z",
+      1791010677
+    ],
+    "dataInscricao": "2025-01-27T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3042:8",
+    "unidadeId": "3042",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 7,
+    "pontuacaoTotal": 41,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-23T03:00:00.000Z",
+      1874898772
+    ],
+    "dataInscricao": "2025-01-23T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3042:5",
+    "unidadeId": "3042",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 8,
+    "pontuacaoTotal": 39,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-09T03:00:00.000Z",
+      1690344963
+    ],
+    "dataInscricao": "2025-02-09T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3042:4",
+    "unidadeId": "3042",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 9,
+    "pontuacaoTotal": 21,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-21T03:00:00.000Z",
+      1673567344
+    ],
+    "dataInscricao": "2025-02-21T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:3042:7",
+    "unidadeId": "3042",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 10,
+    "pontuacaoTotal": 4,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-26T03:00:00.000Z",
+      1723900201
+    ],
+    "dataInscricao": "2025-01-26T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9024:1",
+    "unidadeId": "9024",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 1,
+    "pontuacaoTotal": 92,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-14T03:00:00.000Z",
+      4263067245
+    ],
+    "dataInscricao": "2025-02-14T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9024:2",
+    "unidadeId": "9024",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 2,
+    "pontuacaoTotal": 89,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-15T03:00:00.000Z",
+      4212734388
+    ],
+    "dataInscricao": "2025-02-15T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9024:8",
+    "unidadeId": "9024",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 3,
+    "pontuacaoTotal": 88,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-28T03:00:00.000Z",
+      4112068674
+    ],
+    "dataInscricao": "2025-01-28T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9024:5",
+    "unidadeId": "9024",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 4,
+    "pontuacaoTotal": 75,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-09T03:00:00.000Z",
+      4195956769
+    ],
+    "dataInscricao": "2025-01-09T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9024:3",
+    "unidadeId": "9024",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 5,
+    "pontuacaoTotal": 71,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-05T03:00:00.000Z",
+      4229512007
+    ],
+    "dataInscricao": "2025-03-05T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9024:9",
+    "unidadeId": "9024",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 6,
+    "pontuacaoTotal": 62,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-03T03:00:00.000Z",
+      4128846293
+    ],
+    "dataInscricao": "2025-02-03T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9024:7",
+    "unidadeId": "9024",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 7,
+    "pontuacaoTotal": 61,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-06T03:00:00.000Z",
+      4162401531
+    ],
+    "dataInscricao": "2025-02-06T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9024:6",
+    "unidadeId": "9024",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 8,
+    "pontuacaoTotal": 53,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-14T03:00:00.000Z",
+      4145623912
+    ],
+    "dataInscricao": "2025-03-14T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9024:0",
+    "unidadeId": "9024",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 9,
+    "pontuacaoTotal": 41,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-21T03:00:00.000Z",
+      4246289626
+    ],
+    "dataInscricao": "2025-01-21T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9024:4",
+    "unidadeId": "9024",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 10,
+    "pontuacaoTotal": 1,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-29T03:00:00.000Z",
+      4179179150
+    ],
+    "dataInscricao": "2025-01-29T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9025:2",
+    "unidadeId": "9025",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 1,
+    "pontuacaoTotal": 97,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-18T03:00:00.000Z",
+      3785799227
+    ],
+    "dataInscricao": "2025-01-18T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9025:3",
+    "unidadeId": "9025",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 2,
+    "pontuacaoTotal": 87,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-24T03:00:00.000Z",
+      3769021608
+    ],
+    "dataInscricao": "2025-03-24T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9025:7",
+    "unidadeId": "9025",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 3,
+    "pontuacaoTotal": 79,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-12T03:00:00.000Z",
+      3836132084
+    ],
+    "dataInscricao": "2025-02-12T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9025:1",
+    "unidadeId": "9025",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 4,
+    "pontuacaoTotal": 68,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-08T03:00:00.000Z",
+      3802576846
+    ],
+    "dataInscricao": "2025-03-08T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9025:5",
+    "unidadeId": "9025",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 5,
+    "pontuacaoTotal": 59,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-20T03:00:00.000Z",
+      3869687322
+    ],
+    "dataInscricao": "2025-02-20T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9025:6",
+    "unidadeId": "9025",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 6,
+    "pontuacaoTotal": 20,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-10T03:00:00.000Z",
+      3852909703
+    ],
+    "dataInscricao": "2025-02-10T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9025:8",
+    "unidadeId": "9025",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 7,
+    "pontuacaoTotal": 18,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-16T03:00:00.000Z",
+      3685133513
+    ],
+    "dataInscricao": "2025-03-16T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9025:4",
+    "unidadeId": "9025",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 8,
+    "pontuacaoTotal": 12,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-14T03:00:00.000Z",
+      3886464941
+    ],
+    "dataInscricao": "2025-01-14T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9025:9",
+    "unidadeId": "9025",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 9,
+    "pontuacaoTotal": 11,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-09T03:00:00.000Z",
+      3668355894
+    ],
+    "dataInscricao": "2025-03-09T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9025:0",
+    "unidadeId": "9025",
+    "grupamento": "BERCARIO",
+    "horario": "INTEGRAL",
+    "posicao": 10,
+    "pontuacaoTotal": 2,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-05T03:00:00.000Z",
+      3819354465
+    ],
+    "dataInscricao": "2025-01-05T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9026:7",
+    "unidadeId": "9026",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 1,
+    "pontuacaoTotal": 97,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-19T03:00:00.000Z",
+      1094577049
+    ],
+    "dataInscricao": "2025-03-19T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9026:5",
+    "unidadeId": "9026",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 2,
+    "pontuacaoTotal": 79,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-26T03:00:00.000Z",
+      1061021811
+    ],
+    "dataInscricao": "2025-02-26T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9026:9",
+    "unidadeId": "9026",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 3,
+    "pontuacaoTotal": 70,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-13T03:00:00.000Z",
+      1262353239
+    ],
+    "dataInscricao": "2025-02-13T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9026:4",
+    "unidadeId": "9026",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 4,
+    "pontuacaoTotal": 59,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-11T03:00:00.000Z",
+      1044244192
+    ],
+    "dataInscricao": "2025-03-11T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9026:3",
+    "unidadeId": "9026",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 5,
+    "pontuacaoTotal": 44,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-06T03:00:00.000Z",
+      1161687525
+    ],
+    "dataInscricao": "2025-01-06T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9026:2",
+    "unidadeId": "9026",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 6,
+    "pontuacaoTotal": 40,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-04T03:00:00.000Z",
+      1144909906
+    ],
+    "dataInscricao": "2025-01-04T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9026:1",
+    "unidadeId": "9026",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 7,
+    "pontuacaoTotal": 32,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-12T03:00:00.000Z",
+      1128132287
+    ],
+    "dataInscricao": "2025-01-12T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9026:0",
+    "unidadeId": "9026",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 8,
+    "pontuacaoTotal": 31,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-16T03:00:00.000Z",
+      1111354668
+    ],
+    "dataInscricao": "2025-02-16T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9026:6",
+    "unidadeId": "9026",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 9,
+    "pontuacaoTotal": 17,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-13T03:00:00.000Z",
+      1077799430
+    ],
+    "dataInscricao": "2025-02-13T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9026:8",
+    "unidadeId": "9026",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 10,
+    "pontuacaoTotal": 4,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-16T03:00:00.000Z",
+      1245575620
+    ],
+    "dataInscricao": "2025-02-16T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9027:8",
+    "unidadeId": "9027",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 1,
+    "pontuacaoTotal": 85,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-03T03:00:00.000Z",
+      2964792595
+    ],
+    "dataInscricao": "2025-01-03T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9027:3",
+    "unidadeId": "9027",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 2,
+    "pontuacaoTotal": 84,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-10T03:00:00.000Z",
+      3115791166
+    ],
+    "dataInscricao": "2025-02-10T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9027:9",
+    "unidadeId": "9027",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 3,
+    "pontuacaoTotal": 84,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-13T03:00:00.000Z",
+      2948014976
+    ],
+    "dataInscricao": "2025-01-13T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9027:5",
+    "unidadeId": "9027",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 4,
+    "pontuacaoTotal": 72,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-23T03:00:00.000Z",
+      3149346404
+    ],
+    "dataInscricao": "2025-03-23T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9027:2",
+    "unidadeId": "9027",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 5,
+    "pontuacaoTotal": 65,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-11T03:00:00.000Z",
+      3132568785
+    ],
+    "dataInscricao": "2025-01-11T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9027:7",
+    "unidadeId": "9027",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 6,
+    "pontuacaoTotal": 64,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-14T03:00:00.000Z",
+      3182901642
+    ],
+    "dataInscricao": "2025-01-14T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9027:0",
+    "unidadeId": "9027",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 7,
+    "pontuacaoTotal": 61,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-26T03:00:00.000Z",
+      3099013547
+    ],
+    "dataInscricao": "2025-01-26T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9027:1",
+    "unidadeId": "9027",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 8,
+    "pontuacaoTotal": 56,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-23T03:00:00.000Z",
+      3082235928
+    ],
+    "dataInscricao": "2025-02-23T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9027:6",
+    "unidadeId": "9027",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 9,
+    "pontuacaoTotal": 53,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-03T03:00:00.000Z",
+      3199679261
+    ],
+    "dataInscricao": "2025-02-03T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:9027:4",
+    "unidadeId": "9027",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 10,
+    "pontuacaoTotal": 0,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-26T03:00:00.000Z",
+      3166124023
+    ],
+    "dataInscricao": "2025-01-26T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:1019801:2",
+    "unidadeId": "1019801",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 1,
+    "pontuacaoTotal": 80,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-14T03:00:00.000Z",
+      437798287
+    ],
+    "dataInscricao": "2025-02-14T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:1019801:9",
+    "unidadeId": "1019801",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 2,
+    "pontuacaoTotal": 80,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-02T03:00:00.000Z",
+      588796858
+    ],
+    "dataInscricao": "2025-03-02T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:1019801:1",
+    "unidadeId": "1019801",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 3,
+    "pontuacaoTotal": 75,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-14T03:00:00.000Z",
+      454575906
+    ],
+    "dataInscricao": "2025-01-14T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:1019801:5",
+    "unidadeId": "1019801",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 4,
+    "pontuacaoTotal": 51,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-03T03:00:00.000Z",
+      387465430
+    ],
+    "dataInscricao": "2025-03-03T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:1019801:4",
+    "unidadeId": "1019801",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 5,
+    "pontuacaoTotal": 35,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-11T03:00:00.000Z",
+      404243049
+    ],
+    "dataInscricao": "2025-02-11T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:1019801:3",
+    "unidadeId": "1019801",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 6,
+    "pontuacaoTotal": 22,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-21T03:00:00.000Z",
+      421020668
+    ],
+    "dataInscricao": "2025-03-21T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:1019801:0",
+    "unidadeId": "1019801",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 7,
+    "pontuacaoTotal": 19,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-26T03:00:00.000Z",
+      471353525
+    ],
+    "dataInscricao": "2025-02-26T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:1019801:6",
+    "unidadeId": "1019801",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 8,
+    "pontuacaoTotal": 18,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-17T03:00:00.000Z",
+      370687811
+    ],
+    "dataInscricao": "2025-01-17T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:1019801:8",
+    "unidadeId": "1019801",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 9,
+    "pontuacaoTotal": 12,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-25T03:00:00.000Z",
+      605574477
+    ],
+    "dataInscricao": "2025-03-25T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:1019801:7",
+    "unidadeId": "1019801",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 10,
+    "pontuacaoTotal": 11,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-10T03:00:00.000Z",
+      353910192
+    ],
+    "dataInscricao": "2025-01-10T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734801:8",
+    "unidadeId": "734801",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 1,
+    "pontuacaoTotal": 86,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-25T03:00:00.000Z",
+      1826261136
+    ],
+    "dataInscricao": "2025-01-25T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734801:6",
+    "unidadeId": "734801",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 2,
+    "pontuacaoTotal": 77,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-21T03:00:00.000Z",
+      2061147802
+    ],
+    "dataInscricao": "2025-02-21T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734801:7",
+    "unidadeId": "734801",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 3,
+    "pontuacaoTotal": 76,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-07T03:00:00.000Z",
+      2077925421
+    ],
+    "dataInscricao": "2025-03-07T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734801:9",
+    "unidadeId": "734801",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 4,
+    "pontuacaoTotal": 74,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-31T03:00:00.000Z",
+      1843038755
+    ],
+    "dataInscricao": "2025-01-31T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734801:3",
+    "unidadeId": "734801",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 5,
+    "pontuacaoTotal": 67,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-17T03:00:00.000Z",
+      2010814945
+    ],
+    "dataInscricao": "2025-03-17T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734801:1",
+    "unidadeId": "734801",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 6,
+    "pontuacaoTotal": 62,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-18T03:00:00.000Z",
+      1977259707
+    ],
+    "dataInscricao": "2025-03-18T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734801:0",
+    "unidadeId": "734801",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 7,
+    "pontuacaoTotal": 45,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-06T03:00:00.000Z",
+      1960482088
+    ],
+    "dataInscricao": "2025-02-06T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734801:2",
+    "unidadeId": "734801",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 8,
+    "pontuacaoTotal": 42,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-16T03:00:00.000Z",
+      1994037326
+    ],
+    "dataInscricao": "2025-01-16T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734801:4",
+    "unidadeId": "734801",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 9,
+    "pontuacaoTotal": 14,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-28T03:00:00.000Z",
+      2027592564
+    ],
+    "dataInscricao": "2025-02-28T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734801:5",
+    "unidadeId": "734801",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 10,
+    "pontuacaoTotal": 13,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-02T03:00:00.000Z",
+      2044370183
+    ],
+    "dataInscricao": "2025-02-02T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734802:9",
+    "unidadeId": "734802",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 1,
+    "pontuacaoTotal": 96,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-09T03:00:00.000Z",
+      225075874
+    ],
+    "dataInscricao": "2025-01-09T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734802:1",
+    "unidadeId": "734802",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 2,
+    "pontuacaoTotal": 94,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-23T03:00:00.000Z",
+      359296826
+    ],
+    "dataInscricao": "2025-01-23T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734802:5",
+    "unidadeId": "734802",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 3,
+    "pontuacaoTotal": 93,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-13T03:00:00.000Z",
+      292186350
+    ],
+    "dataInscricao": "2025-03-13T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734802:8",
+    "unidadeId": "734802",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 4,
+    "pontuacaoTotal": 38,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-08T03:00:00.000Z",
+      241853493
+    ],
+    "dataInscricao": "2025-02-08T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734802:3",
+    "unidadeId": "734802",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 5,
+    "pontuacaoTotal": 31,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-09T03:00:00.000Z",
+      325741588
+    ],
+    "dataInscricao": "2025-01-09T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734802:2",
+    "unidadeId": "734802",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 6,
+    "pontuacaoTotal": 29,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-02T03:00:00.000Z",
+      342519207
+    ],
+    "dataInscricao": "2025-03-02T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734802:6",
+    "unidadeId": "734802",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 7,
+    "pontuacaoTotal": 24,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-12T03:00:00.000Z",
+      275408731
+    ],
+    "dataInscricao": "2025-03-12T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734802:4",
+    "unidadeId": "734802",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 8,
+    "pontuacaoTotal": 15,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-07T03:00:00.000Z",
+      308963969
+    ],
+    "dataInscricao": "2025-02-07T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734802:7",
+    "unidadeId": "734802",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 9,
+    "pontuacaoTotal": 15,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-10T03:00:00.000Z",
+      258631112
+    ],
+    "dataInscricao": "2025-02-10T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734802:0",
+    "unidadeId": "734802",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 10,
+    "pontuacaoTotal": 3,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-03T03:00:00.000Z",
+      376074445
+    ],
+    "dataInscricao": "2025-03-03T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734803:3",
+    "unidadeId": "734803",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 1,
+    "pontuacaoTotal": 81,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-03T03:00:00.000Z",
+      228559827
+    ],
+    "dataInscricao": "2025-01-03T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734803:1",
+    "unidadeId": "734803",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 2,
+    "pontuacaoTotal": 53,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-03T03:00:00.000Z",
+      262115065
+    ],
+    "dataInscricao": "2025-01-03T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734803:5",
+    "unidadeId": "734803",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 3,
+    "pontuacaoTotal": 53,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-07T03:00:00.000Z",
+      329225541
+    ],
+    "dataInscricao": "2025-01-07T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734803:7",
+    "unidadeId": "734803",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 4,
+    "pontuacaoTotal": 52,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-27T03:00:00.000Z",
+      295670303
+    ],
+    "dataInscricao": "2025-01-27T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734803:2",
+    "unidadeId": "734803",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 5,
+    "pontuacaoTotal": 46,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-22T03:00:00.000Z",
+      211782208
+    ],
+    "dataInscricao": "2025-02-22T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734803:9",
+    "unidadeId": "734803",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 6,
+    "pontuacaoTotal": 38,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-22T03:00:00.000Z",
+      396336017
+    ],
+    "dataInscricao": "2025-02-22T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734803:4",
+    "unidadeId": "734803",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 7,
+    "pontuacaoTotal": 12,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-19T03:00:00.000Z",
+      312447922
+    ],
+    "dataInscricao": "2025-02-19T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734803:6",
+    "unidadeId": "734803",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 8,
+    "pontuacaoTotal": 12,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-17T03:00:00.000Z",
+      278892684
+    ],
+    "dataInscricao": "2025-01-17T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734803:0",
+    "unidadeId": "734803",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 9,
+    "pontuacaoTotal": 11,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-14T03:00:00.000Z",
+      245337446
+    ],
+    "dataInscricao": "2025-03-14T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734803:8",
+    "unidadeId": "734803",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 10,
+    "pontuacaoTotal": 8,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-01T03:00:00.000Z",
+      379558398
+    ],
+    "dataInscricao": "2025-01-01T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734804:4",
+    "unidadeId": "734804",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 1,
+    "pontuacaoTotal": 93,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-06T03:00:00.000Z",
+      3020447719
+    ],
+    "dataInscricao": "2025-01-06T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734804:9",
+    "unidadeId": "734804",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 2,
+    "pontuacaoTotal": 89,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-23T03:00:00.000Z",
+      2802338672
+    ],
+    "dataInscricao": "2025-01-23T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734804:0",
+    "unidadeId": "734804",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 3,
+    "pontuacaoTotal": 82,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-13T03:00:00.000Z",
+      2953337243
+    ],
+    "dataInscricao": "2025-01-13T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734804:6",
+    "unidadeId": "734804",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 4,
+    "pontuacaoTotal": 76,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-17T03:00:00.000Z",
+      3054002957
+    ],
+    "dataInscricao": "2025-03-17T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734804:3",
+    "unidadeId": "734804",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 5,
+    "pontuacaoTotal": 62,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-06T03:00:00.000Z",
+      2970114862
+    ],
+    "dataInscricao": "2025-01-06T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734804:8",
+    "unidadeId": "734804",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 6,
+    "pontuacaoTotal": 30,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-18T03:00:00.000Z",
+      2819116291
+    ],
+    "dataInscricao": "2025-02-18T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734804:2",
+    "unidadeId": "734804",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 7,
+    "pontuacaoTotal": 20,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-30T03:00:00.000Z",
+      2986892481
+    ],
+    "dataInscricao": "2025-03-30T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734804:5",
+    "unidadeId": "734804",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 8,
+    "pontuacaoTotal": 14,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-22T03:00:00.000Z",
+      3003670100
+    ],
+    "dataInscricao": "2025-02-22T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734804:7",
+    "unidadeId": "734804",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 9,
+    "pontuacaoTotal": 10,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-11T03:00:00.000Z",
+      3037225338
+    ],
+    "dataInscricao": "2025-01-11T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734804:1",
+    "unidadeId": "734804",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 10,
+    "pontuacaoTotal": 9,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-12T03:00:00.000Z",
+      2936559624
+    ],
+    "dataInscricao": "2025-02-12T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734805:1",
+    "unidadeId": "734805",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 1,
+    "pontuacaoTotal": 94,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-26T03:00:00.000Z",
+      982455983
+    ],
+    "dataInscricao": "2025-01-26T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734805:6",
+    "unidadeId": "734805",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 2,
+    "pontuacaoTotal": 81,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-28T03:00:00.000Z",
+      932123126
+    ],
+    "dataInscricao": "2025-03-28T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734805:9",
+    "unidadeId": "734805",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 3,
+    "pontuacaoTotal": 71,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-14T03:00:00.000Z",
+      1116676935
+    ],
+    "dataInscricao": "2025-03-14T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734805:5",
+    "unidadeId": "734805",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 4,
+    "pontuacaoTotal": 60,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-24T03:00:00.000Z",
+      915345507
+    ],
+    "dataInscricao": "2025-02-24T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734805:0",
+    "unidadeId": "734805",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 5,
+    "pontuacaoTotal": 41,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-06T03:00:00.000Z",
+      965678364
+    ],
+    "dataInscricao": "2025-03-06T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734805:8",
+    "unidadeId": "734805",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 6,
+    "pontuacaoTotal": 39,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-18T03:00:00.000Z",
+      1099899316
+    ],
+    "dataInscricao": "2025-02-18T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734805:3",
+    "unidadeId": "734805",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 7,
+    "pontuacaoTotal": 31,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-24T03:00:00.000Z",
+      1016011221
+    ],
+    "dataInscricao": "2025-01-24T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734805:4",
+    "unidadeId": "734805",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 8,
+    "pontuacaoTotal": 16,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-05T03:00:00.000Z",
+      898567888
+    ],
+    "dataInscricao": "2025-02-05T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734805:7",
+    "unidadeId": "734805",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 9,
+    "pontuacaoTotal": 16,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-17T03:00:00.000Z",
+      948900745
+    ],
+    "dataInscricao": "2025-02-17T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:734805:2",
+    "unidadeId": "734805",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 10,
+    "pontuacaoTotal": 10,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-13T03:00:00.000Z",
+      999233602
+    ],
+    "dataInscricao": "2025-03-13T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:833808:7",
+    "unidadeId": "833808",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 1,
+    "pontuacaoTotal": 100,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-12T03:00:00.000Z",
+      2081830682
+    ],
+    "dataInscricao": "2025-01-12T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:833808:5",
+    "unidadeId": "833808",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 2,
+    "pontuacaoTotal": 94,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-02T03:00:00.000Z",
+      2048275444
+    ],
+    "dataInscricao": "2025-02-02T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:833808:3",
+    "unidadeId": "833808",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 3,
+    "pontuacaoTotal": 89,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-27T03:00:00.000Z",
+      2014720206
+    ],
+    "dataInscricao": "2025-01-27T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:833808:0",
+    "unidadeId": "833808",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 4,
+    "pontuacaoTotal": 71,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-14T03:00:00.000Z",
+      1997942587
+    ],
+    "dataInscricao": "2025-01-14T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:833808:4",
+    "unidadeId": "833808",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 5,
+    "pontuacaoTotal": 65,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-20T03:00:00.000Z",
+      2065053063
+    ],
+    "dataInscricao": "2025-01-20T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:833808:6",
+    "unidadeId": "833808",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 6,
+    "pontuacaoTotal": 64,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-15T03:00:00.000Z",
+      2098608301
+    ],
+    "dataInscricao": "2025-02-15T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:833808:8",
+    "unidadeId": "833808",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 7,
+    "pontuacaoTotal": 50,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-19T03:00:00.000Z",
+      1863721635
+    ],
+    "dataInscricao": "2025-01-19T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:833808:2",
+    "unidadeId": "833808",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 8,
+    "pontuacaoTotal": 33,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-09T03:00:00.000Z",
+      2031497825
+    ],
+    "dataInscricao": "2025-03-09T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:833808:9",
+    "unidadeId": "833808",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 9,
+    "pontuacaoTotal": 31,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-10T03:00:00.000Z",
+      1846944016
+    ],
+    "dataInscricao": "2025-03-10T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:833808:1",
+    "unidadeId": "833808",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 10,
+    "pontuacaoTotal": 30,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-18T03:00:00.000Z",
+      1981164968
+    ],
+    "dataInscricao": "2025-03-18T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:833809:1",
+    "unidadeId": "833809",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 1,
+    "pontuacaoTotal": 86,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-01T03:00:00.000Z",
+      2153705039
+    ],
+    "dataInscricao": "2025-02-01T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:833809:9",
+    "unidadeId": "833809",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 2,
+    "pontuacaoTotal": 80,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-20T03:00:00.000Z",
+      2287925991
+    ],
+    "dataInscricao": "2025-01-20T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:833809:2",
+    "unidadeId": "833809",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 3,
+    "pontuacaoTotal": 68,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-03T03:00:00.000Z",
+      2170482658
+    ],
+    "dataInscricao": "2025-02-03T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:833809:6",
+    "unidadeId": "833809",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 4,
+    "pontuacaoTotal": 64,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-16T03:00:00.000Z",
+      2103372182
+    ],
+    "dataInscricao": "2025-03-16T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:833809:5",
+    "unidadeId": "833809",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 5,
+    "pontuacaoTotal": 54,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-06T03:00:00.000Z",
+      2086594563
+    ],
+    "dataInscricao": "2025-01-06T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:833809:8",
+    "unidadeId": "833809",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 6,
+    "pontuacaoTotal": 51,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-13T03:00:00.000Z",
+      2271148372
+    ],
+    "dataInscricao": "2025-01-13T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:833809:0",
+    "unidadeId": "833809",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 7,
+    "pontuacaoTotal": 38,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-27T03:00:00.000Z",
+      2136927420
+    ],
+    "dataInscricao": "2025-02-27T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:833809:4",
+    "unidadeId": "833809",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 8,
+    "pontuacaoTotal": 23,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-14T03:00:00.000Z",
+      2069816944
+    ],
+    "dataInscricao": "2025-01-14T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:833809:3",
+    "unidadeId": "833809",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 9,
+    "pontuacaoTotal": 11,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-03T03:00:00.000Z",
+      2187260277
+    ],
+    "dataInscricao": "2025-02-03T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:833809:7",
+    "unidadeId": "833809",
+    "grupamento": "MATERNAL_I",
+    "horario": "PARCIAL",
+    "posicao": 10,
+    "pontuacaoTotal": 9,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-01T03:00:00.000Z",
+      2120149801
+    ],
+    "dataInscricao": "2025-03-01T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208601:1",
+    "unidadeId": "208601",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 1,
+    "pontuacaoTotal": 84,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-20T03:00:00.000Z",
+      2106327965
+    ],
+    "dataInscricao": "2025-02-20T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208601:9",
+    "unidadeId": "208601",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 2,
+    "pontuacaoTotal": 68,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-06T03:00:00.000Z",
+      1972107013
+    ],
+    "dataInscricao": "2025-01-06T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208601:3",
+    "unidadeId": "208601",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 3,
+    "pontuacaoTotal": 58,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-28T03:00:00.000Z",
+      2072772727
+    ],
+    "dataInscricao": "2025-02-28T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208601:0",
+    "unidadeId": "208601",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 4,
+    "pontuacaoTotal": 50,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-11T03:00:00.000Z",
+      2089550346
+    ],
+    "dataInscricao": "2025-01-11T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208601:7",
+    "unidadeId": "208601",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 5,
+    "pontuacaoTotal": 48,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-19T03:00:00.000Z",
+      2005662251
+    ],
+    "dataInscricao": "2025-02-19T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208601:2",
+    "unidadeId": "208601",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 6,
+    "pontuacaoTotal": 46,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-09T03:00:00.000Z",
+      2055995108
+    ],
+    "dataInscricao": "2025-01-09T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208601:5",
+    "unidadeId": "208601",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 7,
+    "pontuacaoTotal": 24,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-12T03:00:00.000Z",
+      2039217489
+    ],
+    "dataInscricao": "2025-01-12T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208601:8",
+    "unidadeId": "208601",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 8,
+    "pontuacaoTotal": 15,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-24T03:00:00.000Z",
+      1955329394
+    ],
+    "dataInscricao": "2025-02-24T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208601:4",
+    "unidadeId": "208601",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 9,
+    "pontuacaoTotal": 5,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-25T03:00:00.000Z",
+      2022439870
+    ],
+    "dataInscricao": "2025-01-25T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208601:6",
+    "unidadeId": "208601",
+    "grupamento": "MATERNAL_II",
+    "horario": "PARCIAL",
+    "posicao": 10,
+    "pontuacaoTotal": 5,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-05T03:00:00.000Z",
+      1988884632
+    ],
+    "dataInscricao": "2025-01-05T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208602:3",
+    "unidadeId": "208602",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 1,
+    "pontuacaoTotal": 95,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-24T03:00:00.000Z",
+      3127375470
+    ],
+    "dataInscricao": "2025-03-24T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208602:4",
+    "unidadeId": "208602",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 2,
+    "pontuacaoTotal": 61,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-06T03:00:00.000Z",
+      3177708327
+    ],
+    "dataInscricao": "2025-03-06T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208602:6",
+    "unidadeId": "208602",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 3,
+    "pontuacaoTotal": 58,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-02T03:00:00.000Z",
+      3211263565
+    ],
+    "dataInscricao": "2025-03-02T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208602:7",
+    "unidadeId": "208602",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 4,
+    "pontuacaoTotal": 50,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-15T03:00:00.000Z",
+      3194485946
+    ],
+    "dataInscricao": "2025-02-15T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208602:2",
+    "unidadeId": "208602",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 5,
+    "pontuacaoTotal": 49,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-10T03:00:00.000Z",
+      3144153089
+    ],
+    "dataInscricao": "2025-03-10T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208602:8",
+    "unidadeId": "208602",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 6,
+    "pontuacaoTotal": 45,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-18T03:00:00.000Z",
+      2976376899
+    ],
+    "dataInscricao": "2025-01-18T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208602:0",
+    "unidadeId": "208602",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 7,
+    "pontuacaoTotal": 30,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-05T03:00:00.000Z",
+      3110597851
+    ],
+    "dataInscricao": "2025-02-05T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208602:9",
+    "unidadeId": "208602",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 8,
+    "pontuacaoTotal": 28,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-19T03:00:00.000Z",
+      2959599280
+    ],
+    "dataInscricao": "2025-03-19T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208602:5",
+    "unidadeId": "208602",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 9,
+    "pontuacaoTotal": 24,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-16T03:00:00.000Z",
+      3160930708
+    ],
+    "dataInscricao": "2025-02-16T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208602:1",
+    "unidadeId": "208602",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 10,
+    "pontuacaoTotal": 2,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-26T03:00:00.000Z",
+      3093820232
+    ],
+    "dataInscricao": "2025-01-26T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208603:3",
+    "unidadeId": "208603",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 1,
+    "pontuacaoTotal": 98,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-23T03:00:00.000Z",
+      1173271829
+    ],
+    "dataInscricao": "2025-01-23T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208603:2",
+    "unidadeId": "208603",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 2,
+    "pontuacaoTotal": 89,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-23T03:00:00.000Z",
+      1156494210
+    ],
+    "dataInscricao": "2025-02-23T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208603:9",
+    "unidadeId": "208603",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 3,
+    "pontuacaoTotal": 55,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-03T03:00:00.000Z",
+      1273937543
+    ],
+    "dataInscricao": "2025-01-03T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208603:8",
+    "unidadeId": "208603",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 4,
+    "pontuacaoTotal": 53,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-17T03:00:00.000Z",
+      1257159924
+    ],
+    "dataInscricao": "2025-01-17T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208603:0",
+    "unidadeId": "208603",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 5,
+    "pontuacaoTotal": 52,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-06T03:00:00.000Z",
+      1122938972
+    ],
+    "dataInscricao": "2025-01-06T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208603:1",
+    "unidadeId": "208603",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 6,
+    "pontuacaoTotal": 49,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-08T03:00:00.000Z",
+      1139716591
+    ],
+    "dataInscricao": "2025-01-08T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208603:6",
+    "unidadeId": "208603",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 7,
+    "pontuacaoTotal": 33,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-29T03:00:00.000Z",
+      1089383734
+    ],
+    "dataInscricao": "2025-01-29T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208603:4",
+    "unidadeId": "208603",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 8,
+    "pontuacaoTotal": 24,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-04T03:00:00.000Z",
+      1055828496
+    ],
+    "dataInscricao": "2025-01-04T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208603:5",
+    "unidadeId": "208603",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 9,
+    "pontuacaoTotal": 22,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-02T03:00:00.000Z",
+      1072606115
+    ],
+    "dataInscricao": "2025-02-02T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208603:7",
+    "unidadeId": "208603",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 10,
+    "pontuacaoTotal": 8,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-27T03:00:00.000Z",
+      1106161353
+    ],
+    "dataInscricao": "2025-02-27T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208604:4",
+    "unidadeId": "208604",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 1,
+    "pontuacaoTotal": 100,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-26T03:00:00.000Z",
+      466224577
+    ],
+    "dataInscricao": "2025-02-26T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208604:1",
+    "unidadeId": "208604",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 2,
+    "pontuacaoTotal": 82,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-17T03:00:00.000Z",
+      516557434
+    ],
+    "dataInscricao": "2025-02-17T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208604:5",
+    "unidadeId": "208604",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 3,
+    "pontuacaoTotal": 79,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-06T03:00:00.000Z",
+      449446958
+    ],
+    "dataInscricao": "2025-01-06T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208604:6",
+    "unidadeId": "208604",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 4,
+    "pontuacaoTotal": 74,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-02T03:00:00.000Z",
+      432669339
+    ],
+    "dataInscricao": "2025-01-02T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208604:9",
+    "unidadeId": "208604",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 5,
+    "pontuacaoTotal": 66,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-22T03:00:00.000Z",
+      382336482
+    ],
+    "dataInscricao": "2025-01-22T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208604:3",
+    "unidadeId": "208604",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 6,
+    "pontuacaoTotal": 56,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-24T03:00:00.000Z",
+      483002196
+    ],
+    "dataInscricao": "2025-03-24T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208604:8",
+    "unidadeId": "208604",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 7,
+    "pontuacaoTotal": 53,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-06T03:00:00.000Z",
+      399114101
+    ],
+    "dataInscricao": "2025-01-06T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208604:7",
+    "unidadeId": "208604",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 8,
+    "pontuacaoTotal": 24,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-16T03:00:00.000Z",
+      415891720
+    ],
+    "dataInscricao": "2025-03-16T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208604:2",
+    "unidadeId": "208604",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 9,
+    "pontuacaoTotal": 12,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-31T03:00:00.000Z",
+      499779815
+    ],
+    "dataInscricao": "2025-03-31T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208604:0",
+    "unidadeId": "208604",
+    "grupamento": "MATERNAL_I",
+    "horario": "INTEGRAL",
+    "posicao": 10,
+    "pontuacaoTotal": 2,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-14T03:00:00.000Z",
+      533335053
+    ],
+    "dataInscricao": "2025-02-14T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208605:7",
+    "unidadeId": "208605",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 1,
+    "pontuacaoTotal": 89,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-04T03:00:00.000Z",
+      452930911
+    ],
+    "dataInscricao": "2025-02-04T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208605:6",
+    "unidadeId": "208605",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 2,
+    "pontuacaoTotal": 87,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-11T03:00:00.000Z",
+      436153292
+    ],
+    "dataInscricao": "2025-03-11T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208605:1",
+    "unidadeId": "208605",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 3,
+    "pontuacaoTotal": 78,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-11T03:00:00.000Z",
+      419375673
+    ],
+    "dataInscricao": "2025-03-11T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208605:5",
+    "unidadeId": "208605",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 4,
+    "pontuacaoTotal": 72,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-24T03:00:00.000Z",
+      486486149
+    ],
+    "dataInscricao": "2025-02-24T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208605:3",
+    "unidadeId": "208605",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 5,
+    "pontuacaoTotal": 52,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-28T03:00:00.000Z",
+      385820435
+    ],
+    "dataInscricao": "2025-01-28T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208605:9",
+    "unidadeId": "208605",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 6,
+    "pontuacaoTotal": 52,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-06T03:00:00.000Z",
+      553596625
+    ],
+    "dataInscricao": "2025-02-06T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208605:2",
+    "unidadeId": "208605",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 7,
+    "pontuacaoTotal": 36,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-14T03:00:00.000Z",
+      369042816
+    ],
+    "dataInscricao": "2025-01-14T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208605:0",
+    "unidadeId": "208605",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 8,
+    "pontuacaoTotal": 24,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-27T03:00:00.000Z",
+      402598054
+    ],
+    "dataInscricao": "2025-02-27T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208605:4",
+    "unidadeId": "208605",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 9,
+    "pontuacaoTotal": 24,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-08T03:00:00.000Z",
+      469708530
+    ],
+    "dataInscricao": "2025-02-08T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208605:8",
+    "unidadeId": "208605",
+    "grupamento": "BERCARIO",
+    "horario": "PARCIAL",
+    "posicao": 10,
+    "pontuacaoTotal": 12,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-02T03:00:00.000Z",
+      536819006
+    ],
+    "dataInscricao": "2025-01-02T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208606:5",
+    "unidadeId": "208606",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 1,
+    "pontuacaoTotal": 93,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-21T03:00:00.000Z",
+      1876641272
+    ],
+    "dataInscricao": "2025-02-21T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208606:2",
+    "unidadeId": "208606",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 2,
+    "pontuacaoTotal": 87,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-20T03:00:00.000Z",
+      1994084605
+    ],
+    "dataInscricao": "2025-03-20T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208606:9",
+    "unidadeId": "208606",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 3,
+    "pontuacaoTotal": 82,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-23T03:00:00.000Z",
+      1809530796
+    ],
+    "dataInscricao": "2025-01-23T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208606:7",
+    "unidadeId": "208606",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 4,
+    "pontuacaoTotal": 80,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-03T03:00:00.000Z",
+      1910196510
+    ],
+    "dataInscricao": "2025-01-03T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208606:6",
+    "unidadeId": "208606",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 5,
+    "pontuacaoTotal": 78,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-04T03:00:00.000Z",
+      1926974129
+    ],
+    "dataInscricao": "2025-01-04T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208606:3",
+    "unidadeId": "208606",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 6,
+    "pontuacaoTotal": 59,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-03-18T03:00:00.000Z",
+      1977306986
+    ],
+    "dataInscricao": "2025-03-18T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208606:4",
+    "unidadeId": "208606",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 7,
+    "pontuacaoTotal": 44,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-02-19T03:00:00.000Z",
+      1893418891
+    ],
+    "dataInscricao": "2025-02-19T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208606:8",
+    "unidadeId": "208606",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 8,
+    "pontuacaoTotal": 39,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-01T03:00:00.000Z",
+      1826308415
+    ],
+    "dataInscricao": "2025-01-01T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208606:0",
+    "unidadeId": "208606",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 9,
+    "pontuacaoTotal": 33,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-11T03:00:00.000Z",
+      1960529367
+    ],
+    "dataInscricao": "2025-01-11T03:00:00.000Z",
+    "sintetico": true
+  },
+  {
+    "inscricaoId": "fixture-fila:208606:1",
+    "unidadeId": "208606",
+    "grupamento": "MATERNAL_II",
+    "horario": "INTEGRAL",
+    "posicao": 10,
+    "pontuacaoTotal": 9,
+    "somaMaximaDaRegua": 100,
+    "chavesDesempate": [
+      false,
+      false,
+      "2025-01-06T03:00:00.000Z",
+      1943751748
+    ],
+    "dataInscricao": "2025-01-06T03:00:00.000Z",
+    "sintetico": true
+  }
+]

@@ -1,1 +1,10 @@
-export {};
+export * from "./lib/caminhos.js";
+export * from "./fatos.js";
+export * from "./fontes/queryA.js";
+export * from "./fontes/queryB.js";
+export * from "./fontes/queryC.js";
+export * from "./fontes/unidades04.js";
+export * from "./fontes/unidadesGeo.js";
+export * from "./fontes/microareas.js";
+export * from "./fontes/nascidosVivos.js";
+export * from "./fontes/ofertaVagas.js";
