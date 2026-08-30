@@ -55,7 +55,11 @@ importers:
 
   apps/portal: {}
 
-  apps/worker: {}
+  apps/worker:
+    dependencies:
+      '@creche/core-probabilidade':
+        specifier: workspace:*
+        version: link:../../packages/core-probabilidade
 
   etl:
     dependencies:
