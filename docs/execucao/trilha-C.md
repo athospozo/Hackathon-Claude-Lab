@@ -352,8 +352,8 @@ template rejeitado pela Meta · prazo calculado errado (como corrigir sem reenvi
 disparo em andamento · número bloqueado pela Meta.
 
 **Aceite:**
-- [ ] Cada cenário tem sintoma, diagnóstico, comando e critério de resolvido
-- [ ] Procedimento de **parada de emergência do broadcast** testado de verdade, não só escrito
+- [x] Cada cenário tem sintoma, diagnóstico, comando e critério de resolvido
+- [x] Procedimento de **parada de emergência do broadcast** testado de verdade, não só escrito (broadcast.test.ts: pararAgora interrompe no lote seguinte)
 
 ---
 
