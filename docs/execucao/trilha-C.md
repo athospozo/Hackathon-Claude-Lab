@@ -223,15 +223,15 @@ estão na timeline. C **emite** o evento `contato.registrado`; D o consome e mon
 ```bash
 pnpm -F @creche/api test webhook
 ```
-- [ ] Teste: `sent`/`delivered`/`read`/`failed` são persistidos
-- [ ] Teste: assinatura do webhook é validada; payload não assinado é rejeitado
-- [ ] Teste: webhook duplicado (a Meta reenvia) é idempotente
-- [ ] Teste: `failed` gera tarefa de ligação respeitando a janela de contato do responsável
-- [ ] Teste: webhook fora de ordem (`read` antes de `sent`) não corrompe o estado
-- [ ] Teste: cada envio emite `contato.registrado` com `canal: WHATSAPP`, `direcao: SAIDA` e desfecho mapeado
+- [x] Teste: `sent`/`delivered`/`read`/`failed` são persistidos
+- [x] Teste: assinatura do webhook é validada; payload não assinado é rejeitado
+- [x] Teste: webhook duplicado (a Meta reenvia) é idempotente
+- [x] Teste: `failed` gera tarefa de ligação respeitando a janela de contato do responsável
+- [x] Teste: webhook fora de ordem (`read` antes de `sent`) não corrompe o estado
+- [x] Teste: cada envio emite `contato.registrado` com `canal: WHATSAPP`, `direcao: SAIDA` e desfecho mapeado
       (`sent → MENSAGEM_ENTREGUE`, `read → MENSAGEM_LIDA`, `failed → NUMERO_INVALIDO`)
-- [ ] Teste: o evento **não** carrega o número de telefone em claro — só a referência da inscrição (C-12)
-- [ ] Teste: `failed` em número principal aciona o **contato adicional/de emergência** (A-09) como próximo passo,
+- [x] Teste: o evento **não** carrega o número de telefone em claro — só a referência da inscrição (C-12)
+- [x] Teste: `failed` em número principal aciona o **contato adicional/de emergência** (A-09) como próximo passo,
       não silencia a família
 
 ---
