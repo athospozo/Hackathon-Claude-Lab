@@ -161,10 +161,10 @@ Implementações: `MetaCloudApi` e `ProvedorFake` (grava em memória, inspecion�
 ```bash
 pnpm -F @creche/notificacao test provedor
 ```
-- [ ] Teste: o mesmo conjunto de testes roda contra o fake e contra o real mockado
-- [ ] Teste: **nenhum teste faz chamada de rede**
-- [ ] Teste: erro do provedor vira erro tipado, não exceção genérica
-- [ ] Teste: credencial nunca aparece em log nem em mensagem de erro
+- [x] Teste: o mesmo conjunto de testes roda contra o fake e contra o real mockado
+- [x] Teste: **nenhum teste faz chamada de rede**
+- [x] Teste: erro do provedor vira erro tipado, não exceção genérica
+- [x] Teste: credencial nunca aparece em log nem em mensagem de erro
 
 ---
 

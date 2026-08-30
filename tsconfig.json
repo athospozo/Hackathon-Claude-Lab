@@ -9,6 +9,7 @@
     { "path": "packages/core-alocacao" },
     { "path": "packages/core-metricas" },
     { "path": "packages/autorizacao" },
+    { "path": "packages/notificacao" },
     { "path": "apps/api" },
     { "path": "apps/worker" },
     { "path": "apps/portal" },
