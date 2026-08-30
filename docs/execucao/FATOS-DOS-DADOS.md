@@ -144,6 +144,26 @@ Total: 343.308 inscrições distintas.
 → Estas duas tabelas são a justificativa quantitativa do produto. São também os *baselines* contra os
 quais o motor de probabilidade (Trilha B) é validado.
 
+**A perda entre alocação e matrícula é o maior buraco do processo.** Das 311.386 linhas que chegaram a ter
+vaga oferecida (`Confirmado` + `Cancelado na confirmacao`), **118.816 — 38,2 % — morreram na confirmação.**
+
+| Desfecho de quem recebeu oferta de vaga | Linhas | % |
+|---|---:|---:|
+| `Confirmado` (virou matrícula) | 192.570 | 61,8 % |
+| `Cancelado na confirmacao` (a vaga voltou vazia) | 118.816 | **38,2 %** |
+
+→ É exatamente o estado que a Trilha D chama de **`ALOCADO_AGUARDANDO_RESPONSAVEL` que expirou**: a vaga
+existia, a família foi escolhida, e nada aconteceu. Cada uma dessas linhas é uma vaga que ficou ociosa
+enquanto havia fila. É a justificativa quantitativa do painel da unidade, do histórico de contato e do
+remanejamento.
+
+> 🟡 **Este mapeamento é um proxy a validar com a SME.** `Cancelado na confirmacao` *provavelmente* significa
+> "selecionado que não confirmou", e `Cancelado pelo sistema` (39,0 %) *provavelmente* significa "não
+> selecionado porque outra opção foi atendida ou a fila não chegou nele". A semântica oficial de cada um dos
+> 8 valores precisa de confirmação escrita antes de qualquer número ir para tela de gestor — ver decisão
+> **D-5** em `docs/decisoes-abertas.md`. Enquanto não houver resposta, todo painel que usa este mapeamento
+> carimba "interpretação não validada".
+
 ---
 
 ## 5. ⚠️ Armadilhas confirmadas — cada uma vira teste
@@ -189,7 +209,24 @@ Configurar o parser com `NULL` como valor nulo em **todos** os arquivos.
 - **8.162 inscrições (2,4 % de 343.308) sem nenhuma resposta registrada.**
 - → "sem resposta" **não é** "respondeu Não". Modelar como estado distinto.
 
-### 5.5 Outras
+### 5.5 `(cre, cod_territ)` **não** é chave única no shapefile
+
+O shapefile tem 233 polígonos, mas só **232 pares `(cre, cod_territ)` distintos**. A microárea **`7.28`
+aparece duas vezes**, como dois polígonos separados:
+
+| `objectid` | `cre` | `cod_territ` | `st_area_sh` |
+|---:|---:|---|---:|
+| 950 | 7 | `7.28` | 2,6096 × 10⁷ |
+| 876 | 7 | `7.28` | 2,0159 × 10⁵ |
+
+São áreas de ordens de grandeza diferentes (26 km² e 0,2 km²) — provavelmente um enclave ou ilha da mesma
+microárea. **Consequência:** qualquer agregação que junte unidades por `cod_territ` contra o shapefile
+duplica as unidades da microárea 7.28. Dissolver os polígonos por `(cre, cod_territ)` antes de juntar, ou
+juntar por chave agregada. O teste "soma das partes = total do município" (B-14) é o que pega isso.
+
+`cod_territ` é sempre `<cre>.<n>` — o prefixo casa com `cre` nos **233** registros, sem exceção.
+
+### 5.6 Outras
 
 - `04_UnidadesEscolares` **não tem cabeçalho**. Ler com `header: false`.
 - `02_QueryB` tem 4.357.119 linhas: acima do teto do Excel (1.048.576) e exige GB de RAM. Ler em stream/blocos.
@@ -205,7 +242,16 @@ Configurar o parser com `NULL` como valor nulo em **todos** os arquivos.
   referência de célula (`r="A2"`); parser ingênuo que ignora célula vazia desloca colunas e mente.
 - Tipos de unidade no arquivo geo: Escola 930 · Creche Parceira 372 · EDI 286 · Creche 247 · CIEP 101 · CEJA 2 · CDEI 1 · Núcleo 1 · Clube 1.
 - **233 microáreas** no shapefile, chaveadas por `cre` + `cod_territ` (ex. `7.28`), que casam com a coluna
-  `microárea` do arquivo geo (ex. `1.1`, `1.11`).
+  `microárea` do arquivo geo (ex. `1.1`, `1.11`). ⚠️ A chave não é única — ver §5.5.
+- **11 CREs** (Coordenadorias Regionais de Educação), numeradas de 1 a 11. É o nível regional de gestão —
+  o escopo de acesso do perfil SRE/CRE no painel de seleção e matrícula (Trilha D). Microáreas por CRE:
+
+  | CRE | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
+  |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+  | microáreas | 12 | 18 | 24 | 26 | 18 | 19 | 31 | 27 | 23 | 29 | 6 |
+
+  → A CRE 7 (31 microáreas) tem 5× o território da CRE 11 (6). O painel do gestor regional precisa
+  funcionar bem nos dois extremos: paginação e agregação não podem assumir CRE de tamanho médio.
 - `NascidosvivosRJ.xlsx`: nascidos vivos por bairro, colunas 2016–2026 + Total. Cabeçalho na linha 5;
   bairros no formato `001 SAUDE`, `004 CAJU` (código + nome). Denominador de demanda potencial.
 - Grupamentos ofertados: Berçário, Maternal I, Maternal II. Horário 2025: 147.056 Integral (91,9 %) e 12.923 Parcial.

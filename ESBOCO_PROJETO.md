@@ -12,12 +12,14 @@
 > |---|---|
 > | [`docs/execucao/README.md`](docs/execucao/README.md) | **Protocolo do agente** — loop de execução, regras invioláveis, formato de relatório. Ler primeiro |
 > | [`docs/execucao/FATOS-DOS-DADOS.md`](docs/execucao/FATOS-DOS-DADOS.md) | Constantes medidas sobre as bases. O agente não recalcula, usa |
-> | [`docs/execucao/S0-contratos.md`](docs/execucao/S0-contratos.md) | Semana 0 — bloqueia as três trilhas |
-> | [`docs/execucao/trilha-A.md`](docs/execucao/trilha-A.md) | Agente A — Inscrição e Classificação (A-01…A-14) |
+> | [`docs/execucao/S0-contratos.md`](docs/execucao/S0-contratos.md) | Semana 0 — bloqueia as quatro trilhas |
+> | [`docs/execucao/trilha-A.md`](docs/execucao/trilha-A.md) | Agente A — Inscrição e Classificação (A-01…A-15) |
 > | [`docs/execucao/trilha-B.md`](docs/execucao/trilha-B.md) | Agente B — Probabilidade e Território (B-01…B-14) |
-> | [`docs/execucao/trilha-C.md`](docs/execucao/trilha-C.md) | Agente C — Comunicação e Dashboard (C-01…C-13, INT) |
+> | [`docs/execucao/trilha-C.md`](docs/execucao/trilha-C.md) | Agente C — Comunicação com a família e dashboard macro (C-01…C-14) |
+> | [`docs/execucao/trilha-D.md`](docs/execucao/trilha-D.md) | Agente D — Seleção, Matrícula e Remanejamento (D-01…D-16) |
+> | [`docs/execucao/INT-integracao.md`](docs/execucao/INT-integracao.md) | Integração final das quatro trilhas (INT-01…INT-05) |
 >
-> **Ordem:** `S0` (sequencial) → `A ‖ B ‖ C` (paralelo) → `INT` (integração).
+> **Ordem:** `S0` (sequencial) → `A ‖ B ‖ C ‖ D` (paralelo) → `INT` (integração).
 
 ## 1. Problema e objetivo
 
@@ -25,15 +27,25 @@ Hoje o processo de inscrição em creche do município produz, ao mesmo tempo, *
 A família escolhe até 5 opções às cegas — não sabe se tem chance real em nenhuma delas — e a rede descobre tarde
 demais que uma vaga não foi ocupada.
 
+**O número que resume o problema:** das 311.386 opções que chegaram a receber oferta de vaga nos 5 processos,
+**118.816 — 38,2 % — morreram na confirmação.** A vaga existia, a família havia sido escolhida, e nada
+aconteceu. Não é falta de demanda: havia fila do lado de fora.
+
 O objetivo é atacar os dois lados com a mesma intervenção:
 
 | Dor | Intervenção |
 |---|---|
 | Família escolhe sem saber a chance | Probabilidade de vaga por creche, exibida **na hora da inscrição** |
-| Escolhas distantes/inviáveis geram desistência | Ranking prioriza unidades próximas ao CEP informado como preferência |
-| Vaga liberada demora a ser reocupada | Fila com probabilidade permite convocação em lote e reposição rápida |
-| Responsável some entre convocação e matrícula | WhatsApp com link de acompanhamento + lembrete individual de documentação |
-| Profissional não enxerga o gargalo | Dashboard operacional por CRE / microárea / unidade |
+| Escolhas distantes/inviáveis geram desistência | Ranking prioriza unidades próximas a **qualquer endereço declarado** — casa, trabalho, referência |
+| A rede não sabe *por que* a família escolheu | **Justificativa por opção** (residência, trabalho, periculosidade), que informa alocação e planejamento |
+| Vaga liberada demora a ser reocupada | Fila com probabilidade + **alocação em lote simulável** e reciclagem automática |
+| Responsável some entre convocação e matrícula | WhatsApp com link de acompanhamento, **contato adicional de emergência** e **janela declarada para ligar** |
+| Responsável trocou de telefone e a rede não sabe | **Autoatendimento** de contato pelo portal + contato de reserva que sobrevive à troca de número |
+| A escola recebe um nome numa lista e não sabe como agir | **Raio-X do candidato** com contatos, status e **histórico de contato** |
+| Ninguém sabe o que já foi tentado com aquela família | Histórico unificado de contato — automático (WhatsApp) e manual (ligação, presencial) |
+| Gestor regional não consegue corrigir desequilíbrio | **Painel do SRE/CRE** com panorama de vagas e **remanejamento simulável** |
+| Vaga ociosa aqui, fila lá, e ninguém liga os dois | **Score de casamento** que drena ociosidade sem furar a prioridade |
+| Profissional não enxerga o gargalo | **Status do Processo** com as 6 estatísticas, idêntico na unidade, na CRE e na SME |
 
 ---
 
@@ -47,8 +59,18 @@ O objetivo é atacar os dois lados com a mesma intervenção:
 - **CEP → coordenada não existe nas bases.** Precisa de serviço externo ou base de CEP própria (ver 🟡 D-3).
 - **WhatsApp exige template aprovado pela Meta e opt-in registrado.** Disparo em massa sem isso é bloqueado pela
   própria plataforma, além de problema legal. Ver Trilha C, N0.
+- **SRE e CRE são o mesmo nível.** O pedido fala em SRE; os dados chamam de **CRE** (Coordenadoria Regional de
+  Educação), com **11 unidades** no município. O código usa `CRE` porque é o que está no dado; o rótulo da
+  interface é configurável em um lugar só.
+- **Os itens da régua de pontuação são dado pessoal sensível.** Eles incluem violência doméstica, uso abusivo
+  de drogas, familiar presidiário, refúgio e deficiência — LGPD art. 11, não "campo de formulário". A escola
+  precisa da pontuação e da posição; não precisa do motivo. O mesmo vale para o texto livre da justificativa
+  `PERICULOSIDADE`, que pode narrar ameaça. Isso vira controle de acesso por perfil (🟡 D-4), não convenção.
+- **As bases anonimizadas não têm telefone nem endereço completo** — só bairro e CEP. Os campos novos de
+  contato e endereço não podem ser validados contra dado real; as fixtures deles são sintéticas, marcadas
+  como tal, e nunca entram em indicador.
 - Stack fixada pelo pedido: **TypeScript + Node.js**. Sugestão de base: Fastify, PostgreSQL + PostGIS,
-  Drizzle ORM, Zod, BullMQ (filas/jobs), Vitest (testes). Dashboard em React/Vite consumindo a mesma API.
+  Drizzle ORM, Zod, BullMQ (filas/jobs), Vitest (testes). Painéis e portal em React/Vite consumindo a mesma API.
 
 ---
 
@@ -76,6 +98,21 @@ exibida antes do envio muda o jogo.
 | 0,0 % | 23,5 % | 34,8 % | 49,0 % | 98,2 % |
 
 → Uma diferença de 0 % a 98 % é informação acionável que hoje a família não tem.
+
+**A maior perda do processo não está na fila, está depois dela.** Entre quem *recebeu oferta de vaga*:
+
+| Desfecho | Linhas | % |
+|---|---:|---:|
+| `Confirmado` — virou matrícula | 192.570 | 61,8 % |
+| `Cancelado na confirmacao` — a vaga voltou vazia | 118.816 | **38,2 %** |
+
+→ Este é o número que justifica a Trilha D. Cada uma dessas 118.816 linhas é uma vaga que ficou ociosa
+**enquanto havia fila**, porque ninguém conseguiu fechar o último metro do processo: falar com a família,
+confirmar a documentação, registrar a matrícula. Probabilidade e ranking não resolvem isso — quem resolve é
+painel da unidade, histórico de contato, reciclagem rápida e remanejamento.
+
+> ⚠️ A semântica exata de `Cancelado na confirmacao` é interpretação nossa e precisa de confirmação escrita da
+> SME (🟡 D-5). Todo painel que use este mapeamento carimba "interpretação não validada" até lá.
 
 **A taxa de confirmação por inscrição vem subindo, mas ainda deixa 1/3 de fora:**
 
@@ -121,6 +158,10 @@ Estas custam dias se descobertas em produção — todas viram teste unitário (
    ou via DuckDB.
 6. **Junção A↔B é quase perfeita:** só 221 respostas órfãs, mas **8.162 inscrições (2,4 %) sem nenhuma resposta**
    registrada — o motor de pontuação precisa tratar "sem resposta" ≠ "respondeu Não".
+7. **`(cre, cod_territ)` não é chave única no shapefile.** São 233 polígonos e só **232 pares distintos**: a
+   microárea `7.28` aparece duas vezes, como dois polígonos de 26 km² e 0,2 km². Juntar unidades por microárea
+   sem dissolver antes duplica silenciosamente as unidades daquela microárea — e o sintoma é só um total
+   municipal levemente maior que a soma real, que é o tipo de erro que sobrevive meses num painel.
 
 ### Ativos disponíveis para o território
 
@@ -128,6 +169,11 @@ Estas custam dias se descobertas em produção — todas viram teste unitário (
   nenhuma com coordenada faltando.
 - `Microareas_SME_revisao.shp` — **233 polígonos** de microárea, campos `cre` e `cod_territ` (ex.: `7.28`),
   que casam com a coluna `microárea` do arquivo acima. É a lógica territorial que a SME já usa.
+- **11 CREs**, de tamanhos muito diferentes: a CRE 7 tem 31 microáreas, a CRE 11 tem 6. O painel do gestor
+  regional precisa funcionar nos dois extremos — é o escopo de acesso do perfil SRE.
+- `OferecimentosEvagas/` — oferta de vagas por ano, públicas e conveniadas. É o **denominador sem o qual
+  "vaga ociosa" não existe**: ociosidade é a diferença entre oferta e ocupação, e ninguém pode inferir a
+  oferta a partir das matrículas sem zerar a métrica por construção.
 - `NascidosvivosRJ.xlsx` — nascidos vivos por bairro, 2016–2026. **Denominador de demanda potencial** para o
   dashboard (ex.: cobertura de creche por bairro).
 - Grupamentos ofertados: Berçário, Maternal I, Maternal II. Horário: 94 % Integral, 6 % Parcial.

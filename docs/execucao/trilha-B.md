@@ -4,8 +4,13 @@
 > **Ler antes da primeira tarefa:** [`README.md`](README.md) e [`FATOS-DOS-DADOS.md`](FATOS-DOS-DADOS.md) — em
 > especial §4 (taxas medidas) e §5.1 (o bug do zero à esquerda).
 
-**Objetivo:** dado `(unidade, grupamento, horário, pontuação, ordem da opção, CEP de preferência)`, devolver
-a chance de vaga com incerteza e explicação, e um ranking de unidades próximas.
+**Objetivo:** dado `(unidade, grupamento, horário, pontuação, ordem da opção, **endereços de referência**)`,
+devolver a chance de vaga com incerteza e explicação, e um ranking de unidades próximas — ordenado e
+explicável, para a família decidir.
+
+> **Mudança em relação à versão anterior deste plano:** a inscrição declara **uma lista** de endereços
+> (residência, trabalho, outros — A-08), não um CEP único. B trabalha com lista em B-06, B-10 e B-11.
+> B também passa a servir a Trilha D pela `PortaProximidade` (D-02).
 
 ### Propriedade de arquivos (só o agente B edita)
 ```
@@ -93,7 +98,7 @@ pnpm -F @creche/core-probabilidade test baseline
 - [ ] Teste: unidade com 1 opção e 0 confirmação **não** devolve `p = 0.0`
 - [ ] Property (fast-check): `p ∈ [0,1]` e `ic80[0] ≤ p ≤ ic80[1]` para qualquer entrada válida
 - [ ] Property: aumentar `alpha` aproxima `p` da média da microárea, monotonicamente
-- [ ] Teste: microárea ausente (**51 das 1.941 unidades**, §5.5) cai para a média da CRE
+- [ ] Teste: microárea ausente (**51 das 1.941 unidades**, §5.6) cai para a média da CRE
 
 ---
 
@@ -135,7 +140,7 @@ pnpm -F @creche/api test probabilidade
 
 ## B1 — Probabilidade condicionada ao candidato
 
-### B-06 — CEP → coordenada 🟡 B-2
+### B-06 — CEP → coordenada, para **vários** endereços 🟡 B-2
 **Depende de:** B-01 · **Bloqueia:** B-10
 
 > 🟡 **PARE E PERGUNTE. Decisão bloqueante de custo e arquitetura.** Opções: (a) base DNE dos Correios
@@ -146,6 +151,16 @@ pnpm -F @creche/api test probabilidade
 Implemente atrás de `interface GeocodificadorCep` com **duas** implementações desde o início: a escolhida e o
 fallback por bairro. Trocar de provedor não pode custar refatoração.
 
+**A inscrição passou a declarar uma lista de endereços de referência** — residência, trabalho e outros
+(A-08). Então a assinatura desta trilha trabalha com **lista, não com CEP único**, do primeiro dia:
+
+```ts
+export function geocodificar(enderecos: ReadonlyArray<EnderecoReferencia>): Promise<Map<string, Coordenada | null>>;
+```
+
+Isso não é detalhe de API: uma família com creche a 800 m do trabalho e 12 km de casa é o caso comum, e um
+único CEP transformaria a melhor opção dela em "opção distante".
+
 **Aceite:**
 ```bash
 pnpm -F @creche/geo test geocode
@@ -154,6 +169,9 @@ pnpm -F @creche/geo test geocode
 - [ ] Teste: CEP inexistente devolve `null`, **não** lança e **não** chuta o centro da cidade
 - [ ] Teste: os **23.617 CEPs nulos** (a string `NULL`, §5.3) caem no fallback por bairro
 - [ ] Teste: bairro também nulo (23.725 casos) → `distanciaKm: null`
+- [ ] Teste: lista com 3 endereços faz **3** geocodificações; lista com 3 endereços repetidos faz **1**
+- [ ] Teste: um endereço que falha **não** invalida os outros da mesma lista
+- [ ] Teste: lista vazia devolve mapa vazio, sem lançar
 - [ ] Teste: cache persistente — o mesmo CEP não é geocodificado duas vezes
 - [ ] Teste: o provedor externo é mockado; **nenhum teste faz chamada de rede**
 
@@ -220,21 +238,38 @@ pnpm -F @creche/core-probabilidade run avaliar
 
 ## B2 — Atualização viva e território
 
-### B-10 — Distância e ranking por proximidade
-**Depende de:** B-01, B-06
+### B-10 — Distância multiorigem e ranking por proximidade
+**Depende de:** B-01, B-06 · **Bloqueia:** D-02 (`PortaProximidade`)
 
 **Criar:** `packages/geo/src/distancia.ts` — Haversine. Não implemente tempo de deslocamento por transporte
 público antes de comprovar que Haversine ordena mal.
+
+A distância de uma unidade a uma família passa a ser **a menor distância a qualquer endereço declarado** com
+`usarNoRanking` (A-08), e o retorno diz **de qual endereço** ela é:
+
+```ts
+export function distanciaMultiorigem(
+  origens: ReadonlyArray<{ id: string; coord: Coordenada }>, unidade: Coordenada | null,
+): { distanciaKm: number | null; enderecoMaisProximoId: string | null };
+```
+
+`enderecoMaisProximoId` não é enfeite: é o que permite à tela dizer *"a 800 m do seu trabalho"* em vez de um
+número sem referência — e é o que a unidade lê no raio-X (D-10) para entender a escolha da família.
 
 **Aceite:**
 ```bash
 pnpm -F @creche/geo test distancia
 ```
 - [ ] Teste: distâncias conhecidas do Rio com tolerância de 1 %
+- [ ] Teste: com 3 origens, devolve o **mínimo** e identifica corretamente qual origem venceu
+- [ ] Teste: origem única se comporta exatamente como o caso antigo (nenhuma regressão)
+- [ ] Teste: nenhuma origem geocodificada → `distanciaKm: null`, `enderecoMaisProximoId: null`
 - [ ] Teste: as **20 unidades sem geo** devolvem `distanciaKm: null` — nunca `0`, nunca coordenada inventada
 - [ ] Teste: unidade sem geo aparece no ranking, no fim, marcada — não é silenciosamente omitida
 - [ ] Teste: ranking é estável — mesma entrada, mesma ordem, sempre (o responsável não pode ver ordem diferente a cada F5)
+- [ ] Teste: empate exato de distância desempata de forma determinística (não pela ordem do `Map`)
 - [ ] Property: distância é simétrica e satisfaz a desigualdade triangular
+- [ ] Property: acrescentar uma origem **nunca aumenta** a distância resultante (é um mínimo)
 
 ---
 
@@ -245,6 +280,11 @@ pnpm -F @creche/geo test distancia
 > `score = w_p · p + w_d · f(distancia)` com pesos **configuráveis em runtime** e padrão documentado.
 > Esta é decisão de produto: privilegiar "perto" ou "provável" muda quem consegue vaga.
 
+Este ranking é o que a família vê **na hora de escolher** — a lista de creches próximas, ordenada e
+explicada. Não confundir com o `scoreCasamento` de D-06, que é o que o sistema usa **na hora de alocar**.
+São dois rankings, com propósitos diferentes: um informa a escolha, o outro executa a alocação. Nomes
+distintos, pacotes distintos, testes distintos.
+
 **Aceite:**
 ```bash
 pnpm -F @creche/core-probabilidade test ranking
@@ -254,6 +294,9 @@ pnpm -F @creche/core-probabilidade test ranking
 - [ ] Teste: unidade que não oferece o grupamento pedido **não** aparece no ranking
 - [ ] Teste: pesos vêm de configuração, não de constante no código
 - [ ] Teste: a resposta expõe **por que** cada unidade está naquela posição (auditável)
+- [ ] Teste: cada item traz `enderecoMaisProximoId` (B-10), para a tela dizer "perto do seu trabalho"
+- [ ] Teste: unidades com `distanciaKm: null` vão para o fim, marcadas, e não contaminam a ordenação
+- [ ] Teste: este ranking **não** é importado por `packages/core-alocacao` — a alocação usa D-06
 
 ---
 
@@ -297,15 +340,24 @@ pnpm -F @creche/worker test recalculo
 **Depende de:** B-01, B-10
 
 Usar as **233 microáreas** do shapefile — é a divisão que a SME já usa, então qualquer número sai comparável
-com o que eles têm hoje. Contrato de dados para o dashboard de C-11.
+com o que eles têm hoje. Contrato de dados para o dashboard de C-11 e para o painel da CRE (D-13).
+
+⚠️ **`(cre, cod_territ)` não é chave única.** São 233 polígonos e só **232 pares distintos**: a microárea
+`7.28` aparece duas vezes, como dois polígonos de tamanhos muito diferentes (§5.5). Juntar unidades por
+`cod_territ` sem dissolver antes **duplica** as unidades daquela microárea — e o erro só aparece como um total
+municipal ligeiramente maior que a soma real, que é o tipo de bug que sobrevive meses.
 
 **Aceite:**
 ```bash
 pnpm -F @creche/geo test microareas
 ```
 - [ ] Teste: as 233 microáreas carregam com `cre` + `cod_territ`
+- [ ] Teste: **232 pares `(cre, cod_territ)` distintos**, e `7.28` aparece com 2 polígonos — verificado explicitamente
+- [ ] Teste: juntar unidades por microárea **não** duplica nenhuma unidade da microárea `7.28`
+- [ ] Teste: `cod_territ` sempre tem prefixo igual a `cre`, nas 233 linhas
 - [ ] Teste: `microárea` do arquivo geo (`1.1`, `1.11`) casa com `cod_territ` do shapefile
 - [ ] Teste: as **51 unidades sem microárea** caem para agregação por CRE, marcadas como tal
+- [ ] Teste: as **11 CREs** agregam corretamente e a soma delas = total do município
 - [ ] Teste: cobertura por bairro cruza com `NascidosvivosRJ.xlsx` (nascidos vivos como denominador)
 - [ ] Teste: soma das partes por microárea = total do município (sem dupla contagem)
 
