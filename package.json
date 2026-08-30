@@ -7,6 +7,9 @@
     "node": ">=22 <23"
   },
   "scripts": {
+    "dev": "pnpm --parallel --filter @creche/api --filter @creche/painel dev",
+    "dev:api": "pnpm --filter @creche/api dev",
+    "dev:painel": "pnpm --filter @creche/painel dev",
     "lint": "eslint .",
     "typecheck": "tsc -b tsconfig.json",
     "test": "vitest run",

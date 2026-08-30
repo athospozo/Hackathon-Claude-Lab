@@ -5,6 +5,13 @@ const nextConfig = {
   // sem build prévio — o Next precisa passá-los pelo próprio SWC, senão
   // tenta exigi-los como se já fossem JS compilado.
   transpilePackages: ["@creche/contracts", "@creche/geo"],
+  // O navegador fala sempre com a própria origem (:3000) em /api/* e o Next
+  // repassa para a API da Trilha B (:3333). Evita CORS e deixa a URL da API
+  // configurável por ambiente sem recompilar o cliente.
+  async rewrites() {
+    const api = process.env.API_URL ?? "http://localhost:3333";
+    return [{ source: "/api/:caminho*", destination: `${api}/:caminho*` }];
+  },
   webpack(config) {
     // Esses pacotes escrevem imports relativos com extensão .js (padrão
     // NodeNext do tsconfig.base.json), apontando para arquivos-fonte .ts —
