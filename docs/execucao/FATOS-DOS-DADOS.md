@@ -231,6 +231,10 @@ juntar por chave agregada. O teste "soma das partes = total do município" (B-14
 - `04_UnidadesEscolares` **não tem cabeçalho**. Ler com `header: false`.
 - `02_QueryB` tem 4.357.119 linhas: acima do teto do Excel (1.048.576) e exige GB de RAM. Ler em stream/blocos.
 - `Unidades_Unificadas`: **51 das 1.941 linhas não têm `microárea`** preenchida. Agregação por microárea precisa de fallback.
+- `Unidades_Unificadas`: **descoberta em B-14** (medido com `pnpm -F @creche/core-probabilidade run
+  medir-territorio`, 2026-08-30) — além das 51 acima, **4 linhas têm `microárea = "0"`**, um valor-sentinela
+  que não existe no shapefile (`cod_territ` real é sempre `"cre.n"`, nunca `"0"`). Tratar como equivalente a
+  "sem microárea" (fallback por CRE), igual às 51 — total de **55** unidades sem microárea válida.
 - `opcao` chega a 6 em 11 linhas, embora o formulário fale em 5.
 - `sexo_crianca`: só `M` (439.690) e `F` (397.489), sem nulos.
 

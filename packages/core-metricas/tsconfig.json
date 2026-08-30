@@ -4,5 +4,6 @@
     "rootDir": "src",
     "outDir": "dist"
   },
-  "include": ["src"]
+  "include": ["src/**/*.ts", "src/**/*.json"],
+  "references": [{ "path": "../contracts" }]
 }

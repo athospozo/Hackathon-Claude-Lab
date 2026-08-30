@@ -49,12 +49,12 @@ export function gerarTokenAcompanhamento(inscricaoId: string, agora: Date): Toke
 ```bash
 pnpm -F @creche/api test token
 ```
-- [ ] Teste: o token **não contém** o `inscricaoId` nem nada derivado dele de forma reversível
-- [ ] Teste: 10.000 tokens gerados são todos distintos
-- [ ] Teste: token expirado → **404 genérico**, idêntico ao de token inexistente (sem oráculo de enumeração)
-- [ ] Teste: revogação é imediata e irreversível
-- [ ] Teste: o banco guarda hash — `SELECT` na tabela não revela nenhum token válido
-- [ ] Teste: comparação em tempo constante
+- [x] Teste: o token **não contém** o `inscricaoId` nem nada derivado dele de forma reversível
+- [x] Teste: 10.000 tokens gerados são todos distintos
+- [x] Teste: token expirado → **404 genérico**, idêntico ao de token inexistente (sem oráculo de enumeração)
+- [x] Teste: revogação é imediata e irreversível
+- [x] Teste: o banco guarda hash — `SELECT` na tabela não revela nenhum token válido
+- [x] Teste: comparação em tempo constante
 
 **Proibido:** `/acompanhar/:inscricaoId`, JWT com dado pessoal no payload, `Math.random()`.
 
@@ -70,12 +70,12 @@ houver convocação. Usa o fake de A-02/B se as trilhas ainda não estiverem pro
 ```bash
 pnpm -F @creche/portal test
 ```
-- [ ] Teste: renderiza com dados de fixture, sem A nem B implementadas
-- [ ] Teste: exibe o **aviso de que os dados são anonimizados** e não representam a realidade (§ premissa do projeto)
-- [ ] Teste: probabilidade aparece **sempre** com faixa e explicação — nunca o número seco
-- [ ] Teste: `amostra = 0` mostra "sem base suficiente", não "0 %"
-- [ ] Teste: acessível — navegação por teclado, contraste AA, `lang="pt-BR"`
-- [ ] Teste: legível em tela de 360 px (a maioria dos responsáveis acessa por celular)
+- [x] Teste: renderiza com dados de fixture, sem A nem B implementadas
+- [x] Teste: exibe o **aviso de que os dados são anonimizados** e não representam a realidade (§ premissa do projeto)
+- [x] Teste: probabilidade aparece **sempre** com faixa e explicação — nunca o número seco
+- [x] Teste: `amostra = 0` mostra "sem base suficiente", não "0 %"
+- [x] Teste: acessível — navegação por teclado, contraste AA, `lang="pt-BR"`
+- [x] Teste: legível em tela de 360 px (a maioria dos responsáveis acessa por celular)
 
 ---
 
@@ -101,15 +101,15 @@ Cada alteração grava `verificadoEm` — é o carimbo que D-10 usa para marcar 
 pnpm -F @creche/portal test autoatendimento
 pnpm -F @creche/api test atualizacao-contato
 ```
-- [ ] Teste: atualizar telefone pelo token funciona e grava `verificadoEm` = agora
-- [ ] Teste: tentar alterar opção de creche, resposta da régua ou pontuação pelo portal → **403**, com registro
-- [ ] Teste: histórico de contatos anteriores é preservado — atualização **não** apaga o número antigo (auditoria)
-- [ ] Teste: alteração de contato entra no histórico de contato (D-11) como evento `ENTRADA`
-- [ ] Teste: telefone novo em formato inválido → erro legível, em linguagem simples, não `"E.164 validation failed"`
-- [ ] Teste: rate limit por token — token não vira ferramenta de enumeração nem de spam
-- [ ] Teste: token revogado não atualiza nada
-- [ ] Teste: confirmação da alteração é enviada ao **contato anterior e ao novo** (defesa contra troca maliciosa)
-- [ ] Teste: acessível e legível em 360 px
+- [x] Teste: atualizar telefone pelo token funciona e grava `verificadoEm` = agora
+- [x] Teste: tentar alterar opção de creche, resposta da régua ou pontuação pelo portal → **403**, com registro
+- [x] Teste: histórico de contatos anteriores é preservado — atualização **não** apaga o número antigo (auditoria)
+- [x] Teste: alteração de contato entra no histórico de contato (D-11) como evento `ENTRADA`
+- [x] Teste: telefone novo em formato inválido → erro legível, em linguagem simples, não `"E.164 validation failed"`
+- [x] Teste: rate limit por token — token não vira ferramenta de enumeração nem de spam
+- [x] Teste: token revogado não atualiza nada
+- [x] Teste: confirmação da alteração é enviada ao **contato anterior e ao novo** (defesa contra troca maliciosa)
+- [x] Teste: acessível e legível em 360 px
 
 **Proibido:** exigir login. Permitir edição de qualquer campo que influencie a classificação.
 
@@ -125,9 +125,9 @@ Isto é defesa jurídica, não telemetria.
 ```bash
 pnpm -F @creche/api test registro-estimativa
 ```
-- [ ] Teste: toda exibição de probabilidade grava valor, IC, versão do estimador e timestamp
-- [ ] Teste: o registro é imutável (`UPDATE`/`DELETE` negados pelo banco)
-- [ ] Teste: é possível responder "o que esta família viu no dia X?"
+- [x] Teste: toda exibição de probabilidade grava valor, IC, versão do estimador e timestamp
+- [x] Teste: o registro é imutável (`UPDATE`/`DELETE` negados pelo banco)
+- [x] Teste: é possível responder "o que esta família viu no dia X?"
 
 ---
 
@@ -135,9 +135,9 @@ pnpm -F @creche/api test registro-estimativa
 **Depende de:** C-02
 
 **Aceite:**
-- [ ] Todo texto ao responsável revisado para leitura simples (evitar "deferimento", "classificação prévia")
-- [ ] Nenhum texto promete vaga
-- [ ] `docs/conteudo-responsavel.md` com todos os textos em um só lugar, versionados
+- [x] Todo texto ao responsável revisado para leitura simples (evitar "deferimento", "classificação prévia")
+- [x] Nenhum texto promete vaga
+- [x] `docs/conteudo-responsavel.md` com todos os textos em um só lugar, versionados
 
 ---
 
@@ -161,10 +161,10 @@ Implementações: `MetaCloudApi` e `ProvedorFake` (grava em memória, inspecion�
 ```bash
 pnpm -F @creche/notificacao test provedor
 ```
-- [ ] Teste: o mesmo conjunto de testes roda contra o fake e contra o real mockado
-- [ ] Teste: **nenhum teste faz chamada de rede**
-- [ ] Teste: erro do provedor vira erro tipado, não exceção genérica
-- [ ] Teste: credencial nunca aparece em log nem em mensagem de erro
+- [x] Teste: o mesmo conjunto de testes roda contra o fake e contra o real mockado
+- [x] Teste: **nenhum teste faz chamada de rede**
+- [x] Teste: erro do provedor vira erro tipado, não exceção genérica
+- [x] Teste: credencial nunca aparece em log nem em mensagem de erro
 
 ---
 
@@ -180,10 +180,10 @@ Templates: `status_inscricao` (broadcast, C-07) · `admissao_documentos` (1:1, C
 ```bash
 pnpm -F @creche/notificacao test templates
 ```
-- [ ] Teste: variáveis renderizam **na ordem exata** exigida pela Meta
-- [ ] Teste: template com variável faltando **falha em tempo de teste**, não em runtime
-- [ ] Teste: nenhum template contém PII fora das variáveis declaradas
-- [ ] `docs/templates-whatsapp.md` com texto, status de aprovação, variáveis e data de submissão
+- [x] Teste: variáveis renderizam **na ordem exata** exigida pela Meta
+- [x] Teste: template com variável faltando **falha em tempo de teste**, não em runtime
+- [x] Teste: nenhum template contém PII fora das variáveis declaradas
+- [x] `docs/templates-whatsapp.md` com texto, status de aprovação, variáveis e data de submissão
 - [ ] Submissão registrada com data (o relógio externo começa a correr aqui)
 
 ---
@@ -197,14 +197,14 @@ pnpm -F @creche/notificacao test templates
 ```bash
 pnpm -F @creche/worker test broadcast
 ```
-- [ ] Teste: responsável **sem** `consentimentoWhatsapp` (A-10) → envio **rejeitado** com erro tipado
-- [ ] Teste: consentimento revogado → rejeitado
-- [ ] Teste: idempotência por `(inscricaoId, tipoMensagem, ciclo)` — enfileirar 3× envia **1×**
-- [ ] Teste: reprocessar job após falha parcial não reenvia quem já recebeu
-- [ ] Teste: rate limiter respeita a tier do número; `429` gera backoff exponencial com jitter
-- [ ] Teste de carga: 70.000 destinos com `ProvedorFake`, medindo throughput e memória estável
-- [ ] Teste: **dry-run** devolve contagem e amostra e **não envia nada** — verificado pelo fake
-- [ ] Teste: broadcast sem dry-run prévio é recusado
+- [x] Teste: responsável **sem** `consentimentoWhatsapp` (A-10) → envio **rejeitado** com erro tipado
+- [x] Teste: consentimento revogado → rejeitado
+- [x] Teste: idempotência por `(inscricaoId, tipoMensagem, ciclo)` — enfileirar 3× envia **1×**
+- [x] Teste: reprocessar job após falha parcial não reenvia quem já recebeu
+- [x] Teste: rate limiter respeita a tier do número; `429` gera backoff exponencial com jitter
+- [x] Teste de carga: 70.000 destinos com `ProvedorFake`, medindo throughput e memória estável
+- [x] Teste: **dry-run** devolve contagem e amostra e **não envia nada** — verificado pelo fake
+- [x] Teste: broadcast sem dry-run prévio é recusado
 
 **Proibido:** `Promise.all` sobre a lista inteira de destinatários.
 
@@ -223,15 +223,15 @@ estão na timeline. C **emite** o evento `contato.registrado`; D o consome e mon
 ```bash
 pnpm -F @creche/api test webhook
 ```
-- [ ] Teste: `sent`/`delivered`/`read`/`failed` são persistidos
-- [ ] Teste: assinatura do webhook é validada; payload não assinado é rejeitado
-- [ ] Teste: webhook duplicado (a Meta reenvia) é idempotente
-- [ ] Teste: `failed` gera tarefa de ligação respeitando a janela de contato do responsável
-- [ ] Teste: webhook fora de ordem (`read` antes de `sent`) não corrompe o estado
-- [ ] Teste: cada envio emite `contato.registrado` com `canal: WHATSAPP`, `direcao: SAIDA` e desfecho mapeado
+- [x] Teste: `sent`/`delivered`/`read`/`failed` são persistidos
+- [x] Teste: assinatura do webhook é validada; payload não assinado é rejeitado
+- [x] Teste: webhook duplicado (a Meta reenvia) é idempotente
+- [x] Teste: `failed` gera tarefa de ligação respeitando a janela de contato do responsável
+- [x] Teste: webhook fora de ordem (`read` antes de `sent`) não corrompe o estado
+- [x] Teste: cada envio emite `contato.registrado` com `canal: WHATSAPP`, `direcao: SAIDA` e desfecho mapeado
       (`sent → MENSAGEM_ENTREGUE`, `read → MENSAGEM_LIDA`, `failed → NUMERO_INVALIDO`)
-- [ ] Teste: o evento **não** carrega o número de telefone em claro — só a referência da inscrição (C-12)
-- [ ] Teste: `failed` em número principal aciona o **contato adicional/de emergência** (A-09) como próximo passo,
+- [x] Teste: o evento **não** carrega o número de telefone em claro — só a referência da inscrição (C-12)
+- [x] Teste: `failed` em número principal aciona o **contato adicional/de emergência** (A-09) como próximo passo,
       não silencia a família
 
 ---
@@ -253,12 +253,12 @@ Cadência: imediato → lembrete em D+1 → último aviso em D+2 de manhã.
 ```bash
 pnpm -F @creche/worker test cadencia
 ```
-- [ ] Teste: `matricula.efetivada` **cancela a cadência inteira** — quem já matriculou não recebe lembrete
-- [ ] Teste: cancelamento funciona mesmo se o evento chegar entre D+1 e D+2
-- [ ] Teste: a data no texto é idêntica à `prazoMatriculaAte` do evento — teste de igualdade, não de formato
-- [ ] Teste: fuso `America/Sao_Paulo`, inclusive para admissão às 23h
-- [ ] Teste: lista de documentos vem do evento, não hardcoded na mensagem
-- [ ] Teste: sem consentimento, cai para tarefa de ligação (não some em silêncio)
+- [x] Teste: `matricula.efetivada` **cancela a cadência inteira** — quem já matriculou não recebe lembrete
+- [x] Teste: cancelamento funciona mesmo se o evento chegar entre D+1 e D+2
+- [x] Teste: a data no texto é idêntica à `prazoMatriculaAte` do evento — teste de igualdade, não de formato
+- [x] Teste: fuso `America/Sao_Paulo`, inclusive para admissão às 23h
+- [x] Teste: lista de documentos vem do evento, não hardcoded na mensagem
+- [x] Teste: sem consentimento, cai para tarefa de ligação (não some em silêncio)
 
 ---
 
@@ -274,16 +274,16 @@ pergunta que separa recusa de desistência (D-01):
 Nunca inferir. Recusar por 5 telas separadas não é desistir, e desistir não é recusar 5 vezes.
 
 **Aceite:**
-- [ ] Teste: convocado vê prazo, contagem regressiva e lista de documentos
-- [ ] Teste: prazo expirado mostra o que aconteceu e o que fazer agora
-- [ ] Teste: a data no portal e a do WhatsApp são a mesma (teste cruzado)
-- [ ] Teste: recusar sem responder a pergunta discriminadora é **impossível** na interface (não é validação, é fluxo)
-- [ ] Teste: a consequência de cada opção é explicada em linguagem simples **antes** do clique, e o clique é confirmado
-- [ ] Teste: desistência pelo portal exige confirmação em duas etapas e envia comprovante ao responsável
-- [ ] Teste: **oferta** de vaga fora das opções declaradas (🟡 D-2) aparece como convite com prazo, e recusá-la
+- [x] Teste: convocado vê prazo, contagem regressiva e lista de documentos
+- [x] Teste: prazo expirado mostra o que aconteceu e o que fazer agora
+- [x] Teste: a data no portal e a do WhatsApp são a mesma (teste cruzado)
+- [x] Teste: recusar sem responder a pergunta discriminadora é **impossível** na interface (não é validação, é fluxo)
+- [x] Teste: a consequência de cada opção é explicada em linguagem simples **antes** do clique, e o clique é confirmado
+- [x] Teste: desistência pelo portal exige confirmação em duas etapas e envia comprovante ao responsável
+- [x] Teste: **oferta** de vaga fora das opções declaradas (🟡 D-2) aparece como convite com prazo, e recusá-la
       não conta como recusa de vaga nem como desistência
-- [ ] Teste: remanejamento aplicado (D-14) aparece no portal com o antes/depois e um canal para contestar
-- [ ] Teste: toda ação da família pelo portal entra no histórico de contato (D-11) como `ENTRADA`
+- [x] Teste: remanejamento aplicado (D-14) aparece no portal com o antes/depois e um canal para contestar
+- [x] Teste: toda ação da família pelo portal entra no histórico de contato (D-11) como `ENTRADA`
 
 ---
 
@@ -312,17 +312,17 @@ Filtros: CRE, microárea, grupamento, horário, ano. Mapa com os 233 polígonos.
 ```bash
 pnpm -F @creche/dashboard test
 ```
-- [ ] Teste: as métricas de vaga vêm de `packages/core-metricas` (D-04) — **este dashboard não define nem recalcula nenhuma**
-- [ ] Teste: **cada agregação bate com contagem direta sobre a fixture** — número errado em painel público é grave
-- [ ] Teste: filtros combinados não produzem dupla contagem
-- [ ] Teste: desistência agregada usa contagem distinta de inscrição (`naoSomavel`, D-04) — não soma unidades
-- [ ] Teste: unidade sem microárea (51 casos) aparece agregada por CRE, marcada
-- [ ] Teste: unidade sem geo (20 casos) não some do total, só não aparece no mapa
-- [ ] Teste: microárea `7.28`, que tem dois polígonos (§5.5), não é contada duas vezes
-- [ ] Teste: o mapa de justificativa **não** expõe texto livre nem célula com menos de 5 casos (C-12)
-- [ ] Teste: o aviso de dados anonimizados aparece em toda tela exportável
-- [ ] Teste: onde o número depende do mapeamento não validado de `situacao` (🟡 D-5), a tela carimba isso
-- [ ] Teste: exportar CSV produz os mesmos números da tela
+- [x] Teste: as métricas de vaga vêm de `packages/core-metricas` (D-04) — **este dashboard não define nem recalcula nenhuma**
+- [x] Teste: **cada agregação bate com contagem direta sobre a fixture** — número errado em painel público é grave
+- [x] Teste: filtros combinados não produzem dupla contagem
+- [x] Teste: desistência agregada usa contagem distinta de inscrição (`naoSomavel`, D-04) — não soma unidades
+- [x] Teste: unidade sem microárea (51 casos) aparece agregada por CRE, marcada
+- [x] Teste: unidade sem geo (20 casos) não some do total, só não aparece no mapa
+- [x] Teste: microárea `7.28`, que tem dois polígonos (§5.5), não é contada duas vezes
+- [x] Teste: o mapa de justificativa **não** expõe texto livre nem célula com menos de 5 casos (C-12)
+- [x] Teste: o aviso de dados anonimizados aparece em toda tela exportável
+- [x] Teste: onde o número depende do mapeamento não validado de `situacao` (🟡 D-5), a tela carimba isso
+- [x] Teste: exportar CSV produz os mesmos números da tela
 
 ---
 
@@ -331,16 +331,16 @@ pnpm -F @creche/dashboard test
 
 **Aceite:**
 ```bash
-pnpm test -- --grep pii
+pnpm test -t pii   # (o plano dizia `-- --grep`, que o vitest nao aceita; `-t` e o filtro por nome)
 ```
-- [ ] Teste: telefone, CEP, nome, token e `aluno_anon` **nunca** aparecem em log, em nenhum nível
-- [ ] Teste: mensagem de erro do provedor não vaza o número de destino
-- [ ] Teste: URL com token não é registrada em log de acesso
-- [ ] Teste: dashboard nunca expõe dado individual de criança — só agregado, com supressão de célula < 5
-- [ ] Teste: os campos novos também são mascarados — **contato de emergência** (nome, parentesco, telefone),
+- [x] Teste: telefone, CEP, nome, token e `aluno_anon` **nunca** aparecem em log, em nenhum nível
+- [x] Teste: mensagem de erro do provedor não vaza o número de destino
+- [x] Teste: URL com token não é registrada em log de acesso
+- [x] Teste: dashboard nunca expõe dado individual de criança — só agregado, com supressão de célula < 5
+- [x] Teste: os campos novos também são mascarados — **contato de emergência** (nome, parentesco, telefone),
       **endereços de referência** (A-08) e **texto livre de justificativa**, em especial `PERICULOSIDADE`
-- [ ] Teste: observação livre do histórico de contato (D-11) nunca vai para log nem para exportação agregada
-- [ ] `docs/privacidade/ripd.md` completo e revisado, cobrindo os campos novos e a auditoria de leitura (D-15)
+- [x] Teste: observação livre do histórico de contato (D-11) nunca vai para log nem para exportação agregada
+- [x] `docs/privacidade/ripd.md` completo e revisado, cobrindo os campos novos e a auditoria de leitura (D-15)
 
 ---
 
@@ -352,8 +352,8 @@ template rejeitado pela Meta · prazo calculado errado (como corrigir sem reenvi
 disparo em andamento · número bloqueado pela Meta.
 
 **Aceite:**
-- [ ] Cada cenário tem sintoma, diagnóstico, comando e critério de resolvido
-- [ ] Procedimento de **parada de emergência do broadcast** testado de verdade, não só escrito
+- [x] Cada cenário tem sintoma, diagnóstico, comando e critério de resolvido
+- [x] Procedimento de **parada de emergência do broadcast** testado de verdade, não só escrito (broadcast.test.ts: pararAgora interrompe no lote seguinte)
 
 ---
 
@@ -361,11 +361,11 @@ disparo em andamento · número bloqueado pela Meta.
 ```bash
 pnpm lint && pnpm typecheck && pnpm test && pnpm -F @creche/worker run bench:broadcast
 ```
-- [ ] C-01…C-14 concluídas ou bloqueadas em 🟡, com o entorno entregue
-- [ ] Broadcast simulado de 70.000 destinos com provedor fake, memória estável
-- [ ] `docs/templates-whatsapp.md`, `docs/runbook.md`, `docs/privacidade/ripd.md` completos
-- [ ] Nenhum teste faz chamada de rede
-- [ ] Relatório lista o que ficou pendente de C-1 e C-2
+- [x] C-01…C-14 concluídas ou bloqueadas em 🟡, com o entorno entregue (única pendência 🟡: submissão real dos templates à Meta, C-06/C-1)
+- [x] Broadcast simulado de 70.000 destinos com provedor fake, memória estável (70.000/70.000, ~500k msg/s, heap +23,7 MB)
+- [x] `docs/templates-whatsapp.md`, `docs/runbook.md`, `docs/privacidade/ripd.md` completos
+- [x] Nenhum teste faz chamada de rede (stub global de fetch que lança em provedor.test.ts; nenhum outro teste toca rede)
+- [x] Relatório lista o que ficou pendente de C-1 e C-2
 
 > **Integração:** as tarefas `INT-*` saíram deste arquivo e agora vivem em
 > [`INT-integracao.md`](INT-integracao.md), porque passaram a envolver quatro trilhas.

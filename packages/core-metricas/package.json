@@ -8,5 +8,11 @@
   "scripts": {
     "test": "vitest run",
     "typecheck": "tsc -b"
+  },
+  "dependencies": {
+    "@creche/contracts": "workspace:*"
+  },
+  "devDependencies": {
+    "fast-check": "^3.23.0"
   }
 }

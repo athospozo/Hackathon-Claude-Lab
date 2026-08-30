@@ -10,6 +10,7 @@ dist/
 *.tsbuildinfo
 .turbo/
 coverage/
+.next/
 
 # ETL: gera dado, nunca commita dado carregado
 etl/out/

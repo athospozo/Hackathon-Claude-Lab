@@ -8,5 +8,12 @@
   "scripts": {
     "test": "vitest run",
     "typecheck": "tsc -b"
+  },
+  "dependencies": {
+    "@creche/contracts": "workspace:*",
+    "@creche/notificacao": "workspace:*"
+  },
+  "devDependencies": {
+    "@creche/fixtures": "workspace:*"
   }
 }
