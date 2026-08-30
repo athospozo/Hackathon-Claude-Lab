@@ -125,9 +125,9 @@ Isto é defesa jurídica, não telemetria.
 ```bash
 pnpm -F @creche/api test registro-estimativa
 ```
-- [ ] Teste: toda exibição de probabilidade grava valor, IC, versão do estimador e timestamp
-- [ ] Teste: o registro é imutável (`UPDATE`/`DELETE` negados pelo banco)
-- [ ] Teste: é possível responder "o que esta família viu no dia X?"
+- [x] Teste: toda exibição de probabilidade grava valor, IC, versão do estimador e timestamp
+- [x] Teste: o registro é imutável (`UPDATE`/`DELETE` negados pelo banco)
+- [x] Teste: é possível responder "o que esta família viu no dia X?"
 
 ---
 
