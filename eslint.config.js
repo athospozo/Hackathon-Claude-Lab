@@ -24,9 +24,10 @@ export default [
     },
   },
   {
-    // etl/ é um CLI de dados — console.log é a própria saída do programa,
-    // não um resíduo de debug.
-    files: ["etl/**/*.ts"],
+    // etl/ é um CLI de dados, e packages/fixtures/src/gerar.ts é o script
+    // de geração — console.log é a própria saída do programa, não um
+    // resíduo de debug.
+    files: ["etl/**/*.ts", "packages/fixtures/src/gerar.ts"],
     rules: {
       "no-console": "off",
     },

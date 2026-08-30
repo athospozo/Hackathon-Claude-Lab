@@ -26,6 +26,10 @@ const MAPA_SITUACAO: Record<string, string> = {
   "Cancelado na confirmacao": "CANCELADO_NA_CONFIRMACAO",
 };
 
+const GRUPAMENTOS_CANONICOS: ReadonlySet<string> = new Set(Object.values(MAPA_GRUPAMENTO));
+const HORARIOS_CANONICOS: ReadonlySet<string> = new Set(Object.values(MAPA_HORARIO));
+const SITUACOES_CANONICAS: ReadonlySet<string> = new Set(Object.values(MAPA_SITUACAO));
+
 export interface LinhaInscricaoOpcao {
   ano: number;
   prmId: number;
@@ -66,35 +70,26 @@ export function chaveInscricao(prmId: number, plmId: number, iplId: number): str
   return `${prmId}|${plmId}|${iplId}`;
 }
 
-function mapEnumOuFalha(mapa: Record<string, string>, bruto: string, desconhecidos: Set<string>): string {
-  const valor = mapa[bruto.trim()];
-  if (valor === undefined) {
-    desconhecidos.add(bruto);
-    return bruto;
-  }
-  return valor;
+// Mapeia para o enum canônico; devolve o valor cru (marcado desconhecido
+// pelo chamador) quando a régua de tradução não cobre o valor.
+function mapEnumOuFalha(mapa: Record<string, string>, bruto: string): string {
+  return mapa[bruto.trim()] ?? bruto;
 }
 
-export async function carregarQueryA(): Promise<ResumoQueryA> {
-  await garantirDiretorioSaida();
-  const ndjson = abrirEscritaNdjson("queryA");
-
-  let totalLinhas = 0;
-  const unidades = new Set<string>();
-  const inscricoes = new Set<string>();
-  let cepNulos = 0;
-  let bairroNulos = 0;
-  const situacaoContagem = new Map<string, number>();
-  const situacaoDesconhecida = new Set<string>();
-  const grupamentoDesconhecido = new Set<string>();
-  const horarioDesconhecido = new Set<string>();
-
+// Gerador puro (sem side effect de I/O de saída): S0-04 reusa isto para
+// amostrar fixtures sem reimplementar o parsing de 01_QueryA.
+export async function* iterarQueryA(): AsyncGenerator<{
+  linha: LinhaInscricaoOpcao;
+  situacaoBruta: string;
+  grupamentoBruto: string;
+}> {
   for await (const l of lerCsv(CAMINHOS.queryA, { gzip: true, comCabecalho: true })) {
     const unidadeId = normalizarCodigoUnidade(l["unidade"] ?? "");
-    const grupamento = mapEnumOuFalha(MAPA_GRUPAMENTO, l["grupamento"] ?? "", grupamentoDesconhecido);
-    const horario = mapEnumOuFalha(MAPA_HORARIO, l["horario"] ?? "", horarioDesconhecido);
+    const grupamentoBruto = l["grupamento"] ?? "";
+    const grupamento = mapEnumOuFalha(MAPA_GRUPAMENTO, grupamentoBruto);
+    const horario = mapEnumOuFalha(MAPA_HORARIO, l["horario"] ?? "");
     const situacaoBruta = l["situacao"] ?? "";
-    const situacao = mapEnumOuFalha(MAPA_SITUACAO, situacaoBruta, situacaoDesconhecida);
+    const situacao = mapEnumOuFalha(MAPA_SITUACAO, situacaoBruta);
 
     const linha: LinhaInscricaoOpcao = {
       ano: Number(l["ano"]),
@@ -115,10 +110,32 @@ export async function carregarQueryA(): Promise<ResumoQueryA> {
       bairro: l["bairro"] ?? null,
       situacao,
     };
+    yield { linha, situacaoBruta, grupamentoBruto };
+  }
+}
+
+export async function carregarQueryA(): Promise<ResumoQueryA> {
+  await garantirDiretorioSaida();
+  const ndjson = abrirEscritaNdjson("queryA");
+
+  let totalLinhas = 0;
+  const unidades = new Set<string>();
+  const inscricoes = new Set<string>();
+  let cepNulos = 0;
+  let bairroNulos = 0;
+  const situacaoContagem = new Map<string, number>();
+  const situacaoDesconhecida = new Set<string>();
+  const grupamentoDesconhecido = new Set<string>();
+  const horarioDesconhecido = new Set<string>();
+
+  for await (const { linha, situacaoBruta } of iterarQueryA()) {
+    if (!GRUPAMENTOS_CANONICOS.has(linha.grupamento)) grupamentoDesconhecido.add(linha.grupamento);
+    if (!HORARIOS_CANONICOS.has(linha.horario)) horarioDesconhecido.add(linha.horario);
+    if (!SITUACOES_CANONICAS.has(linha.situacao)) situacaoDesconhecida.add(situacaoBruta);
 
     ndjson.escrever(linha);
     totalLinhas += 1;
-    unidades.add(unidadeId);
+    unidades.add(linha.unidadeId);
     inscricoes.add(chaveInscricao(linha.prmId, linha.plmId, linha.iplId));
     if (linha.cep === null) cepNulos += 1;
     if (linha.bairro === null) bairroNulos += 1;

@@ -1,0 +1,84 @@
+[
+  {
+    "caso": "RECUSA_CONTINUA_NA_FILA",
+    "descricao": "Família recusa a vaga oferecida e responde \"sim\" a continuar na fila das outras opções (D-01).",
+    "inscricaoId": "fixture-selecao:recusa-continua",
+    "unidadeId": "209008",
+    "dado": {
+      "estadoOpcao": "RECUSADA_PELO_RESPONSAVEL",
+      "continuarNaFila": true,
+      "estadoInscricao": "ATIVA"
+    },
+    "sintetico": true
+  },
+  {
+    "caso": "RECUSA_E_DESISTENCIA",
+    "descricao": "Família recusa a vaga e responde \"não\" a continuar — desistência do processo inteiro, não só da vaga (D-01).",
+    "inscricaoId": "fixture-selecao:recusa-desiste",
+    "unidadeId": "209008",
+    "dado": {
+      "estadoOpcao": "RECUSADA_PELO_RESPONSAVEL",
+      "continuarNaFila": false,
+      "estadoInscricao": "DESISTENCIA"
+    },
+    "sintetico": true
+  },
+  {
+    "caso": "PRAZO_EXPIRADO",
+    "descricao": "Convocação sem resposta da família dentro do prazo — a opção volta a CLASSIFICADA com a posição original preservada (A-12).",
+    "inscricaoId": "fixture-selecao:prazo-expirado",
+    "unidadeId": "209024",
+    "dado": {
+      "estadoOpcao": "PRAZO_EXPIRADO",
+      "posicaoOriginalPreservada": true,
+      "prazoMatriculaAte": "2025-03-10T23:59:59.000-03:00"
+    },
+    "sintetico": true
+  },
+  {
+    "caso": "SOBREALOCACAO",
+    "descricao": "Unidade recebeu mais matrículas confirmadas do que vagas totais — sobrealocacao > 0, vagasOciosas nunca negativo (StatusDoProcesso).",
+    "inscricaoId": "fixture-selecao:sobrealocacao",
+    "unidadeId": "209024",
+    "dado": {
+      "vagasTotais": 20,
+      "matriculados": 23,
+      "vagasOciosas": 0,
+      "sobrealocacao": 3
+    },
+    "sintetico": true
+  },
+  {
+    "caso": "UNIDADE_COM_OFERTA_E_FILA_ZERO",
+    "descricao": "Unidade com vagas ofertadas mas nenhum candidato na fila — vaga ociosa estrutural (C-11 mapa de desequilíbrio).",
+    "inscricaoId": "fixture-selecao:oferta-sem-fila",
+    "unidadeId": "209026",
+    "dado": {
+      "vagasTotais": 15,
+      "tamanhoFila": 0
+    },
+    "sintetico": true
+  },
+  {
+    "caso": "UNIDADE_COM_FILA_E_SEM_OFERTA",
+    "descricao": "Unidade com candidatos na fila mas nenhuma vaga ofertada no ciclo — demanda que a rede não consegue atender ali.",
+    "inscricaoId": "fixture-selecao:fila-sem-oferta",
+    "unidadeId": "716030",
+    "dado": {
+      "vagasTotais": 0,
+      "tamanhoFila": 12
+    },
+    "sintetico": true
+  },
+  {
+    "caso": "SEM_JANELA_DE_CONTATO",
+    "descricao": "Candidato sem nenhuma janela de contato declarada — deve responder \"sem preferência\", nunca uma janela padrão inventada (A-09).",
+    "inscricaoId": "fixture-selecao:sem-janela",
+    "unidadeId": null,
+    "dado": {
+      "janelasContato": [],
+      "resultadoEsperado": "SEM_PREFERENCIA"
+    },
+    "sintetico": true
+  }
+]
