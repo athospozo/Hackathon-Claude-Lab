@@ -68,6 +68,7 @@ export const DesfechoContato = z.enum([
   "COMPARECEU",
   "PROMETEU_COMPARECER",
   "SEM_SUCESSO_OUTRO",
+  "CONTATO_ATUALIZADO", // família alterou o próprio contato pelo portal — C-14
 ]);
 export type DesfechoContato = z.infer<typeof DesfechoContato>;
 
