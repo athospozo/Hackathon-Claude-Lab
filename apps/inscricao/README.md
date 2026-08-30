@@ -1,9 +1,16 @@
-# 🎒 Painel de Inscrição — Creche 2026 (`@creche/painel`)
+# 🎒 Formulário de Inscrição — Creche 2026 (`@creche/inscricao`)
 
 Protótipo do formulário de inscrição do **matricula.rio** para a Educação
 Infantil (modalidade Creche), construído em **TypeScript + Node.js** com
 Next.js/React, conforme a stack fixada no [`ESBOCO_PROJETO.md`](../../ESBOCO_PROJETO.md)
 e os requisitos da **Trilha A** ([`docs/execucao/trilha-A.md`](../../docs/execucao/trilha-A.md)).
+
+> **Nota de nomenclatura:** este app vive em `apps/inscricao`, não em
+> `apps/painel` — aquele diretório é território declarado da **Trilha D**
+> (raio-X do candidato, painel da unidade, painel do SRE/CRE — D-10, D-12,
+> D-13 de `trilha-D.md`). Nenhum plano de trilha atribui um app próprio à
+> inscrição da família; `apps/inscricao` é um nome neutro para não colidir
+> com C (`apps/portal`, `apps/dashboard`) nem com D (`apps/painel`).
 
 ## O que está implementado
 
@@ -111,7 +118,7 @@ Pré-requisitos: **Node.js 22** e **pnpm** (`corepack enable`).
 pnpm install
 
 # subir o painel
-pnpm -F @creche/painel dev
+pnpm -F @creche/inscricao dev
 ```
 
 Abra **http://localhost:3000** e percorra o fluxo:
@@ -144,9 +151,9 @@ Abra **http://localhost:3000** e percorra o fluxo:
 ## Testes automatizados
 
 ```bash
-pnpm -F @creche/painel test        # vitest — régua 2026 e estimador
-pnpm -F @creche/painel typecheck   # tsc --noEmit
-pnpm -F @creche/painel build       # build de produção do Next.js
+pnpm -F @creche/inscricao test        # vitest — régua 2026 e estimador
+pnpm -F @creche/inscricao typecheck   # tsc --noEmit
+pnpm -F @creche/inscricao build       # build de produção do Next.js
 ```
 
 Suítes de teste (`src/dominio/*.test.ts`):
