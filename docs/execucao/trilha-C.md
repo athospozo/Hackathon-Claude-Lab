@@ -331,16 +331,16 @@ pnpm -F @creche/dashboard test
 
 **Aceite:**
 ```bash
-pnpm test -- --grep pii
+pnpm test -t pii   # (o plano dizia `-- --grep`, que o vitest nao aceita; `-t` e o filtro por nome)
 ```
-- [ ] Teste: telefone, CEP, nome, token e `aluno_anon` **nunca** aparecem em log, em nenhum nível
-- [ ] Teste: mensagem de erro do provedor não vaza o número de destino
-- [ ] Teste: URL com token não é registrada em log de acesso
-- [ ] Teste: dashboard nunca expõe dado individual de criança — só agregado, com supressão de célula < 5
-- [ ] Teste: os campos novos também são mascarados — **contato de emergência** (nome, parentesco, telefone),
+- [x] Teste: telefone, CEP, nome, token e `aluno_anon` **nunca** aparecem em log, em nenhum nível
+- [x] Teste: mensagem de erro do provedor não vaza o número de destino
+- [x] Teste: URL com token não é registrada em log de acesso
+- [x] Teste: dashboard nunca expõe dado individual de criança — só agregado, com supressão de célula < 5
+- [x] Teste: os campos novos também são mascarados — **contato de emergência** (nome, parentesco, telefone),
       **endereços de referência** (A-08) e **texto livre de justificativa**, em especial `PERICULOSIDADE`
-- [ ] Teste: observação livre do histórico de contato (D-11) nunca vai para log nem para exportação agregada
-- [ ] `docs/privacidade/ripd.md` completo e revisado, cobrindo os campos novos e a auditoria de leitura (D-15)
+- [x] Teste: observação livre do histórico de contato (D-11) nunca vai para log nem para exportação agregada
+- [x] `docs/privacidade/ripd.md` completo e revisado, cobrindo os campos novos e a auditoria de leitura (D-15)
 
 ---
 
