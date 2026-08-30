@@ -49,12 +49,12 @@ export function gerarTokenAcompanhamento(inscricaoId: string, agora: Date): Toke
 ```bash
 pnpm -F @creche/api test token
 ```
-- [ ] Teste: o token **não contém** o `inscricaoId` nem nada derivado dele de forma reversível
-- [ ] Teste: 10.000 tokens gerados são todos distintos
-- [ ] Teste: token expirado → **404 genérico**, idêntico ao de token inexistente (sem oráculo de enumeração)
-- [ ] Teste: revogação é imediata e irreversível
-- [ ] Teste: o banco guarda hash — `SELECT` na tabela não revela nenhum token válido
-- [ ] Teste: comparação em tempo constante
+- [x] Teste: o token **não contém** o `inscricaoId` nem nada derivado dele de forma reversível
+- [x] Teste: 10.000 tokens gerados são todos distintos
+- [x] Teste: token expirado → **404 genérico**, idêntico ao de token inexistente (sem oráculo de enumeração)
+- [x] Teste: revogação é imediata e irreversível
+- [x] Teste: o banco guarda hash — `SELECT` na tabela não revela nenhum token válido
+- [x] Teste: comparação em tempo constante
 
 **Proibido:** `/acompanhar/:inscricaoId`, JWT com dado pessoal no payload, `Math.random()`.
 
@@ -70,12 +70,12 @@ houver convocação. Usa o fake de A-02/B se as trilhas ainda não estiverem pro
 ```bash
 pnpm -F @creche/portal test
 ```
-- [ ] Teste: renderiza com dados de fixture, sem A nem B implementadas
-- [ ] Teste: exibe o **aviso de que os dados são anonimizados** e não representam a realidade (§ premissa do projeto)
-- [ ] Teste: probabilidade aparece **sempre** com faixa e explicação — nunca o número seco
-- [ ] Teste: `amostra = 0` mostra "sem base suficiente", não "0 %"
-- [ ] Teste: acessível — navegação por teclado, contraste AA, `lang="pt-BR"`
-- [ ] Teste: legível em tela de 360 px (a maioria dos responsáveis acessa por celular)
+- [x] Teste: renderiza com dados de fixture, sem A nem B implementadas
+- [x] Teste: exibe o **aviso de que os dados são anonimizados** e não representam a realidade (§ premissa do projeto)
+- [x] Teste: probabilidade aparece **sempre** com faixa e explicação — nunca o número seco
+- [x] Teste: `amostra = 0` mostra "sem base suficiente", não "0 %"
+- [x] Teste: acessível — navegação por teclado, contraste AA, `lang="pt-BR"`
+- [x] Teste: legível em tela de 360 px (a maioria dos responsáveis acessa por celular)
 
 ---
 
