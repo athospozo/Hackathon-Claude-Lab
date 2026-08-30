@@ -67,6 +67,7 @@ export interface Unidade {
   id: string; // esc_codigo normalizado (sem zeros à esquerda na comparação)
   nome: string;
   bairro: string;
+  cep: string;
   tipoGestao: "Pública" | "Parceira";
   grupamentos: Grupamento[];
 }

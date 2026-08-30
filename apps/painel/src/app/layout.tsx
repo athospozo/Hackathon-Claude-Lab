@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
+import { NavPrincipal } from "@/componentes/NavPrincipal";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -27,12 +28,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
               <p>Inscrição Creche · Secretaria Municipal de Educação</p>
             </div>
           </div>
-          <nav className="cabecalho-nav" aria-label="Seções do portal">
-            <span className="nav-item nav-ativo">Inscrição</span>
-            <span className="nav-item">Escolas por Região</span>
-            <span className="nav-item">Consulta Inscrição</span>
-            <span className="nav-item">Resultado Creche</span>
-          </nav>
+          <NavPrincipal />
         </header>
         <main className="conteudo">{children}</main>
         <footer className="rodape">

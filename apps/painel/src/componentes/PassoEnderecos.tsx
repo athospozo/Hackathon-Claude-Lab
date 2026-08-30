@@ -1,5 +1,6 @@
 import type { DadosInscricao, EnderecoReferencia, TipoEndereco } from "@/dominio/tipos";
 import { cepValido, formatarCep } from "@/dominio/validacao";
+import { CEPS_EXEMPLO, cepParaLocal } from "@/dominio/geo";
 import { Campo, Entrada } from "./Campo";
 
 interface Props {
@@ -37,6 +38,13 @@ export function PassoEnderecos({ dados, atualizar, tentouAvancar }: Props) {
     atualizar({ enderecos: dados.enderecos.filter((e) => e.id !== id) });
   };
 
+  // Ao digitar um CEP coberto pelo protótipo, o bairro é preenchido sozinho.
+  const aoMudarCep = (id: string, valor: string) => {
+    const cep = formatarCep(valor);
+    const local = cepParaLocal(cep);
+    atualizarEndereco(id, local ? { cep, bairro: local.bairro } : { cep });
+  };
+
   const nenhumNoRanking = dados.enderecos.every((e) => !e.usarNoRanking);
 
   return (
@@ -72,7 +80,7 @@ export function PassoEnderecos({ dados, atualizar, tentouAvancar }: Props) {
                 rotulo="CEP"
                 valor={endereco.cep}
                 placeholder="00000-000"
-                aoMudar={(v) => atualizarEndereco(endereco.id, { cep: formatarCep(v) })}
+                aoMudar={(v) => aoMudarCep(endereco.id, v)}
                 erro={
                   tentouAvancar && !cepValido(endereco.cep)
                     ? "CEP deve ter 8 dígitos."
@@ -112,6 +120,26 @@ export function PassoEnderecos({ dados, atualizar, tentouAvancar }: Props) {
               />
               <span>Usar este endereço para ordenar as creches próximas.</span>
             </label>
+            {(() => {
+              const local = cepParaLocal(endereco.cep);
+              if (local) {
+                return (
+                  <p className="nota-rodape-lista">
+                    📍 Microrregião detectada: <strong>{local.microrregiao}</strong> — as
+                    creches exibidas no passo 5 serão as desta região.
+                  </p>
+                );
+              }
+              if (cepValido(endereco.cep)) {
+                return (
+                  <p className="nota-rodape-lista">
+                    ⚠️ CEP fora da área coberta pelo protótipo (CRE 1). Exemplos:{" "}
+                    {CEPS_EXEMPLO.map((exemplo) => `${exemplo.cep} (${exemplo.bairro})`).join(" · ")}.
+                  </p>
+                );
+              }
+              return null;
+            })()}
           </div>
         </div>
       ))}

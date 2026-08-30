@@ -1,18 +1,12 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { DadosInscricao } from "@/dominio/tipos";
-import { indicarGrupamento } from "@/dominio/grupamento";
-import {
-  cepValido,
-  cpfValido,
-  emailValido,
-  janelaValida,
-  somenteDigitos,
-  telefoneValido,
-} from "@/dominio/validacao";
-import { hashEstavel } from "@/dominio/probabilidade";
+import { errosDoPasso } from "@/dominio/validarInscricao";
+import { gerarProtocolo } from "@/dominio/consulta";
+import { clonarExemplo } from "@/dominio/exemplo";
 import { Stepper } from "./Stepper";
+import { BarraDebug } from "./BarraDebug";
 import { PassoCrianca } from "./PassoCrianca";
 import { PassoResponsavel } from "./PassoResponsavel";
 import { PassoEnderecos } from "./PassoEnderecos";
@@ -59,68 +53,29 @@ const DADOS_INICIAIS: DadosInscricao = {
   opcoes: [],
 };
 
-function errosDoPasso(passo: number, dados: DadosInscricao): string[] {
-  const erros: string[] = [];
-  if (passo === 0) {
-    if (dados.nomeCrianca.trim().length < 5) erros.push("Nome da criança incompleto.");
-    if (!cpfValido(dados.cpfCrianca)) erros.push("CPF da criança inválido.");
-    if (!indicarGrupamento(dados.nascimentoCrianca).elegivel)
-      erros.push("Data de nascimento fora da faixa da Creche (6 meses a 3 anos e 11 meses em 31/03/2026).");
-    if (!dados.redeOrigem) erros.push("Informe a rede escolar de origem.");
-    if (dados.gemelar && !dados.inscricaoGemelar.trim())
-      erros.push("Informe o número de inscrição do primeiro gemelar.");
-  }
-  if (passo === 1) {
-    if (dados.nomeResponsavel.trim().length < 5) erros.push("Nome do responsável incompleto.");
-    if (!cpfValido(dados.cpfResponsavel)) erros.push("CPF do responsável inválido.");
-    if (!dados.nascimentoResponsavel) erros.push("Data de nascimento do responsável.");
-    if (!emailValido(dados.email)) erros.push("E-mail inválido.");
-    if (!telefoneValido(dados.telefone)) erros.push("Telefone principal inválido.");
-    const emergencia = dados.contatoEmergencia;
-    if (emergencia.nome.trim().length < 3 || !emergencia.parentesco.trim())
-      erros.push("Contato de emergência precisa de nome e parentesco.");
-    if (!telefoneValido(emergencia.telefone))
-      erros.push("Telefone do contato de emergência inválido.");
-    else if (somenteDigitos(emergencia.telefone) === somenteDigitos(dados.telefone))
-      erros.push("O contato de emergência precisa ter telefone diferente do principal.");
-    if (dados.janelas.some((j) => !janelaValida(j.horaInicio, j.horaFim)))
-      erros.push("Há janela de contato com horário inválido (início deve ser antes do fim).");
-  }
-  if (passo === 2) {
-    for (const endereco of dados.enderecos) {
-      if (!cepValido(endereco.cep) || !endereco.bairro.trim()) {
-        erros.push("Todo endereço precisa de CEP (8 dígitos) e bairro.");
-        break;
-      }
-    }
-  }
-  if (passo === 4) {
-    if (dados.opcoes.length === 0) erros.push("Escolha ao menos uma creche.");
-    for (const [indice, opcao] of dados.opcoes.entries()) {
-      const just = opcao.justificativa;
-      if (!just.motivo) {
-        erros.push(`A opção ${indice + 1} está sem justificativa.`);
-        continue;
-      }
-      if ((just.motivo === "OUTRO" || just.motivo === "PERICULOSIDADE") && !just.texto.trim())
-        erros.push(`A opção ${indice + 1} exige descrição em texto para o motivo escolhido.`);
-      if (
-        just.motivo === "TRABALHO" &&
-        dados.enderecos.every((e) => e.tipo !== "TRABALHO")
-      )
-        erros.push(
-          `A opção ${indice + 1} justifica "perto do trabalho", mas nenhum endereço de trabalho foi cadastrado.`,
-        );
-    }
-  }
-  return erros;
-}
-
 export function FormularioInscricao() {
   const [dados, setDados] = useState<DadosInscricao>(DADOS_INICIAIS);
   const [passo, setPasso] = useState(0);
   const [tentouAvancar, setTentouAvancar] = useState(false);
   const [protocolo, setProtocolo] = useState<string | null>(null);
+  const [debug, setDebug] = useState(false);
+
+  // Modo debug temporário: ?debug=1 [&passo=1..6 | &comprovante=1]
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("debug") !== "1") return;
+    setDebug(true);
+    const passoParam = Number(params.get("passo"));
+    if (passoParam >= 1 && passoParam <= 6) {
+      setDados(clonarExemplo());
+      setPasso(passoParam - 1);
+    }
+    if (params.get("comprovante") === "1") {
+      const exemplo = clonarExemplo();
+      setDados(exemplo);
+      setProtocolo(gerarProtocolo(exemplo.cpfCrianca, exemplo.nascimentoCrianca));
+    }
+  }, []);
 
   const atualizar = (parcial: Partial<DadosInscricao>) =>
     setDados((atual) => ({ ...atual, ...parcial }));
@@ -142,41 +97,70 @@ export function FormularioInscricao() {
   };
 
   const enviar = () => {
-    // Protótipo: o protocolo é derivado de forma determinística dos dados
-    // (sem Math.random), no formato usado nos comprovantes do matricula.rio.
-    const semente = `${somenteDigitos(dados.cpfCrianca)}|${dados.nascimentoCrianca}`;
-    const numero = String(hashEstavel(semente) % 1_000_000).padStart(6, "0");
-    setProtocolo(`CRE-2026-${numero}`);
+    setProtocolo(gerarProtocolo(dados.cpfCrianca, dados.nascimentoCrianca));
   };
+
+  const limpar = () => {
+    setDados(DADOS_INICIAIS);
+    setPasso(0);
+    setTentouAvancar(false);
+    setProtocolo(null);
+  };
+
+  // Ações do modo debug: pular de passo preenche o exemplo se o formulário
+  // ainda estiver vazio, para as validações não travarem a demonstração.
+  const debugIrPara = (novoPasso: number) => {
+    setDados((atual) => (atual.nomeCrianca ? atual : clonarExemplo()));
+    setTentouAvancar(false);
+    setProtocolo(null);
+    setPasso(novoPasso);
+  };
+
+  const debugPreencher = () => {
+    setDados(clonarExemplo());
+    setTentouAvancar(false);
+    setProtocolo(null);
+  };
+
+  const debugComprovante = () => {
+    const exemplo = clonarExemplo();
+    setDados(exemplo);
+    setProtocolo(gerarProtocolo(exemplo.cpfCrianca, exemplo.nascimentoCrianca));
+  };
+
+  const barraDebug = debug ? (
+    <BarraDebug
+      passoAtual={passo}
+      aoIrPara={debugIrPara}
+      aoPreencher={debugPreencher}
+      aoComprovante={debugComprovante}
+      aoLimpar={limpar}
+    />
+  ) : null;
 
   if (protocolo) {
     return (
-      <div className="cartao comprovante">
-        <h2>Inscrição registrada ✅</h2>
-        <p className="comprovante-numero">{protocolo}</p>
-        <p>
-          Guarde este número. A comprovação documental dos critérios declarados
-          será de <strong>11 a 17/12/2025</strong> na creche/EDI indicada no
-          comprovante; o resultado sai em <strong>21/01/2026</strong> no
-          matricula.rio (Anexo II da Res. 542).
-        </p>
-        <p className="cartao-descricao">
-          Você receberá as atualizações por {dados.canalPreferido.toLowerCase()}
-          {dados.consentimentoWhatsapp ? " (consentimento WhatsApp registrado)" : ""}.
-          Em protótipo, nenhum dado foi enviado a servidor algum.
-        </p>
-        <button
-          type="button"
-          className="botao botao-secundario"
-          onClick={() => {
-            setDados(DADOS_INICIAIS);
-            setPasso(0);
-            setProtocolo(null);
-          }}
-        >
-          Nova inscrição
-        </button>
-      </div>
+      <>
+        <div className="cartao comprovante">
+          <h2>Inscrição registrada ✅</h2>
+          <p className="comprovante-numero">{protocolo}</p>
+          <p>
+            Guarde este número. A comprovação documental dos critérios declarados
+            será de <strong>11 a 17/12/2025</strong> na creche/EDI indicada no
+            comprovante; o resultado sai em <strong>21/01/2026</strong> no
+            matricula.rio (Anexo II da Res. 542).
+          </p>
+          <p className="cartao-descricao">
+            Você receberá as atualizações por {dados.canalPreferido.toLowerCase()}
+            {dados.consentimentoWhatsapp ? " (consentimento WhatsApp registrado)" : ""}.
+            Em protótipo, nenhum dado foi enviado a servidor algum.
+          </p>
+          <button type="button" className="botao botao-secundario" onClick={limpar}>
+            Nova inscrição
+          </button>
+        </div>
+        {barraDebug}
+      </>
     );
   }
 
@@ -229,6 +213,8 @@ export function FormularioInscricao() {
           </button>
         )}
       </div>
+
+      {barraDebug}
     </>
   );
 }

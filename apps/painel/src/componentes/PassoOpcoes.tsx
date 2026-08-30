@@ -9,9 +9,17 @@ import { UNIDADES } from "@/dominio/unidades";
 import { estimarProbabilidade, formatarPercentual } from "@/dominio/probabilidade";
 import { calcularPontuacao } from "@/dominio/regua2026";
 import { indicarGrupamento } from "@/dominio/grupamento";
+import { MAX_OPCOES } from "@/dominio/validarInscricao";
+import {
+  CEPS_EXEMPLO,
+  cepParaLocal,
+  distanciaKmUnidade,
+  enderecosDeRanking,
+  formatarKm,
+  microrregiaoDoBairro,
+  type LocalCep,
+} from "@/dominio/geo";
 import { Campo } from "./Campo";
-
-export const MAX_OPCOES = 5; // Res. 542, Art. 6º, §1º, X
 
 const ROTULO_MOTIVO: Record<MotivoJustificativa, string> = {
   RESIDENCIA: "É perto de onde a criança mora",
@@ -38,26 +46,40 @@ export function PassoOpcoes({ dados, atualizar, tentouAvancar }: Props) {
   const pontuacao = calcularPontuacao(dados.respostas).total;
   const grupamento = indicarGrupamento(dados.nascimentoCrianca).grupamento;
 
-  const bairrosRanking = useMemo(() => {
-    const marcados = dados.enderecos.filter((e) => e.usarNoRanking);
-    const base = marcados.length > 0 ? marcados : dados.enderecos.filter((e) => e.tipo === "RESIDENCIA");
-    return new Set(base.map((e) => e.bairro.trim().toLowerCase()).filter(Boolean));
-  }, [dados.enderecos]);
+  // Locais reconhecidos a partir dos CEPs dos endereços de ranking
+  // (fallback por centroide de bairro — 🟡 B-2 do esboço).
+  const locais = useMemo(
+    () =>
+      enderecosDeRanking(dados.enderecos)
+        .map((endereco) => cepParaLocal(endereco.cep))
+        .filter((local): local is LocalCep => local !== null),
+    [dados.enderecos],
+  );
+
+  const microrregioes = useMemo(() => new Set(locais.map((l) => l.microrregiao)), [locais]);
+  const bairrosProximos = useMemo(() => new Set(locais.map((l) => l.bairro)), [locais]);
 
   const proximaOrdem = dados.opcoes.length + 1;
 
+  // Regra do painel: só aparecem creches da(s) MICRORREGIÃO(ÕES) dos CEPs
+  // informados, ordenadas pela menor distância média (centro do bairro).
   const unidadesOrdenadas = useMemo(() => {
     const termo = busca.trim().toLowerCase();
-    return UNIDADES.filter(
-      (u) =>
+    return UNIDADES.filter((u) => {
+      const micro = microrregiaoDoBairro(u.bairro);
+      return (
+        micro !== null &&
+        microrregioes.has(micro) &&
         (!grupamento || u.grupamentos.includes(grupamento)) &&
         (!termo ||
           u.nome.toLowerCase().includes(termo) ||
-          u.bairro.toLowerCase().includes(termo)),
-    )
+          u.bairro.toLowerCase().includes(termo))
+      );
+    })
       .map((u) => ({
         unidade: u,
-        perto: bairrosRanking.has(u.bairro.trim().toLowerCase()),
+        distanciaKm: distanciaKmUnidade(u, locais),
+        perto: bairrosProximos.has(u.bairro),
         prob: estimarProbabilidade({
           unidadeId: u.id,
           pontuacao,
@@ -65,11 +87,19 @@ export function PassoOpcoes({ dados, atualizar, tentouAvancar }: Props) {
         }),
       }))
       .sort((a, b) => {
-        if (a.perto !== b.perto) return a.perto ? -1 : 1;
+        // distância desconhecida vai para o fim — nunca vira 0 (regra da A-07)
+        if (a.distanciaKm === null && b.distanciaKm !== null) return 1;
+        if (a.distanciaKm !== null && b.distanciaKm === null) return -1;
+        if (
+          a.distanciaKm !== null &&
+          b.distanciaKm !== null &&
+          a.distanciaKm !== b.distanciaKm
+        )
+          return a.distanciaKm - b.distanciaKm;
         if (b.prob.p !== a.prob.p) return b.prob.p - a.prob.p;
         return a.unidade.nome.localeCompare(b.unidade.nome);
       });
-  }, [busca, grupamento, bairrosRanking, pontuacao, proximaOrdem]);
+  }, [busca, grupamento, microrregioes, bairrosProximos, locais, pontuacao, proximaOrdem]);
 
   const selecionar = (unidade: Unidade) => {
     if (dados.opcoes.length >= MAX_OPCOES) return;
@@ -103,11 +133,25 @@ export function PassoOpcoes({ dados, atualizar, tentouAvancar }: Props) {
       <section className="cartao">
         <h2>Escolha até {MAX_OPCOES} creches, por ordem de preferência</h2>
         <p className="cartao-descricao">
-          As creches mais próximas dos seus endereços aparecem primeiro. Ao lado
-          de cada uma, a <strong>chance estimada</strong> de conseguir a vaga com
-          a sua pontuação atual ({pontuacao} pontos) — quanto mais abaixo na sua
-          lista de opções, menor a chance histórica de confirmação.
+          São exibidas apenas as creches da <strong>microrregião</strong> dos
+          CEPs que você informou, ordenadas pela <strong>distância</strong> (média
+          pelo centro do bairro). Ao lado de cada uma, a{" "}
+          <strong>chance estimada</strong> de conseguir a vaga com a sua
+          pontuação atual ({pontuacao} pontos).
         </p>
+        {locais.length > 0 ? (
+          <div className="caixa-info">
+            📍 Microrregião{microrregioes.size > 1 ? "s" : ""} dos seus endereços:{" "}
+            <strong>{[...microrregioes].join(" · ")}</strong>
+          </div>
+        ) : (
+          <div className="caixa-alerta">
+            Nenhum CEP dos seus endereços foi reconhecido na área coberta pelo
+            protótipo (CRE 1). Volte ao passo <strong>Endereços</strong> e use um
+            CEP como:{" "}
+            {CEPS_EXEMPLO.map((exemplo) => `${exemplo.cep} (${exemplo.bairro})`).join(" · ")}.
+          </div>
+        )}
         <div className="caixa-alerta">
           A estimativa usa dados anonimizados de 2021–2025 e{" "}
           <strong>não é promessa de vaga</strong>. Ela existe para ajudar a
@@ -126,7 +170,7 @@ export function PassoOpcoes({ dados, atualizar, tentouAvancar }: Props) {
           </Campo>
         </div>
         <div className="lista-unidades">
-          {unidadesOrdenadas.map(({ unidade, perto, prob }) => {
+          {unidadesOrdenadas.map(({ unidade, perto, prob, distanciaKm }) => {
             const jaSelecionada = dados.opcoes.some((o) => o.unidadeId === unidade.id);
             return (
               <div
@@ -136,6 +180,11 @@ export function PassoOpcoes({ dados, atualizar, tentouAvancar }: Props) {
                 <div>
                   <div className="unidade-nome">{unidade.nome}</div>
                   <div className="unidade-meta">
+                    {distanciaKm !== null ? (
+                      <span className="etiqueta etiqueta-km">≈ {formatarKm(distanciaKm)}</span>
+                    ) : (
+                      <span className="etiqueta etiqueta-gestao">distância indisponível</span>
+                    )}
                     {perto ? <span className="etiqueta etiqueta-perto">perto de você</span> : null}
                     <span className="etiqueta etiqueta-gestao">{unidade.tipoGestao}</span>
                     {unidade.bairro}
@@ -163,9 +212,18 @@ export function PassoOpcoes({ dados, atualizar, tentouAvancar }: Props) {
             );
           })}
           {unidadesOrdenadas.length === 0 ? (
-            <div className="caixa-info">Nenhuma unidade encontrada para esta busca.</div>
+            <div className="caixa-info">
+              {locais.length === 0
+                ? "Informe um CEP reconhecido no passo Endereços para ver as creches da sua microrregião."
+                : "Nenhuma unidade encontrada para esta busca na sua microrregião."}
+            </div>
           ) : null}
         </div>
+        <p className="nota-rodape-lista">
+          Distâncias aproximadas pelo centro do bairro (média) — o protótipo não
+          geocodifica o endereço exato. Unidade sem geolocalização aparece no fim
+          da lista como &quot;distância indisponível&quot;, nunca como 0 km.
+        </p>
       </section>
 
       <section className="cartao">

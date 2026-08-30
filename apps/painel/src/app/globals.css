@@ -106,11 +106,20 @@ body {
   font-weight: 600;
   color: #bcd6ef;
   white-space: nowrap;
+  text-decoration: none;
+}
+
+.nav-item:hover {
+  color: #fff;
 }
 
 .nav-ativo {
   color: #fff;
   border-bottom: 3px solid var(--amarelo);
+}
+
+.nav-debug {
+  color: var(--amarelo);
 }
 
 /* ---------- Estrutura ---------- */
@@ -448,6 +457,11 @@ body {
   color: var(--texto-suave);
 }
 
+.etiqueta-km {
+  background: var(--azul-claro);
+  color: var(--azul);
+}
+
 .prob {
   text-align: right;
   min-width: 120px;
@@ -642,4 +656,85 @@ body {
 .tabela-janelas th {
   background: var(--azul-claro);
   color: var(--azul-escuro);
+}
+
+.nota-rodape-lista {
+  font-size: 12px;
+  color: var(--texto-suave);
+  margin: 8px 0 0;
+}
+
+.chip-cep {
+  display: inline-block;
+  background: var(--azul-claro);
+  color: var(--azul-escuro);
+  border: 1px solid #b9d4ee;
+  border-radius: 999px;
+  padding: 4px 12px;
+  margin: 4px 6px 0 0;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  font-family: inherit;
+}
+
+.chip-cep:hover {
+  background: #d6e7f7;
+}
+
+/* ---------- Barra do modo debug (temporário) ---------- */
+
+.barra-debug {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 50;
+  background: #1f2a37;
+  color: #fff;
+  border-radius: 12px;
+  padding: 12px 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  width: 232px;
+  font-size: 12px;
+}
+
+.barra-debug h4 {
+  margin: 0 0 8px;
+  font-size: 11px;
+  letter-spacing: 0.6px;
+  color: var(--amarelo);
+}
+
+.barra-debug .linha-botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.barra-debug .linha-botoes:last-child {
+  margin-bottom: 0;
+}
+
+.barra-debug button,
+.barra-debug a {
+  background: #334155;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 9px;
+  font-size: 12px;
+  cursor: pointer;
+  text-decoration: none;
+  font-family: inherit;
+}
+
+.barra-debug button:hover,
+.barra-debug a:hover {
+  background: #475569;
+}
+
+.barra-debug .botao-passo-ativo {
+  background: var(--amarelo);
+  color: #3a2c00;
 }
