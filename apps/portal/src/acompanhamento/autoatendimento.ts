@@ -64,7 +64,8 @@ export function montarFormulario(
   return {
     titulo: "Meus dados de contato",
     aviso:
-      "Mantenha seu telefone e e-mail atualizados. É por eles que a creche e a CRE vão te avisar sobre sua vaga.",
+      "Mantenha seu telefone e e-mail atualizados. É por eles que a creche e a CRE avisam você " +
+      "quando houver novidade na sua inscrição.",
     campos: [
       {
         nome: "telefonePrincipal",

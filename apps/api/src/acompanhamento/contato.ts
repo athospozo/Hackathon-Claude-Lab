@@ -35,7 +35,7 @@ const TELEFONE_E164 = /^\+55\d{10,11}$/;
 
 // Mensagens em linguagem simples — quem lê é o responsável (C-04), nunca o
 // texto crú de uma lib de validação.
-const MENSAGENS_ERRO = {
+export const MENSAGENS_ERRO = {
   telefoneInvalido: "Este número de telefone não parece completo. Use o formato +55 seguido do DDD e do número.",
   emailInvalido: "Este e-mail não parece válido. Confira se está escrito corretamente.",
   nomeContatoAdicionalObrigatorio: "Para cadastrar um contato adicional, informe o nome dele.",
@@ -127,7 +127,7 @@ export interface AtualizacaoRejeitada {
 
 export type ResultadoAtualizacao = AtualizacaoAceita | AtualizacaoRejeitada;
 
-const MENSAGEM_CAMPO_PROIBIDO =
+export const MENSAGEM_CAMPO_PROIBIDO =
   "Não é possível alterar este dado por aqui. Opções de creche, respostas do questionário e pontuação " +
   "só podem ser corrigidas durante o período de inscrição, na CRE da sua região.";
 
@@ -352,7 +352,7 @@ export type ResultadoAutoatendimento =
   | { readonly aceito: true; readonly estado: EstadoContatoInscricao; readonly evento: EventoContatoAtualizado; readonly notificar: readonly ContatoResponsavel[]; readonly limitador: EstadoLimitador }
   | { readonly aceito: false; readonly resposta: RespostaHttp; readonly limitador: EstadoLimitador };
 
-const MENSAGEM_LIMITE_EXCEDIDO =
+export const MENSAGEM_LIMITE_EXCEDIDO =
   "Você fez muitas alterações em pouco tempo. Espere um pouco e tente novamente, " +
   "ou procure a creche se precisar de ajuda agora.";
 

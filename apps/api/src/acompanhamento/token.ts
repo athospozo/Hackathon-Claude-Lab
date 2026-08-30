@@ -33,7 +33,7 @@ const MS_POR_DIA = 24 * 60 * 60 * 1000;
 
 // Texto único para toda negativa. Linguagem simples, sem "deferimento" nem
 // "token inválido" — quem lê é o responsável, não o suporte (C-04).
-const MENSAGEM_ACESSO_NEGADO =
+export const MENSAGEM_ACESSO_NEGADO =
   "Não encontramos esta página. O endereço pode estar incompleto ou ter passado da validade. " +
   "Procure a creche onde você se inscreveu ou a CRE da sua região para receber um novo endereço.";
 

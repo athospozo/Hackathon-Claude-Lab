@@ -135,9 +135,9 @@ pnpm -F @creche/api test registro-estimativa
 **Depende de:** C-02
 
 **Aceite:**
-- [ ] Todo texto ao responsável revisado para leitura simples (evitar "deferimento", "classificação prévia")
-- [ ] Nenhum texto promete vaga
-- [ ] `docs/conteudo-responsavel.md` com todos os textos em um só lugar, versionados
+- [x] Todo texto ao responsável revisado para leitura simples (evitar "deferimento", "classificação prévia")
+- [x] Nenhum texto promete vaga
+- [x] `docs/conteudo-responsavel.md` com todos os textos em um só lugar, versionados
 
 ---
 
