@@ -91,7 +91,7 @@ export function PassoEnderecos({ dados, atualizar, tentouAvancar }: Props) {
                 id={`${endereco.id}-bairro`}
                 rotulo="Bairro"
                 valor={endereco.bairro}
-                placeholder="ex.: Caju"
+                placeholder="ex.: Tijuca"
                 aoMudar={(v) => atualizarEndereco(endereco.id, { bairro: v })}
                 erro={
                   tentouAvancar && !endereco.bairro.trim()
@@ -133,7 +133,7 @@ export function PassoEnderecos({ dados, atualizar, tentouAvancar }: Props) {
               if (cepValido(endereco.cep)) {
                 return (
                   <p className="nota-rodape-lista">
-                    ⚠️ CEP fora da área coberta pelo protótipo (CRE 1). Exemplos:{" "}
+                    ⚠️ CEP fora da área coberta pelo protótipo. Exemplos:{" "}
                     {CEPS_EXEMPLO.map((exemplo) => `${exemplo.cep} (${exemplo.bairro})`).join(" · ")}.
                   </p>
                 );

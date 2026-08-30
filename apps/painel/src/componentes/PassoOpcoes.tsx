@@ -5,7 +5,7 @@ import type {
   OpcaoCreche,
   Unidade,
 } from "@/dominio/tipos";
-import { UNIDADES } from "@/dominio/unidades";
+import { UNIDADES, vagas2025 } from "@/dominio/unidades";
 import { estimarProbabilidade, formatarPercentual } from "@/dominio/probabilidade";
 import { calcularPontuacao } from "@/dominio/regua2026";
 import { indicarGrupamento } from "@/dominio/grupamento";
@@ -147,7 +147,7 @@ export function PassoOpcoes({ dados, atualizar, tentouAvancar }: Props) {
         ) : (
           <div className="caixa-alerta">
             Nenhum CEP dos seus endereços foi reconhecido na área coberta pelo
-            protótipo (CRE 1). Volte ao passo <strong>Endereços</strong> e use um
+            protótipo. Volte ao passo <strong>Endereços</strong> e use um
             CEP como:{" "}
             {CEPS_EXEMPLO.map((exemplo) => `${exemplo.cep} (${exemplo.bairro})`).join(" · ")}.
           </div>
@@ -163,7 +163,7 @@ export function PassoOpcoes({ dados, atualizar, tentouAvancar }: Props) {
             <input
               id="busca"
               type="search"
-              placeholder="ex.: Caju, EDI, Cantinho…"
+              placeholder="ex.: Tijuca, EDI, Creche…"
               value={busca}
               onChange={(e) => setBusca(e.target.value)}
             />
@@ -196,8 +196,14 @@ export function PassoOpcoes({ dados, atualizar, tentouAvancar }: Props) {
                     {ROTULO_FAIXA[prob.faixa]} · como {proximaOrdem <= MAX_OPCOES ? `${proximaOrdem}ª` : `${MAX_OPCOES}ª`} opção
                   </span>
                   <div className="prob-explicacao">
-                    2025: ~{prob.vagasEstimadas} vagas; última convocada tinha{" "}
-                    {prob.notaDeCorteEstimada} pts — você tem {pontuacao}.
+                    {(() => {
+                      const vagasReais = vagas2025(unidade.id);
+                      return vagasReais !== null
+                        ? `2025: ${vagasReais} matrículas (dado real de oferta-vagas)`
+                        : `2025: ~${prob.vagasEstimadas} vagas (estimativa)`;
+                    })()}
+                    ; última convocada tinha {prob.notaDeCorteEstimada} pts — você
+                    tem {pontuacao}.
                   </div>
                 </div>
                 <button

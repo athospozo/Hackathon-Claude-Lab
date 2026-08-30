@@ -1,30 +1,28 @@
 import { describe, expect, it } from "vitest";
 import {
+  MICRORREGIOES,
   bairrosDaMicrorregiao,
   cepParaLocal,
-  coordenadaUnidade,
   distanciaKmUnidade,
   enderecosDeRanking,
   formatarKm,
   haversineKm,
   microrregiaoDoBairro,
+  rotuloCre,
 } from "./geo";
 import { UNIDADES } from "./unidades";
 import { clonarExemplo } from "./exemplo";
 
-describe("CEP → bairro/microrregião (fallback por centroide de bairro)", () => {
+describe("CEP → bairro/CRE (fallback por centroide de bairro, dado real da fixture)", () => {
   it("resolve CEPs reais da base de unidades", () => {
-    expect(cepParaLocal("20931-004")).toMatchObject({
-      bairro: "Caju",
-      microrregiao: "Portuária e Caju",
+    expect(cepParaLocal("20251-210")).toMatchObject({ bairro: "Tijuca", microrregiao: "CRE 2" });
+    expect(cepParaLocal("23013290")).toMatchObject({
+      bairro: "Campo Grande",
+      microrregiao: "CRE 9",
     });
-    expect(cepParaLocal("20910062")).toMatchObject({
-      bairro: "São Cristóvão",
-      microrregiao: "São Cristóvão",
-    });
-    expect(cepParaLocal("20241-263")).toMatchObject({
-      bairro: "Santa Teresa",
-      microrregiao: "Rio Comprido e Santa Teresa",
+    expect(cepParaLocal("22763-011")).toMatchObject({
+      bairro: "Cidade de Deus",
+      microrregiao: "CRE 7",
     });
   });
 
@@ -34,24 +32,29 @@ describe("CEP → bairro/microrregião (fallback por centroide de bairro)", () =
     expect(cepParaLocal("")).toBeNull();
   });
 
-  it("todo bairro das unidades da amostra tem microrregião", () => {
+  it("todo bairro das unidades reais (@creche/fixtures) tem CRE reconhecida", () => {
     for (const unidade of UNIDADES) {
-      expect(microrregiaoDoBairro(unidade.bairro)).not.toBeNull();
+      expect(microrregiaoDoBairro(unidade.bairro)).toBe(rotuloCre(unidade.cre));
     }
   });
 
-  it("as microrregiões particionam os bairros sem sobreposição", () => {
+  it("as CREs particionam os bairros do protótipo sem sobreposição", () => {
     const vistos = new Set<string>();
-    for (const micro of ["Portuária e Caju", "Centro", "São Cristóvão", "Rio Comprido e Santa Teresa"] as const) {
+    for (const micro of MICRORREGIOES) {
       for (const bairro of bairrosDaMicrorregiao(micro)) {
         expect(vistos.has(bairro)).toBe(false);
         vistos.add(bairro);
       }
     }
   });
+
+  it("rotuloCre formata como 'CRE N'", () => {
+    expect(rotuloCre(2)).toBe("CRE 2");
+    expect(rotuloCre(11)).toBe("CRE 11");
+  });
 });
 
-describe("distância (Haversine sobre centroide de bairro)", () => {
+describe("distância (Haversine sobre coordenada real da unidade)", () => {
   it("1 grau de latitude ≈ 111 km", () => {
     const d = haversineKm({ lat: 0, lng: 0 }, { lat: 1, lng: 0 });
     expect(d).toBeGreaterThan(110.5);
@@ -65,38 +68,43 @@ describe("distância (Haversine sobre centroide de bairro)", () => {
     expect(haversineKm(a, a)).toBe(0);
   });
 
-  it("coordenada da unidade é determinística (mesmo id → mesmo ponto)", () => {
-    const unidade = { id: "0101601", bairro: "Caju" };
-    expect(coordenadaUnidade(unidade)).toEqual(coordenadaUnidade(unidade));
-  });
-
-  it("unidades do mesmo bairro têm pontos distintos (jitter por hash)", () => {
-    const a = coordenadaUnidade({ id: "0101601", bairro: "Caju" });
-    const b = coordenadaUnidade({ id: "0101604", bairro: "Caju" });
-    expect(a).not.toEqual(b);
+  it("usa a coordenada real da unidade — nunca uma aproximação inventada", () => {
+    const unidade = UNIDADES.find((u) => u.id === "208601");
+    expect(unidade).toBeDefined();
+    if (!unidade) return;
+    const local = cepParaLocal("20251-210"); // Tijuca
+    expect(local).not.toBeNull();
+    if (!local) return;
+    const d = distanciaKmUnidade(unidade, [local]);
+    expect(d).not.toBeNull();
+    // Mesmo bairro (Tijuca): a unidade real fica perto do centroide do bairro.
+    expect(d as number).toBeLessThan(5);
   });
 
   it("distância mínima usa o endereço mais próximo da lista", () => {
-    const caju = cepParaLocal("20931-004");
-    const saoCristovao = cepParaLocal("20910-062");
-    expect(caju).not.toBeNull();
-    expect(saoCristovao).not.toBeNull();
-    if (!caju || !saoCristovao) return;
-    const unidadeCaju = { id: "0101601", bairro: "Caju" };
-    const soLonge = distanciaKmUnidade(unidadeCaju, [saoCristovao]);
-    const comPerto = distanciaKmUnidade(unidadeCaju, [saoCristovao, caju]);
+    const tijuca = cepParaLocal("20251-210");
+    const campoGrande = cepParaLocal("23013-290");
+    expect(tijuca).not.toBeNull();
+    expect(campoGrande).not.toBeNull();
+    if (!tijuca || !campoGrande) return;
+    const unidadeTijuca = UNIDADES.find((u) => u.id === "208601");
+    expect(unidadeTijuca).toBeDefined();
+    if (!unidadeTijuca) return;
+    const soLonge = distanciaKmUnidade(unidadeTijuca, [campoGrande]);
+    const comPerto = distanciaKmUnidade(unidadeTijuca, [campoGrande, tijuca]);
     expect(soLonge).not.toBeNull();
     expect(comPerto).not.toBeNull();
     if (soLonge === null || comPerto === null) return;
     expect(comPerto).toBeLessThanOrEqual(soLonge);
-    expect(comPerto).toBeLessThan(1.5); // mesmo bairro: só o jitter
+    expect(comPerto).toBeLessThan(soLonge); // Campo Grande fica longe da Tijuca
   });
 
-  it("bairro sem centroide ou lista vazia → null, nunca 0", () => {
-    expect(distanciaKmUnidade({ id: "x", bairro: "Bairro Fantasma" }, [])).toBeNull();
-    expect(
-      distanciaKmUnidade({ id: "0101601", bairro: "Caju" }, []),
-    ).toBeNull();
+  it("unidade sem geo (lat/lng null) ou lista vazia → null, nunca 0", () => {
+    expect(distanciaKmUnidade({ lat: null, lng: null }, [])).toBeNull();
+    expect(distanciaKmUnidade({ lat: null, lng: null }, [{ lat: -22.9, lng: -43.2 }])).toBeNull();
+    const unidade = UNIDADES[0];
+    expect(unidade).toBeDefined();
+    if (unidade) expect(distanciaKmUnidade(unidade, [])).toBeNull();
   });
 });
 

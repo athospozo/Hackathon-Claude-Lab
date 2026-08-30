@@ -79,9 +79,11 @@ export default function PaginaEscolas() {
 
       {cep && cepValido(cep) && !local ? (
         <div className="caixa-alerta">
-          CEP fora da área coberta pelo protótipo (bairros da CRE 1 — Centro,
-          Portuária/Caju, São Cristóvão, Rio Comprido/Santa Teresa). Use um dos
-          exemplos: {CEPS_EXEMPLO.map((exemplo) => exemplo.cep).join(" · ")}.
+          CEP fora da área coberta pelo protótipo (bairros com unidade de
+          creche real em @creche/fixtures: Tijuca, Engenho Novo, Piedade,
+          Inhaúma, Campo Grande, Cosmos, Inhoaíba, Paciência, Cidade de Deus,
+          Jacarepaguá, Realengo). Use um dos exemplos:{" "}
+          {CEPS_EXEMPLO.map((exemplo) => exemplo.cep).join(" · ")}.
         </div>
       ) : null}
 
@@ -100,8 +102,11 @@ export default function PaginaEscolas() {
                   <div className="unidade-nome">{unidade.nome}</div>
                   <div className="unidade-meta">
                     <span className="etiqueta etiqueta-gestao">{unidade.tipoGestao}</span>
-                    {unidade.bairro} · CEP {unidade.cep} ·{" "}
-                    {unidade.grupamentos.join(" · ")}
+                    {!unidade.ofertaReal ? (
+                      <span className="etiqueta etiqueta-gestao">grupamentos estimados</span>
+                    ) : null}
+                    {unidade.bairro} · CRE {unidade.cre} · microárea{" "}
+                    {unidade.microarea} · {unidade.grupamentos.join(" · ")}
                   </div>
                 </div>
                 <div className="prob">
@@ -120,9 +125,10 @@ export default function PaginaEscolas() {
             ))}
           </div>
           <p className="nota-rodape-lista">
-            Amostra do protótipo: unidades reais da base
-            04_UnidadesEscolaresComEndereco.csv (CRE 1). Em produção, a lista
-            vem de GET /unidades-proximas (Trilha A, A-07).
+            Unidades e coordenadas de @creche/fixtures (unidades-com-geo.json,
+            S0-04); grupamentos e vagas de oferta-vagas.json quando
+            disponíveis para 2025. Em produção, a lista vem de
+            GET /unidades-proximas (Trilha A, A-07).
           </p>
         </>
       ) : null}

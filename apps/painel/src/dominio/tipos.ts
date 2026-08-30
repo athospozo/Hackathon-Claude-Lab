@@ -64,12 +64,17 @@ export interface JanelaContato {
 export type CanalPreferido = "WHATSAPP" | "LIGACAO" | "EMAIL" | "SMS";
 
 export interface Unidade {
-  id: string; // esc_codigo normalizado (sem zeros à esquerda na comparação)
+  id: string; // esc_codigo cru — normalize com @creche/geo antes de comparar
   nome: string;
   bairro: string;
-  cep: string;
+  cre: number; // Coordenadoria Regional de Educação (1 a 11)
+  microarea: string; // código do polígono do shapefile, ex. "2.15"
+  lat: number | null; // null = unidade sem geo (fixture unidades-sem-geo.json)
+  lng: number | null;
   tipoGestao: "Pública" | "Parceira";
   grupamentos: Grupamento[];
+  /** true quando grupamentos/vagas vêm de oferta-vagas.json (dado real de 2025); false = estimativa do protótipo. */
+  ofertaReal: boolean;
 }
 
 export interface Probabilidade {

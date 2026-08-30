@@ -36,16 +36,16 @@ export const DADOS_EXEMPLO: DadosInscricao = {
     {
       id: "end-residencia",
       tipo: "RESIDENCIA",
-      cep: "20931-004",
-      bairro: "Caju",
+      cep: "20251-210",
+      bairro: "Tijuca",
       rotulo: "",
       usarNoRanking: true,
     },
     {
       id: "end-2-trabalho",
       tipo: "TRABALHO",
-      cep: "20910-062",
-      bairro: "São Cristóvão",
+      cep: "22763-011",
+      bairro: "Cidade de Deus",
       rotulo: "trabalho da mãe",
       usarNoRanking: true,
     },
@@ -68,7 +68,7 @@ export const DADOS_EXEMPLO: DadosInscricao = {
   }, // total: 51 + 5 = 56 pontos + 1 chave de desempate
   opcoes: [
     {
-      unidadeId: "0101601", // CM Ladeira dos Funcionários — Caju
+      unidadeId: "208601", // Creche — Tijuca (CRE 2), @creche/fixtures
       horario: "Integral",
       justificativa: {
         motivo: "RESIDENCIA",
@@ -77,7 +77,7 @@ export const DADOS_EXEMPLO: DadosInscricao = {
       },
     },
     {
-      unidadeId: "01006", // CP Creche do Tuiuti — São Cristóvão
+      unidadeId: "734802", // EDI — Jacarepaguá (CRE 7, perto de Cidade de Deus)
       horario: "Integral",
       justificativa: {
         motivo: "TRABALHO",
@@ -86,7 +86,7 @@ export const DADOS_EXEMPLO: DadosInscricao = {
       },
     },
     {
-      unidadeId: "0101602", // CM Virgínia Lemos — São Cristóvão
+      unidadeId: "833808", // EDI — Realengo (CRE 8)
       horario: "Parcial",
       justificativa: {
         motivo: "APOIO_FAMILIAR",

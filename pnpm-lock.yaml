@@ -33,6 +33,15 @@ importers:
 
   apps/painel:
     dependencies:
+      '@creche/contracts':
+        specifier: workspace:*
+        version: link:../../packages/contracts
+      '@creche/fixtures':
+        specifier: workspace:*
+        version: link:../../packages/fixtures
+      '@creche/geo':
+        specifier: workspace:*
+        version: link:../../packages/geo
       next:
         specifier: ^15.1.6
         version: 15.5.24(@types/node@22.20.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)

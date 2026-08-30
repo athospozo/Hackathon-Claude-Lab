@@ -1,45 +1,131 @@
-// Amostra de unidades reais extraída de 04_UnidadesEscolaresComEndereco.csv
-// (apenas creches/EDIs/parceiras com bairro preenchido). Em produção esta
-// lista vem de GET /unidades-proximas (Trilha A, A-07).
+// Unidades escolares — fonte de verdade é `@creche/fixtures` (S0-04), não
+// uma amostra inventada pelo painel. Em produção esta lista vem de
+// GET /unidades-proximas (Trilha A, A-07); aqui, os mesmos 30 registros
+// determinísticos que as trilhas B, C e D também usam nos testes.
 
-import type { Unidade } from "./tipos";
+import unidadesGeoRaw from "@creche/fixtures/data/unidades-com-geo.json";
+import ofertaVagasRaw from "@creche/fixtures/data/oferta-vagas.json";
+import { normalizarCodigoUnidade } from "@creche/geo";
+import type { Grupamento, Horario, Unidade } from "./tipos";
 
-const TODOS: Unidade["grupamentos"] = [
+interface LinhaUnidadeGeo {
+  unidadeId: string;
+  cre: number;
+  microarea: string;
+  denominacao: string;
+  rua: string;
+  bairro: string;
+  latitude: number;
+  longitude: number;
+  tipo: string;
+}
+
+interface LinhaOfertaVagas {
+  ano: number;
+  fonte: "PUBLICA" | "PARCEIRA";
+  unidadeId: string;
+  cre: number;
+  grupamento: "BERCARIO" | "MATERNAL_I" | "MATERNAL_II";
+  horario: "INTEGRAL" | "PARCIAL";
+  metrica: "ALUNOS" | "TURMAS";
+  valor: number;
+}
+
+// Só os tipos que atendem a modalidade Creche (Escola/EM fica de fora — é
+// Ensino Fundamental). Ver FATOS-DOS-DADOS.md §6 e
+// packages/fixtures/src/geradores/unidades.ts.
+const TIPOS_CRECHE = new Set(["Creche", "Creche Parceira", "EDI"]);
+
+const MAPA_GRUPAMENTO_CANONICO_PARA_LOCAL: Record<
+  LinhaOfertaVagas["grupamento"],
+  Grupamento[]
+> = {
+  // O catálogo real não distingue Lactário de Berçário II (§ catálogo
+  // 2021-2025); uma unidade que oferece BERCARIO serve os dois, para fins
+  // de filtro do formulário.
+  BERCARIO: ["Berçário I (Lactário)", "Berçário II"],
+  MATERNAL_I: ["Maternal I"],
+  MATERNAL_II: ["Maternal II"],
+};
+
+const MAPA_HORARIO_CANONICO_PARA_LOCAL: Record<LinhaOfertaVagas["horario"], Horario> = {
+  INTEGRAL: "Integral",
+  PARCIAL: "Parcial",
+};
+
+const TODOS_OS_GRUPAMENTOS: Grupamento[] = [
   "Berçário I (Lactário)",
   "Berçário II",
   "Maternal I",
   "Maternal II",
 ];
 
-const SEM_BERCARIO_I: Unidade["grupamentos"] = [
-  "Berçário II",
-  "Maternal I",
-  "Maternal II",
-];
+const ANO_OFERTA_DE_REFERENCIA = 2025;
 
-export const UNIDADES: readonly Unidade[] = [
-  { id: "0101601", nome: "CM Ladeira dos Funcionários", bairro: "Caju", cep: "20931-004", tipoGestao: "Pública", grupamentos: TODOS },
-  { id: "0101602", nome: "CM Virgínia Lemos", bairro: "São Cristóvão", cep: "20920-460", tipoGestao: "Pública", grupamentos: TODOS },
-  { id: "0101603", nome: "CM Senninha", bairro: "Caju", cep: "20931-002", tipoGestao: "Pública", grupamentos: SEM_BERCARIO_I },
-  { id: "0101604", nome: "CM Sempre Vida P. Conquista", bairro: "Caju", cep: "20931-001", tipoGestao: "Pública", grupamentos: TODOS },
-  { id: "0101605", nome: "CM Clemente Ferreira", bairro: "Caju", cep: "20931-002", tipoGestao: "Pública", grupamentos: SEM_BERCARIO_I },
-  { id: "0101606", nome: "CM Quinta do Caju", bairro: "Caju", cep: "20931-060", tipoGestao: "Pública", grupamentos: TODOS },
-  { id: "0101607", nome: "CM Tia Dora", bairro: "Santo Cristo", cep: "20220-690", tipoGestao: "Pública", grupamentos: TODOS },
-  { id: "0101801", nome: "EDI Parque da Alegria", bairro: "São Cristóvão", cep: "20931-000", tipoGestao: "Pública", grupamentos: TODOS },
-  { id: "0101802", nome: "EDI Machado de Assis", bairro: "Santo Cristo", cep: "20220-590", tipoGestao: "Pública", grupamentos: SEM_BERCARIO_I },
-  { id: "0101803", nome: "EDI Antônio Raposo Tavares", bairro: "Gamboa", cep: "20220-530", tipoGestao: "Pública", grupamentos: TODOS },
-  { id: "01004", nome: "CP Creche Cantinho Feliz de Santa Teresa", bairro: "Santa Teresa", cep: "20241-263", tipoGestao: "Parceira", grupamentos: TODOS },
-  { id: "01005", nome: "CP Casa Maternal Coração de Mãe", bairro: "Rio Comprido", cep: "20261-004", tipoGestao: "Parceira", grupamentos: SEM_BERCARIO_I },
-  { id: "01006", nome: "CP Creche do Tuiuti", bairro: "São Cristóvão", cep: "20910-062", tipoGestao: "Parceira", grupamentos: TODOS },
-  { id: "01007", nome: "CP Educandário Nossa Senhora de Nazaré", bairro: "Catumbi", cep: "20251-080", tipoGestao: "Parceira", grupamentos: SEM_BERCARIO_I },
-  { id: "01009", nome: "CP Creche Comunitária Anita Way", bairro: "Santo Cristo", cep: "20220-590", tipoGestao: "Parceira", grupamentos: TODOS },
-  { id: "01010", nome: "CP Centro Cultural Montessori — São Cristóvão", bairro: "São Cristóvão", cep: "20910-064", tipoGestao: "Parceira", grupamentos: TODOS },
-  { id: "01011", nome: "CP CREMED", bairro: "Praça da Bandeira", cep: "20206-010", tipoGestao: "Parceira", grupamentos: SEM_BERCARIO_I },
-];
+// As unidades do tipo "Creche Parceira" trazem o bairro em CAIXA ALTA no
+// arquivo de origem (Unidades_Unificadas_com_Localizacao.xlsx); as demais já
+// vêm em Title Case. Normaliza só quando está tudo maiúsculo, para exibir
+// de forma consistente sem reescrever nomes que já estão corretos.
+function normalizarBairro(bairro: string): string {
+  if (bairro !== bairro.toUpperCase()) return bairro;
+  return bairro
+    .toLowerCase()
+    .split(" ")
+    .map((palavra) => palavra.charAt(0).toUpperCase() + palavra.slice(1))
+    .join(" ");
+}
 
-// Normalização do código de unidade (bug real dos 150/872 joins — §3 do esboço).
-export function normalizarCodigoUnidade(codigo: string): string {
-  return codigo.replace(/^0+/, "");
+interface OfertaUnidade {
+  grupamentos: Set<Grupamento>;
+  horarios: Set<Horario>;
+  vagas: number;
+}
+
+function construirOfertaPorUnidade(): Map<string, OfertaUnidade> {
+  const porUnidade = new Map<string, OfertaUnidade>();
+  for (const linha of ofertaVagasRaw as LinhaOfertaVagas[]) {
+    if (linha.ano !== ANO_OFERTA_DE_REFERENCIA || linha.metrica !== "ALUNOS") continue;
+    const chave = normalizarCodigoUnidade(linha.unidadeId);
+    const entrada =
+      porUnidade.get(chave) ??
+      ({ grupamentos: new Set<Grupamento>(), horarios: new Set<Horario>(), vagas: 0 } satisfies OfertaUnidade);
+    for (const g of MAPA_GRUPAMENTO_CANONICO_PARA_LOCAL[linha.grupamento]) entrada.grupamentos.add(g);
+    entrada.horarios.add(MAPA_HORARIO_CANONICO_PARA_LOCAL[linha.horario]);
+    entrada.vagas += linha.valor;
+    porUnidade.set(chave, entrada);
+  }
+  return porUnidade;
+}
+
+const OFERTA_POR_UNIDADE = construirOfertaPorUnidade();
+
+export const UNIDADES: readonly Unidade[] = (unidadesGeoRaw as LinhaUnidadeGeo[])
+  .filter((linha) => TIPOS_CRECHE.has(linha.tipo))
+  .map((linha) => {
+    const oferta = OFERTA_POR_UNIDADE.get(normalizarCodigoUnidade(linha.unidadeId));
+    return {
+      id: linha.unidadeId,
+      nome: linha.denominacao,
+      bairro: normalizarBairro(linha.bairro),
+      cre: linha.cre,
+      microarea: linha.microarea,
+      lat: linha.latitude,
+      lng: linha.longitude,
+      tipoGestao: linha.tipo === "Creche Parceira" ? "Parceira" : "Pública",
+      grupamentos: oferta ? [...oferta.grupamentos] : [...TODOS_OS_GRUPAMENTOS],
+      ofertaReal: oferta !== undefined,
+    } satisfies Unidade;
+  });
+
+/** Vagas reais de 2025 (soma de ALUNOS em todos os grupamentos/turnos), se conhecidas. */
+export function vagas2025(unidadeId: string): number | null {
+  return OFERTA_POR_UNIDADE.get(normalizarCodigoUnidade(unidadeId))?.vagas ?? null;
+}
+
+/** Turnos realmente ofertados em 2025, se a unidade aparecer em oferta-vagas.json. */
+export function horariosReais2025(unidadeId: string): Horario[] | null {
+  const oferta = OFERTA_POR_UNIDADE.get(normalizarCodigoUnidade(unidadeId));
+  return oferta ? [...oferta.horarios] : null;
 }
 
 export function buscarUnidade(id: string): Unidade | undefined {

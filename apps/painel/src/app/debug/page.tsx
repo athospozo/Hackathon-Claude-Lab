@@ -51,13 +51,13 @@ export default function PaginaDebug() {
         <h3>Demais abas</h3>
         <ul>
           <li>
-            <Link href="/escolas?debug=1&cep=20931004">
-              Escolas por Região — CEP 20931-004 (Caju, microrregião Portuária e Caju)
+            <Link href="/escolas?debug=1&cep=20251210">
+              Escolas por Região — CEP 20251-210 (Tijuca, CRE 2)
             </Link>
           </li>
           <li>
-            <Link href="/escolas?debug=1&cep=20241263">
-              Escolas por Região — CEP 20241-263 (Santa Teresa)
+            <Link href="/escolas?debug=1&cep=23013290">
+              Escolas por Região — CEP 23013-290 (Campo Grande, CRE 9)
             </Link>
           </li>
           <li>
@@ -69,11 +69,12 @@ export default function PaginaDebug() {
           </li>
           <li>
             <Link
-              href={`/resultado?debug=1&unidade=0101601&grupamento=${encodeURIComponent(
+              href={`/resultado?debug=1&unidade=208601&grupamento=${encodeURIComponent(
                 "Berçário II",
               )}&horario=Integral`}
             >
-              Resultado Creche — fila do CM Ladeira dos Funcionários (Berçário II, Integral)
+              Resultado Creche — fila da Creche Municipal Casa Branca — Professor
+              Paulo Freire (Tijuca, Berçário II, Integral)
             </Link>
           </li>
         </ul>

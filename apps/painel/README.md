@@ -36,13 +36,41 @@ na 1ª opção vs 7,5% na 5ª; pontuação desloca a chance). Cada cartão mostr
 percentual, a faixa (alta/média/baixa) e a explicação no formato exigido pela
 Trilha B: *"2025: ~N vagas; última convocada tinha X pts — você tem Y"*.
 
-**Microrregião e distância**: as creches exibidas são **apenas as da
-microrregião do CEP informado** (fallback por centroide de bairro, 🟡 B-2 do
-esboço), ordenadas pela **distância média em km** (Haversine pelo centro do
-bairro — o protótipo não geocodifica o endereço exato, e distância
-desconhecida aparece como "indisponível", nunca como 0). Cobertura da
-amostra: bairros da CRE 1 — Portuária/Caju, Centro, São Cristóvão e Rio
-Comprido/Santa Teresa.
+**Microrregião e distância**: as creches exibidas são **apenas as da CRE do
+CEP informado** (fallback por centroide de bairro do lado da família, 🟡 B-2
+do esboço — ainda em aberto), ordenadas pela **distância real em km**
+(Haversine contra a coordenada verdadeira de cada unidade, vinda de
+`@creche/fixtures`). Distância desconhecida aparece como "indisponível",
+nunca como 0. Cobertura da amostra: os bairros com creche/EDI real em
+`unidades-com-geo.json` — Tijuca (CRE 2), Engenho Novo/Piedade/Inhaúma
+(CRE 3), Cidade de Deus/Jacarepaguá (CRE 7), Realengo (CRE 8), Campo
+Grande/Cosmos/Inhoaíba (CRE 9) e Paciência (CRE 10).
+
+## Unificação com os pacotes compartilhados (S0)
+
+O painel consome os artefatos da Semana 0 em vez de reinventá-los — é o que
+faz a Trilha A integrar com B, C e D sem conflito:
+
+- **`@creche/contracts`**: [`dominio/contratos.ts`](src/dominio/contratos.ts)
+  é a única fronteira onde o formato de digitação (CPF com pontos, telefone
+  com parênteses, CEP com hífen, id de unidade com zero à esquerda) vira o
+  formato canônico (`Cep`, `TelefoneE164`, `UnidadeId`, `Grupamento`,
+  `Horario`). A saída do estimador de probabilidade é validada contra o
+  schema `Probabilidade` do contrato (fecha o aceite da A-02);
+- **`@creche/geo`**: `normalizarCodigoUnidade` vem de lá, não é reimplementada
+  aqui — evita a duas versões da mesma função divergirem;
+- **`@creche/fixtures`**: as unidades exibidas (nome, bairro, CRE, microárea,
+  latitude/longitude) e os grupamentos/vagas de 2025 vêm de
+  `unidades-com-geo.json` e `oferta-vagas.json` — os mesmos 30 registros
+  determinísticos que os testes de B, C e D também usam, não uma lista
+  paralela inventada pelo painel.
+
+Berçário I (Lactário) e Berçário II — distinção da Res. SME 542/2026 — não
+têm `pergId`/grupamento oficial ainda (o catálogo 2021-2025 só tem
+`BERCARIO` não dividido, e o processo 2026 "não está incluído" nos dados,
+conforme o dicionário de dados). O painel distingue os dois só para indicar
+a idade e colapsa em `BERCARIO` na fronteira com o contrato — ver o
+comentário em `contratos.ts`.
 
 ## Abas do site
 
@@ -96,16 +124,16 @@ Abra **http://localhost:3000** e percorra o fluxo:
    de emergência** é obrigatório e rejeita o mesmo telefone do principal.
    Adicione **janelas de dia/horário** (início ≥ fim é rejeitado) e marque o
    consentimento de WhatsApp.
-3. **Endereços** — digite o CEP `20931-004` e veja o **bairro (Caju) e a
-   microrregião preenchidos sozinhos**; adicione um **endereço de trabalho**
-   com CEP `20910-062` (São Cristóvão) e veja o efeito no passo 5. Um CEP de
-   fora (ex.: `22041-001`, Copacabana) mostra o aviso de cobertura.
+3. **Endereços** — digite o CEP `20251-210` e veja o **bairro (Tijuca) e a
+   CRE preenchidos sozinhos**; adicione um **endereço de trabalho** com CEP
+   `22763-011` (Cidade de Deus) e veja o efeito no passo 5. Um CEP de fora
+   (ex.: `22041-001`, Copacabana) mostra o aviso de cobertura.
 4. **Questionário** — responda Sim/Não e acompanhe o **placar de pontuação**
    (CadÚnico + Educação Especial = 66 pts). Pergunta sem resposta não pontua e
    **não** vira "Não".
-5. **Escolha das creches** — só aparecem as unidades (reais, da base
-   `04_UnidadesEscolaresComEndereco.csv`) das **microrregiões dos seus CEPs**,
-   ordenadas pela **distância em km** (média pelo bairro) e com a
+5. **Escolha das creches** — só aparecem as unidades (reais, de
+   `@creche/fixtures`) das **CREs dos seus CEPs**, ordenadas pela
+   **distância real em km** até a coordenada de cada unidade, com a
    **probabilidade ao lado de cada uma**. Repare que: a chance cai conforme a
    posição da opção (1ª → 5ª); mudar respostas do questionário muda os
    percentuais; cada opção exige **justificativa**, e
@@ -136,9 +164,20 @@ Suítes de teste (`src/dominio/*.test.ts`):
   opções; justificativa obrigatória por opção; `OUTRO`/`PERICULOSIDADE`
   exigem texto; motivo `TRABALHO` sem endereço de trabalho → erro; contato
   de emergência com telefone repetido → erro; unidade duplicada → erro;
-- **geo** — Haversine (1° de latitude ≈ 111 km), CEP → bairro/microrregião,
-  CEP fora da cobertura → `null` (nunca coordenada inventada), distância
-  determinística e mínima entre endereços, lista vazia → `null` (nunca 0);
+- **contratos** — conversão de digitação → canônico valida contra
+  `@creche/contracts` (CEP, telefone E.164, id de unidade sem zero à
+  esquerda, Berçário I/II colapsando em `BERCARIO`); as três decisões de
+  forma da S0-02 (endereço em lista, justificativa por opção, contato com
+  tipo); a saída do estimador de probabilidade valida contra o schema
+  `Probabilidade` (aceite da A-02);
+- **unidades** — a lista vem de `@creche/fixtures`, não de amostra inventada;
+  todo id normalizado valida contra `UnidadeId`; toda unidade tem coordenada
+  real; `vagas2025`/`horariosReais2025` devolvem dado real quando existe na
+  fixture e `null` (nunca 0) quando não;
+- **geo** — Haversine (1° de latitude ≈ 111 km), CEP → bairro/CRE, CEP fora
+  da cobertura → `null` (nunca coordenada inventada), distância usa a
+  coordenada REAL da unidade, lista vazia ou unidade sem geo → `null`
+  (nunca 0);
 - **abas** — protocolo `CRE-2026-NNNNNN` determinístico; consulta coerente e
   determinística; fila ordenada por pontuação decrescente, posições
   sequenciais, sem PII (só `aluno_NNNNNNN`).
@@ -148,7 +187,16 @@ Suítes de teste (`src/dominio/*.test.ts`):
 - Sem backend: os dados ficam apenas na memória do navegador; o envio não
   persiste nada (a API real é a `POST /inscricoes` da tarefa A-07).
 - A probabilidade é o **fake determinístico** da A-02 — o estimador real vem
-  da Trilha B (B-10/B-11), incluindo distância geográfica de verdade.
-- A lista de unidades é uma amostra (17 unidades da CRE 1) para demonstração.
+  da Trilha B (B-10/B-11).
+- A lista de unidades é a amostra de 22 unidades tipo Creche/EDI/Creche
+  Parceira de `@creche/fixtures` (das 30 unidades totais da fixture,
+  4 tipos), cobrindo 6 das 11 CREs do município.
+- **CEP → coordenada da família continua sem geocodificação real** (🟡 B-2,
+  decisão aberta, dona: Trilha B/TI) — o painel usa fallback por centroide de
+  bairro só do lado da família; do lado da escola a coordenada já é real.
+- Régua de pontuação 2026 (Res. SME 542/2025) ainda não tem `pergId` oficial
+  no catálogo `@creche/contracts`/`03_QueryC` — o processo 2026 não está nos
+  dados publicados. Quando existir, `regua2026.ts` deve migrar para o
+  contrato `Pontuacao`/`ItemPontuado`.
 - Todos os dados do repositório são **anonimizados**: nenhum número exibido
   representa a realidade (aviso carimbado em todas as telas).
