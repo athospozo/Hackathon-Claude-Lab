@@ -3,3 +3,14 @@
 # as copias .csv ficam de fora do controle de versao.
 Bases IC_ ClassificadoseFila/01_QueryA_InscricoesPorAno.csv
 Bases IC_ ClassificadoseFila/02_QueryB_RespostasSocioEconomicas.csv
+
+# Monorepo
+node_modules/
+dist/
+*.tsbuildinfo
+.turbo/
+coverage/
+
+# ETL: gera dado, nunca commita dado carregado
+etl/out/
+etl/tmp/
