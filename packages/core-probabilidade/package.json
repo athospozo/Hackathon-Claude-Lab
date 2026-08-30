@@ -9,7 +9,8 @@
     "test": "vitest run",
     "typecheck": "tsc -b",
     "medir": "tsx src/medir.ts",
-    "avaliar": "tsx src/avaliar.ts"
+    "avaliar": "tsx src/avaliar.ts",
+    "escolher-k": "tsx src/escolherK.ts"
   },
   "dependencies": {
     "@creche/contracts": "workspace:*",

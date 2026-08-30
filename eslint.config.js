@@ -33,6 +33,7 @@ export default [
       "packages/fixtures/src/gerar.ts",
       "packages/core-probabilidade/src/medir.ts",
       "packages/core-probabilidade/src/avaliar.ts",
+      "packages/core-probabilidade/src/escolherK.ts",
     ],
     rules: {
       "no-console": "off",

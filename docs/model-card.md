@@ -76,6 +76,41 @@ O baseline está sistematicamente **subconfiante** (observado > previsto em toda
 suavização de Laplace encolhe mais do que o necessário para o volume real de 2024. Candidato a ajuste de
 `α` numa iteração futura, com o mesmo teste de guarda decidindo se a mudança compensa.
 
+## Mistura histórico ↔ ciclo atual (B-12) — escolha de `k`
+
+`p = w·p_ciclo_atual + (1−w)·p_historico`, `w = n_atual / (n_atual + k)`. Decisão 🟡 do plano, mas do tipo que
+"pode ser decidida pelo agente com dado" (não é decisão de produto): medida em 2026-08-30 com
+`pnpm -F @creche/core-probabilidade run escolher-k`, contra os dados reais.
+
+**Simulação:** para cada `(unidade, grupamento, horário)` de 2025, ordena as opções por `data_criacao` real;
+para a i-ésima opção do grupo, `n_atual = i` e `p_ciclo_atual` é a taxa de confirmação só entre as `i`
+anteriores do mesmo grupo — nunca espia o próprio resultado nem o futuro do ciclo. `p_historico` vem do
+baseline treinado em 2024 (mesmo treino de B-09).
+
+| k | Brier score |
+|---:|---:|
+| 1 | 0,18153 |
+| 2 | 0,18058 |
+| **5** | **0,17979** |
+| 10 | 0,17984 |
+| 15 | 0,18021 |
+| 20 | 0,18065 |
+| 30 | 0,18149 |
+| 50 | 0,18288 |
+| 100 | 0,18510 |
+| 200 | 0,18726 |
+| 400 | 0,18900 |
+
+**`k = 5` escolhido** (menor Brier). A curva é rasa entre k=5 e k=10 (diferença de 0,00005) e sobe
+monotonicamente depois — bem menor que os `k = 50` sugeridos como ponto de partida no esboço do projeto:
+dentro do mesmo `(unidade, grupamento, horário)`, poucas opções do ciclo atual já carregam sinal forte
+(fila da própria unidade, não uma média ampla), então o peso migra para o ciclo corrente mais rápido do que
+a intuição inicial previa. `K_PADRAO_MISTURA` em `packages/core-probabilidade/src/mistura.ts`.
+
+Frequência de recálculo (a outra metade da decisão 🟡 B-1) permanece a proposta original do esboço — a cada
+15 minutos — porque não há no repositório dado de custo de recálculo em produção para otimizar contra; fica
+para B-13 medir o tempo real do job e ajustar se necessário.
+
 ## Dados de treino
 
 - Fonte: `01_QueryA_InscricoesPorAno.csv.gz`, anos 2021–2025, lido via `@creche/etl` (stream, nunca carregado
