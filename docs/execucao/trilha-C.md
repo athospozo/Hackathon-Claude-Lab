@@ -361,11 +361,11 @@ disparo em andamento · número bloqueado pela Meta.
 ```bash
 pnpm lint && pnpm typecheck && pnpm test && pnpm -F @creche/worker run bench:broadcast
 ```
-- [ ] C-01…C-14 concluídas ou bloqueadas em 🟡, com o entorno entregue
-- [ ] Broadcast simulado de 70.000 destinos com provedor fake, memória estável
-- [ ] `docs/templates-whatsapp.md`, `docs/runbook.md`, `docs/privacidade/ripd.md` completos
-- [ ] Nenhum teste faz chamada de rede
-- [ ] Relatório lista o que ficou pendente de C-1 e C-2
+- [x] C-01…C-14 concluídas ou bloqueadas em 🟡, com o entorno entregue (única pendência 🟡: submissão real dos templates à Meta, C-06/C-1)
+- [x] Broadcast simulado de 70.000 destinos com provedor fake, memória estável (70.000/70.000, ~500k msg/s, heap +23,7 MB)
+- [x] `docs/templates-whatsapp.md`, `docs/runbook.md`, `docs/privacidade/ripd.md` completos
+- [x] Nenhum teste faz chamada de rede (stub global de fetch que lança em provedor.test.ts; nenhum outro teste toca rede)
+- [x] Relatório lista o que ficou pendente de C-1 e C-2
 
 > **Integração:** as tarefas `INT-*` saíram deste arquivo e agora vivem em
 > [`INT-integracao.md`](INT-integracao.md), porque passaram a envolver quatro trilhas.
