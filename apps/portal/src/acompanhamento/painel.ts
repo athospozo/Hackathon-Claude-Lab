@@ -4,6 +4,7 @@
 // pronto. Sem I/O, sem `Date.now()`, sem acesso a rede. Toda a suíte de C-02
 // roda contra isto, sem A e sem B implementadas.
 
+import { formatarDataCurtaSaoPaulo } from "@creche/notificacao";
 import type { Probabilidade } from "@creche/contracts";
 import type {
   ChanceExibida,
@@ -16,18 +17,15 @@ import type {
 } from "./modelo.js";
 import { TEXTOS, nomeGrupamento, nomeHorario } from "./textos.js";
 
-const FUSO = "America/Sao_Paulo";
 
+/**
+ * A MESMA função que formata a data do WhatsApp (C-09) formata a do portal —
+ * "a data no portal e a do WhatsApp são a mesma" é garantia estrutural, não
+ * teste de coincidência. Fuso fixo de São Paulo: deixar no fuso do navegador
+ * produz divergência de um dia para quem acessa de madrugada.
+ */
 export function formatarData(iso: string): string {
-  // Fuso fixo: a data que a família lê tem de ser a mesma que o servidor da
-  // creche diz no balcão. Deixar no fuso do navegador produz divergência de um
-  // dia para quem acessa de madrugada.
-  return new Intl.DateTimeFormat("pt-BR", {
-    day: "2-digit",
-    month: "2-digit",
-    year: "numeric",
-    timeZone: FUSO,
-  }).format(new Date(iso));
+  return formatarDataCurtaSaoPaulo(iso);
 }
 
 /**

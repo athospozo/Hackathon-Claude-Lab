@@ -35,6 +35,19 @@
 - **`rotulos.posicao`** — Sua posição na fila
 - **`rotulos.chance`** — Estimativa de chance
 - **`rotulos.proximosPassos`** — O que acontece agora
+- **`convocacao.botaoAceitar`** — Quero esta vaga
+- **`convocacao.botaoRecusar`** — Não quero esta vaga
+- **`convocacao.consequenciaAceite`** — Ao confirmar, você se compromete a levar os documentos à creche dentro do prazo. A matrícula só é concluída com os documentos entregues.
+- **`convocacao.perguntaContinuidade`** — Você não quer esta vaga. Quer continuar na fila das suas outras opções?
+- **`convocacao.continuidadeSim`** — Sim, quero continuar na fila das outras creches
+- **`convocacao.continuidadeNao`** — Não, quero sair do processo
+- **`convocacao.consequenciaRecusa`** — Você abre mão da vaga nesta creche e continua na fila das suas outras opções. Esta creche específica não será oferecida de novo neste ciclo.
+- **`convocacao.consequenciaDesistencia`** — Atenção: você vai sair da fila de TODAS as creches deste processo, não só desta. Para voltar, será preciso fazer uma nova inscrição no próximo período.
+- **`convocacao.confirmacaoFinalDesistencia`** — Última confirmação: tem certeza de que quer sair do processo inteiro? Depois deste passo, o portal não consegue desfazer.
+- **`convocacao.comprovanteDesistencia`** — Sua saída do processo foi registrada. Guarde este comprovante. Se mudar de ideia, procure a CRE da sua região.
+- **`convocacao.conviteForaDasOpcoes`** — Existe uma vaga disponível em uma creche que você não escolheu. É um convite: recusar não muda sua posição na fila das creches que você escolheu.
+- **`convocacao.remanejamentoAviso`** — A vaga da criança mudou de creche. Veja abaixo o antes e o depois. Se isso for um problema para a família, você pode contestar.
+- **`convocacao.remanejamentoContestar`** — Falar com a CRE sobre esta mudança
 
 ### Textos com variável (exemplos)
 

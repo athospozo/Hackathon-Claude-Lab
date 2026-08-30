@@ -10,7 +10,8 @@
     "typecheck": "tsc -b"
   },
   "dependencies": {
-    "@creche/contracts": "workspace:*"
+    "@creche/contracts": "workspace:*",
+    "@creche/notificacao": "workspace:*"
   },
   "devDependencies": {
     "@creche/fixtures": "workspace:*"

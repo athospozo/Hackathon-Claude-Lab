@@ -274,16 +274,16 @@ pergunta que separa recusa de desistência (D-01):
 Nunca inferir. Recusar por 5 telas separadas não é desistir, e desistir não é recusar 5 vezes.
 
 **Aceite:**
-- [ ] Teste: convocado vê prazo, contagem regressiva e lista de documentos
-- [ ] Teste: prazo expirado mostra o que aconteceu e o que fazer agora
-- [ ] Teste: a data no portal e a do WhatsApp são a mesma (teste cruzado)
-- [ ] Teste: recusar sem responder a pergunta discriminadora é **impossível** na interface (não é validação, é fluxo)
-- [ ] Teste: a consequência de cada opção é explicada em linguagem simples **antes** do clique, e o clique é confirmado
-- [ ] Teste: desistência pelo portal exige confirmação em duas etapas e envia comprovante ao responsável
-- [ ] Teste: **oferta** de vaga fora das opções declaradas (🟡 D-2) aparece como convite com prazo, e recusá-la
+- [x] Teste: convocado vê prazo, contagem regressiva e lista de documentos
+- [x] Teste: prazo expirado mostra o que aconteceu e o que fazer agora
+- [x] Teste: a data no portal e a do WhatsApp são a mesma (teste cruzado)
+- [x] Teste: recusar sem responder a pergunta discriminadora é **impossível** na interface (não é validação, é fluxo)
+- [x] Teste: a consequência de cada opção é explicada em linguagem simples **antes** do clique, e o clique é confirmado
+- [x] Teste: desistência pelo portal exige confirmação em duas etapas e envia comprovante ao responsável
+- [x] Teste: **oferta** de vaga fora das opções declaradas (🟡 D-2) aparece como convite com prazo, e recusá-la
       não conta como recusa de vaga nem como desistência
-- [ ] Teste: remanejamento aplicado (D-14) aparece no portal com o antes/depois e um canal para contestar
-- [ ] Teste: toda ação da família pelo portal entra no histórico de contato (D-11) como `ENTRADA`
+- [x] Teste: remanejamento aplicado (D-14) aparece no portal com o antes/depois e um canal para contestar
+- [x] Teste: toda ação da família pelo portal entra no histórico de contato (D-11) como `ENTRADA`
 
 ---
 

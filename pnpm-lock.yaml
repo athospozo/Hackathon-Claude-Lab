@@ -42,6 +42,9 @@ importers:
       '@creche/contracts':
         specifier: workspace:*
         version: link:../../packages/contracts
+      '@creche/notificacao':
+        specifier: workspace:*
+        version: link:../../packages/notificacao
     devDependencies:
       '@creche/fixtures':
         specifier: workspace:*
