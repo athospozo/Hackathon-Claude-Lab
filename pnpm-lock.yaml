@@ -82,7 +82,45 @@ importers:
         specifier: ^19.0.0
         version: 19.2.5(@types/react@19.2.18)
 
-  apps/painel: {}
+  apps/painel:
+    dependencies:
+      '@creche/autorizacao':
+        specifier: workspace:*
+        version: link:../../packages/autorizacao
+      '@creche/contracts':
+        specifier: workspace:*
+        version: link:../../packages/contracts
+      '@creche/core-alocacao':
+        specifier: workspace:*
+        version: link:../../packages/core-alocacao
+      '@creche/core-metricas':
+        specifier: workspace:*
+        version: link:../../packages/core-metricas
+      '@creche/fixtures':
+        specifier: workspace:*
+        version: link:../../packages/fixtures
+      '@creche/geo':
+        specifier: workspace:*
+        version: link:../../packages/geo
+      next:
+        specifier: ^15.1.6
+        version: 15.5.24(@types/node@22.20.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      react:
+        specifier: ^19.0.0
+        version: 19.2.8
+      react-dom:
+        specifier: ^19.0.0
+        version: 19.2.8(react@19.2.8)
+    devDependencies:
+      '@types/node':
+        specifier: ^22.10.0
+        version: 22.20.1
+      '@types/react':
+        specifier: ^19.0.0
+        version: 19.2.18
+      '@types/react-dom':
+        specifier: ^19.0.0
+        version: 19.2.5(@types/react@19.2.18)
 
   apps/portal: {}
 
@@ -114,7 +152,11 @@ importers:
         specifier: ^4.19.2
         version: 4.23.12
 
-  packages/autorizacao: {}
+  packages/autorizacao:
+    dependencies:
+      '@creche/contracts':
+        specifier: workspace:*
+        version: link:../contracts
 
   packages/contracts:
     dependencies:
@@ -122,11 +164,23 @@ importers:
         specifier: ^3.24.1
         version: 3.25.76
 
-  packages/core-alocacao: {}
+  packages/core-alocacao:
+    dependencies:
+      '@creche/contracts':
+        specifier: workspace:*
+        version: link:../contracts
 
   packages/core-inscricao: {}
 
-  packages/core-metricas: {}
+  packages/core-metricas:
+    dependencies:
+      '@creche/contracts':
+        specifier: workspace:*
+        version: link:../contracts
+    devDependencies:
+      fast-check:
+        specifier: ^3.23.0
+        version: 3.23.2
 
   packages/core-probabilidade:
     dependencies:
