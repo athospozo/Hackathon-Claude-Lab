@@ -8,7 +8,8 @@
   "scripts": {
     "test": "vitest run",
     "typecheck": "tsc -b",
-    "medir": "tsx src/medir.ts"
+    "medir": "tsx src/medir.ts",
+    "avaliar": "tsx src/avaliar.ts"
   },
   "dependencies": {
     "@creche/contracts": "workspace:*",

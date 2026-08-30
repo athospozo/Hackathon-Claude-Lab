@@ -28,7 +28,12 @@ export default [
     // geração e packages/core-probabilidade/src/medir.ts é a verificação
     // manual de B-02 contra dados reais (mesmo padrão do etl verify) —
     // console.log é a própria saída do programa, não um resíduo de debug.
-    files: ["etl/**/*.ts", "packages/fixtures/src/gerar.ts", "packages/core-probabilidade/src/medir.ts"],
+    files: [
+      "etl/**/*.ts",
+      "packages/fixtures/src/gerar.ts",
+      "packages/core-probabilidade/src/medir.ts",
+      "packages/core-probabilidade/src/avaliar.ts",
+    ],
     rules: {
       "no-console": "off",
     },
